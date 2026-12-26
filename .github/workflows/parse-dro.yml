@@ -1,0 +1,35 @@
+name: Parse DRO (extrair os diplomas dos .txt)
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 4 * * 0'
+
+permissions:
+  contents: write
+
+jobs:
+  parse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Correr o parser
+        run: |
+          for f in dr-*.txt; do
+            echo "=== A processar $f ==="
+            python3 parser_dro.py "$f"
+          done
+
+      - name: Commit e push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "Auto: parser do DRO ($(date -u '+%Y-%m-%d'))" || echo "Nada a commitar"
+          git push
