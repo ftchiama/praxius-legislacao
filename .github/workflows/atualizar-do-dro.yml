@@ -3,7 +3,10 @@ name: Atualizar do DRO
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 3 * * 0'   # domingo às 3h
+    - cron: '0 3 * * 0'
+
+permissions:
+  contents: write
 
 jobs:
   atualizar:

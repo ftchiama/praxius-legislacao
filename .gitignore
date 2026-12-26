@@ -1,9 +1,11 @@
 # Ficheiros temporários / de teste
-*.txt
 *.sh
 a.txt
 logs_dro.txt
 logs_*.txt
+
+# Os dr-*.txt (extraídos do DRO) — NÃO ignorar
+!dr-*.txt
 
 # Python
 __pycache__/
