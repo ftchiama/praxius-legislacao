@@ -10,8 +10,7 @@ from pathlib import Path
 
 
 def normalizar(texto: str) -> str:
-    """Normaliza o texto extraído do PDF."""
-    texto = texto.replace("�", "º")
+    """Normaliza o texto extraído do PDF (já limpo pelo pdfplumber)."""
     linhas = texto.splitlines()
     resultado = []
     i = 0
@@ -52,7 +51,12 @@ def separar_diplomas(texto: str) -> list[dict]:
         fim = matches[idx + 1].start() if idx + 1 < len(matches) else len(texto)
         bloco = texto[inicio:fim].strip()
 
+        # O título é a primeira linha — limpar o número da página e os º a mais
         primeira_linha = bloco.splitlines()[0].strip()
+        primeira_linha = re.sub(r"\s*º{3,}.*$", "", primeira_linha).strip()
+        primeira_linha = re.sub(r"\s+\d{4,5}\s*$", "", primeira_linha).strip()
+
+        # A data é a segunda linha (ex.: "de 24 de Dezembro")
         linhas = bloco.splitlines()
         data = None
         if len(linhas) > 1:
@@ -74,7 +78,7 @@ def separar_diplomas(texto: str) -> list[dict]:
 
 def extrair_artigos(texto_diploma: str) -> list[dict]:
     """Extrai os artigos (ARTIGO N.º) de um diploma."""
-    padrao = re.compile(r"^ARTIGO\s+(\d+)\.º", re.MULTILINE)
+    padrao = re.compile(r"\bARTIGO\s+(\d+)\.º", re.MULTILINE)
     matches = list(padrao.finditer(texto_diploma))
     if not matches:
         return []
