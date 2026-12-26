@@ -17,6 +17,11 @@ def normalizar(texto: str) -> str:
     i = 0
     while i < len(linhas):
         linha = linhas[i].rstrip()
+        # NÃO juntar se a linha é um título (Decreto, Lei, ...)
+        if re.match(r"^(Decreto|Lei|Resolução|Aviso|Instrutivo|Regulamento|Rectificação)\s+n\.º", linha):
+            resultado.append(linha)
+            i += 1
+            continue
         if (linha and i + 1 < len(linhas)
                 and not linha.endswith((".", ":", ";", "!", "?"))
                 and re.match(r"^[a-záàâãéêíóôõúç]", linhas[i + 1].lstrip())):
@@ -38,12 +43,13 @@ def separar_diplomas(texto: str) -> list[dict]:
     if m_corpo:
         texto = texto[m_corpo.end():]
 
-    # 2. Regex restrito — título sozinho na linha (sem texto depois)
-    #    Isto evita apanhar citações como "Decreto Presidencial n.º 74/26, de 23 de Abril, o seguinte:"
+    # 2. Regex restrito — título (com data opcional na mesma linha)
     padrao = re.compile(
         r"^(Decreto Presidencial|Decreto Executivo|Decreto Legislativo Presidencial|"
         r"Decreto-Lei|Decreto|Lei|Resolução|Aviso|Instrutivo|Regulamento|"
-        r"Norma Regulamentar|Rectificação)\s+n\.º\s+(\d+)/(\d{2,4})\s*$",
+        r"Norma Regulamentar|Rectificação)\s+n\.º\s+(\d+)/(\d{2,4})"
+        r"(?:\s+de\s+\d{1,2}\s+de\s+\w+)?"
+        r"\s*$",
         re.MULTILINE
     )
 
@@ -66,7 +72,6 @@ def separar_diplomas(texto: str) -> list[dict]:
         if "ARTIGO" not in bloco and "Artigo" not in bloco:
             continue
 
-        # Extrair a data (a linha seguinte ao título)
         linhas = bloco.splitlines()
         primeira_linha = linhas[0].strip()
         data = None
@@ -128,7 +133,6 @@ def organizar(diploma: dict, artigos: list[dict], output_dir: Path):
     pasta = output_dir / tipo / str(diploma["ano"]) / slug
     pasta.mkdir(parents=True, exist_ok=True)
 
-    # Apagar artigos antigos (se existirem — para evitar sobras)
     for old in pasta.glob("art-*.md"):
         old.unlink()
 
