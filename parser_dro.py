@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 PRAXIUS — Parser do Diário da República (I Série) extraído do DRO.
-Lê o .txt (o texto do PDF), normaliza, separa os diplomas (ignorando
-sumário e citações), extrai os artigos e organiza no padrão da lexifina.
+Lê o .txt (o texto do PDF), normaliza, separa os diplomas, extrai os artigos
+e organiza no padrão da lexifina.
 """
 import re
 import sys
@@ -17,11 +17,6 @@ def normalizar(texto: str) -> str:
     i = 0
     while i < len(linhas):
         linha = linhas[i].rstrip()
-        # NÃO juntar se a linha é um título (Decreto, Lei, ...)
-        if re.match(r"^(Decreto|Lei|Resolução|Aviso|Instrutivo|Regulamento|Rectificação)\s+n\.º", linha):
-            resultado.append(linha)
-            i += 1
-            continue
         if (linha and i + 1 < len(linhas)
                 and not linha.endswith((".", ":", ";", "!", "?"))
                 and re.match(r"^[a-záàâãéêíóôõúç]", linhas[i + 1].lstrip())):
@@ -34,15 +29,12 @@ def normalizar(texto: str) -> str:
 
 
 def separar_diplomas(texto: str) -> list[dict]:
-    """Separa os diplomas do texto do DR (ignorando sumário e citações)."""
-    # Regex restrito — título (com data opcional na mesma linha)
+    """Separa os diplomas do texto do DR."""
     padrao = re.compile(
         r"^(Decreto Presidencial|Decreto Executivo|Decreto Legislativo Presidencial|"
         r"Decreto-Lei|Decreto|Lei|Resolução|Aviso|Instrutivo|Regulamento|"
-        r"Norma Regulamentar|Rectificação)\s+n\.º\s+(\d+)/(\d{2,4})"
-        r"(?:\s+de\s+\d{1,2}\s+de\s+\w+)?"
-        r"\s*$",
-        re.MULTILINE
+        r"Norma Regulamentar|Rectificação)\s+n\.º\s+(\d+)/(\d{2,4})",
+        re.MULTILINE | re.IGNORECASE
     )
 
     matches = list(padrao.finditer(texto))
@@ -60,12 +52,8 @@ def separar_diplomas(texto: str) -> list[dict]:
         fim = matches[idx + 1].start() if idx + 1 < len(matches) else len(texto)
         bloco = texto[inicio:fim].strip()
 
-        # Só aceitar diplomas com artigos (evita sumário/citações)
-        if "ARTIGO" not in bloco and "Artigo" not in bloco:
-            continue
-
+        primeira_linha = bloco.splitlines()[0].strip()
         linhas = bloco.splitlines()
-        primeira_linha = linhas[0].strip()
         data = None
         if len(linhas) > 1:
             m_data = re.match(r"^de\s+(\d{1,2})\s+de\s+(\w+)", linhas[1].strip())
@@ -86,7 +74,7 @@ def separar_diplomas(texto: str) -> list[dict]:
 
 def extrair_artigos(texto_diploma: str) -> list[dict]:
     """Extrai os artigos (ARTIGO N.º) de um diploma."""
-    padrao = re.compile(r"^\s*ARTIGO\s+(\d+)\s*[\.\s]*[ºo°]", re.MULTILINE)
+    padrao = re.compile(r"^ARTIGO\s+(\d+)\.º", re.MULTILINE)
     matches = list(padrao.finditer(texto_diploma))
     if not matches:
         return []
@@ -102,7 +90,7 @@ def extrair_artigos(texto_diploma: str) -> list[dict]:
         titulo = None
         corpo_inicio = 1
         if len(linhas) > 1:
-            m_titulo = re.match(r"^\s*\((.+)\)\s*$", linhas[1].strip())
+            m_titulo = re.match(r"^\((.+)\)$", linhas[1].strip())
             if m_titulo:
                 titulo = m_titulo.group(1).strip()
                 corpo_inicio = 2
@@ -124,10 +112,6 @@ def organizar(diploma: dict, artigos: list[dict], output_dir: Path):
 
     pasta = output_dir / tipo / str(diploma["ano"]) / slug
     pasta.mkdir(parents=True, exist_ok=True)
-
-    # Apagar artigos antigos (se existirem — para evitar sobras)
-    for old in pasta.glob("art-*.md"):
-        old.unlink()
 
     readme = f"""# {diploma['titulo']}
 
