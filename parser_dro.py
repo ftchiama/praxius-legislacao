@@ -35,15 +35,7 @@ def normalizar(texto: str) -> str:
 
 def separar_diplomas(texto: str) -> list[dict]:
     """Separa os diplomas do texto do DR (ignorando sumário e citações)."""
-    # 1. Ignorar o sumário — o corpo começa depois do cabeçalho "DIÁRIO DA REPÚBLICA DE ... I SÉRIE, N.º X | Y"
-    m_corpo = re.search(
-        r"DIÁRIO DA REPÚBLICA DE .+?I SÉRIE, N\.º \d+ \| \d+",
-        texto
-    )
-    if m_corpo:
-        texto = texto[m_corpo.end():]
-
-    # 2. Regex restrito — título (com data opcional na mesma linha)
+    # Regex restrito — título (com data opcional na mesma linha)
     padrao = re.compile(
         r"^(Decreto Presidencial|Decreto Executivo|Decreto Legislativo Presidencial|"
         r"Decreto-Lei|Decreto|Lei|Resolução|Aviso|Instrutivo|Regulamento|"
@@ -68,7 +60,7 @@ def separar_diplomas(texto: str) -> list[dict]:
         fim = matches[idx + 1].start() if idx + 1 < len(matches) else len(texto)
         bloco = texto[inicio:fim].strip()
 
-        # 3. Só aceitar diplomas com artigos (evita sumário/citações)
+        # Só aceitar diplomas com artigos (evita sumário/citações)
         if "ARTIGO" not in bloco and "Artigo" not in bloco:
             continue
 
@@ -133,6 +125,7 @@ def organizar(diploma: dict, artigos: list[dict], output_dir: Path):
     pasta = output_dir / tipo / str(diploma["ano"]) / slug
     pasta.mkdir(parents=True, exist_ok=True)
 
+    # Apagar artigos antigos (se existirem — para evitar sobras)
     for old in pasta.glob("art-*.md"):
         old.unlink()
 
