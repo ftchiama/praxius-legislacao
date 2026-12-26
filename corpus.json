@@ -1,0 +1,10 @@
+{
+  "corpus": "praxius/legislacao",
+  "label": "Angola",
+  "language": "pt",
+  "name": "PRÁXIUS — Legislação (Diário da República I Série)",
+  "sources": [
+    "https://dron.lexdata.ao"
+  ],
+  "fonte_primaria": "Diário da República (Imprensa Nacional)"
+}
