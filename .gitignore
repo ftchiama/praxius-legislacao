@@ -1,0 +1,23 @@
+# Ficheiros temporários / de teste
+*.txt
+*.sh
+a.txt
+logs_dro.txt
+logs_*.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
