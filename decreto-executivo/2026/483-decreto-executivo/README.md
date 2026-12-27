@@ -1,4 +1,4 @@
-# Decreto Executivo n.º 483/26 de 24 de Dezembro
+# Decreto Executivo n.º 483/26 de 24 de Dezembro
 
 
 

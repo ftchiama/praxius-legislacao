@@ -1,4 +1,4 @@
-# Decreto Presidencial n.º 221/20, de 27 de Agosto, determino:
+# Decreto Presidencial n.º 221/20, de 27 de Agosto, determino:
 
 
 

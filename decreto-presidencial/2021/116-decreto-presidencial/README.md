@@ -1,4 +1,4 @@
-# Decreto Presidencial n.º 116/21, de 5 de Maio, que aprova o Estatuto Orgânico da Autoridade
+# Decreto Presidencial n.º 116/21, de 5 de Maio, que aprova o Estatuto Orgânico da Autoridade
 
 
 

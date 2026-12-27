@@ -1,4 +1,4 @@
-# Decreto Executivo n.º 472/26 de 14 de Dezembro
+# Decreto Executivo n.º 472/26 de 14 de Dezembro
 
 
 

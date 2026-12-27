@@ -1,4 +1,4 @@
-# Decreto Presidencial n.º 222/20, de 28 de Agosto, que aprova o Estatuto Orgânico do Ministério da Educação, determino:
+# Decreto Presidencial n.º 222/20, de 28 de Agosto, que aprova o Estatuto Orgânico do Ministério da Educação, determino:
 
 
 

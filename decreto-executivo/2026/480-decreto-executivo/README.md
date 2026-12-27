@@ -1,4 +1,4 @@
-# Decreto Executivo n.º 480/26 de 21 de Dezembro
+# Decreto Executivo n.º 480/26 de 21 de Dezembro
 
 
 

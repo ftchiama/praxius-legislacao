@@ -1,4 +1,4 @@
-# Decreto Executivo n.º 481/26 de 23 de Dezembro
+# Decreto Executivo n.º 481/26 de 23 de Dezembro
 
 
 

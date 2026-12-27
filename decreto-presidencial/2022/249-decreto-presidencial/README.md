@@ -1,4 +1,4 @@
-# Decreto Presidencial n.º 249/22, de 17 de Outubro.
+# Decreto Presidencial n.º 249/22, de 17 de Outubro.
 
 
 
