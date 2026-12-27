@@ -1,380 +1,459 @@
-24 de Dezembro de 244
-2026
-Quinta-feira, 24 de Dezembro de 2026 I Série – N.º 244
-DIÁRIO DA REPÚBLICA
-JORNAL OFICIAL DA REPÚBLICA DE ANGOLA
 Presidente da República
-Decreto Presidencial n.º 237/26 �����������������������������������������������������������������������������������10170
+Decreto Presidencial n.º 237/26................................................................................... 10170
 Aprova a Estratégia dos Biocombustíveis de Angola.
 Ministério da Energia e Águas
-Decreto Executivo n.º 482/26 ���������������������������������������������������������������������������������������10209
-Aprova o Regulamento Interno sobre a Utilização do Fundo de Investigação e Desenvolvimento da
+Decreto Executivo n.º 482/26....................................................................................... 10209
+Aprova o Regulamento Interno sobre a Utilização do Fundo de Investigação e Desenvolvimento da 
 Autoridade Reguladora de Energia Atómica.
 Ministério do Ensino Superior, Ciência, Tecnologia e Inovação
-Decreto Executivo n.º 483/26 ���������������������������������������������������������������������������������������10212
-Altera o Plano de Estudos do Curso de Licenciatura em Gestão do Turismo, que confere o grau aca-
+Decreto Executivo n.º 483/26....................................................................................... 10212
+Altera o Plano de Estudos do Curso de Licenciatura em Gestão do Turismo, que confere o grau aca­
 démico de Licenciado, na Escola Superior de Hotelaria e Turismo da Universidade Agostinho Neto.
-O
-I
-R
-Á
-M
-U
-S
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10170
+DIÁRIO DA REPÚBLICA
+JORNAL OFICIAL DA REPÚBLICA DE ANGOLA
+Quinta-feira, 24 de Dezembro de 2026
+I Série – N.º 244
+S U M Á R I O
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10170
 PRESIDENTE DA REPÚBLICA
-Decreto Presidencial n�º 237/26
+Decreto Presidencial n.º 237/26
 de 24 de Dezembro
-Considerando que a Estratégia dos Biocombustíveis se assume como o instrumento pro-
-gramático fundamental destinado a nortear as acções estratégicas do Estado Angolano neste
+Considerando que a Estratégia dos Biocombustíveis se assume como o instrumento pro­
+gramático fundamental destinado a nortear as acções estratégicas do Estado Angolano neste 
 domínio, em estrita observância às directrizes superiormente emanadas pelo Executivo;
-Atendendo que a implementação de uma nova Estratégia dos Biocombustíveis constitui um
-pilar essencial para a diversificação da matriz energética e económica do País, com vista a
+Atendendo que a implementação de uma nova Estratégia dos Biocombustíveis constitui um 
+pilar essencial para a diversificação da matriz energética e económica do País, com vista a 
 impulsionar a transição energética e a descarbonização da economia nacional;
-Havendo a necessidade de se captar investimento privado para o Sector das Energias
-Renováveis, com especial incidência nos biocombustíveis e de fomentar o desenvolvimento
-das comunidades rurais, mediante a integração efectiva dos produtores agrícolas nas respec-
+Havendo a necessidade de se captar investimento privado para o Sector das Energias 
+Renováveis, com especial incidência nos biocombustíveis e de fomentar o desenvolvimento 
+das comunidades rurais, mediante a integração efectiva dos produtores agrícolas nas respec­
 tivas cadeias de valor;
-O Presidente da República decreta, nos termos da alínea b) do artigo 120.º e do n.º 1 do
-artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
-ARTIGO 1.º
+O Presidente da República decreta, nos termos da alínea b) do artigo 120.º e do n.º 1 do 
+artigo 125.º, ambos da Constituição da República de Angola, o seguinte:
+ARTIGO 1.º
 (Aprovação)
-É aprovada a Estratégia dos Biocombustíveis de Angola, anexa ao presente Decreto
+É aprovada a Estratégia dos Biocombustíveis de Angola, anexa ao presente Decreto 
 Presidencial, de que é parte integrante.
-ARTIGO 2.º
+ARTIGO 2.º
 (Dúvidas e omissões)
-As dúvidas e omissões resultantes da interpretação e aplicação do presente Diploma são
+As dúvidas e omissões resultantes da interpretação e aplicação do presente Diploma são 
 resolvidas pelo Presidente da República.
-ARTIGO 3.º
+ARTIGO 3.º
 (Entrada em vigor)
 O presente Decreto Presidencial entra em vigor na data da sua publicação.
-Apreciado em Conselho de Ministros, em Luanda, aos 26 de Novembro de 2026.
+Apreciado em Conselho de Ministros, em Luanda, aos 26 de Novembro de 2026.
 Publique-se.
-Luanda, aos 9 de Dezembro de 2026.
+Luanda, aos 9 de Dezembro de 2026.
 O Presidente da República, João Manuel Gonçalves Lourenço.
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10171
-ESTRATÉGIA DOS BIOCOMBUSTÍVEIS DE ANGOLA
-2026 – 2050
-LISTA DE ACRÓNIMOS
-BAU: Business as usual, como de costume/ habitual
-BDA: Banco de Desenvolvimento de Angola
-BNA: Banco Nacional de Angola
-Eq.: equivalente
-IATA: Associação Internacional de Transportes Aéreos
-IDF: Instituto de Desenvolvimento Florestal
-IGCA: Instituto Geográfico e Cadastral de Angola
-MAPTSS: Ministério da Administração Pública, Trabalho e Segurança Social
-MASFAMU: Ministério da Acção Social, Família e Promoção da Mulher
-MED: Ministério da Educação
-MINPLAN: Ministério do Planeamento
-MESCTI: Ministério do Ensino Superior, Ciência, Tecnologia e Inovação
-MINAGRIF: Ministério da Agricultura e Florestas
-MINAMB: Ministério do Ambiente
-MINEA: Ministério de Energia e Águas
-MINFIN: Ministério das Finanças
-MINDCOM: Ministério da Indústria e Comércio
-MINOPUH: Ministério das Obras Públicas, Urbanismo e Habitação
-MIREMPET: Ministério dos Recursos Minerais, Petróleo e Gás
-1
-MIREX: Ministério das Relações Exteriores
-MINTRANS: Ministério dos Transportes
-MINTTICS: Ministério das Telecomunicações, Tecnologias de Informação e
-Comunicação Social
-ODS: Objectivos de Desenvolvimento Sustentáveis
-Tep: tonelada equivalente de petróleo
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10172
-Definições
-Para um melhor entendimento sobre os termos utilizados na presente
-estratégia, foi considerado o seguinte glossário:
-Aldeias bioenergéticas: - zonas exclusivas de produção e utilização de energias
-verdes;
-Amónia verde: - termo usado para caracterizar a amónia produzida a partir do
-hidrogénio verde;
-Biocombustíveis: - derivados de biomassa renovável que podem substituir,
-parcial ou totalmente, combustíveis derivados de petróleo
-e, gás natural em motores à combustão ou em outro
-género de geração de energia;
-Biogás: - nome comum dado a uma mistura de gases que foi produzida pela
-decomposição biológica da matéria orgânica na ausência de oxigénio,
-como esterco, as palhas e o bagaço de vegetais;
-Biodiesel: - combustível renovável obtido a partir de um processo químico
-denominado transesterificação e usado em motores a combustão
-interna com ignição por compressão, em qualquer concentração
-de mistura com o diesel de origem mineral, por exemplo com
-girassol, rícino, soja, dendém, jatropha, algodão ou gordura
-animal;
-Bioetanol: - combustível obtido por meio da fermentação controlada de
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10171
+LISTA DE ACRÓNIMOS 
+BAU: Business as usual, como de costume/ habitual 
+BDA: Banco de Desenvolvimento de Angola 
+BNA:  Banco Nacional de Angola 
+Eq.: equivalente 
+IATA: Associação Internacional de Transportes Aéreos 
+IDF: Instituto de Desenvolvimento Florestal 
+IGCA: Instituto Geográfico e Cadastral de Angola 
+MAPTSS: Ministério da Administração Pública, Trabalho e Segurança Social 
+MASFAMU: Ministério da Acção Social, Família e Promoção da Mulher 
+MED: Ministério da Educação 
+MINPLAN: Ministério do Planeamento 
+MESCTI: Ministério do Ensino Superior, Ciência, Tecnologia e Inovação 
+MINAGRIF: Ministério da Agricultura e Florestas 
+MINAMB: Ministério do Ambiente 
+MINEA: Ministério de Energia e Águas 
+MINFIN: Ministério das Finanças 
+MINDCOM: Ministério da Indústria e Comércio 
+MINOPUH: Ministério das Obras Públicas, Urbanismo e Habitação 
+MIREMPET: Ministério dos Recursos Minerais, Petróleo e Gás 
+MIREX: Ministério das Relações Exteriores 
+MINTRANS: Ministério dos Transportes 
+MINTTICS: Ministério das Telecomunicações, Tecnologias de Informação e 
+Comunicação Social 
+ODS: Objectivos de Desenvolvimento Sustentáveis 
+Tep: tonelada equivalente de petróleo 
+ESTRATÉGIA DOS BIOCOMBUSTÍVEIS DE ANGOLA 
+2026 – 2050 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10172
+                                                                    
+Definições 
+ 
+Para um melhor entendimento sobre os termos utilizados na presente 
+estratégia, foi considerado o seguinte glossário: 
+ 
+Aldeias bioenergéticas: - zonas exclusivas de produção e utilização de energias 
+verdes; 
+ 
+Amónia verde: -  termo usado para caracterizar a amónia produzida a partir do 
+hidrogénio verde; 
+ 
+Biocombustíveis: - derivados de biomassa renovável que podem substituir, 
+parcial ou totalmente, combustíveis derivados de petróleo 
+e, gás natural em motores à combustão ou em outro 
+género de geração de energia;  
+ 
+Biogás: - nome comum dado a uma mistura de gases que foi produzida pela 
+decomposição biológica da matéria orgânica na ausência de oxigénio, 
+como esterco, as palhas e o bagaço de vegetais; 
+ 
+Biodiesel:  -  combustível renovável obtido a partir de um processo químico 
+denominado transesterificação e usado em motores a combustão 
+interna com ignição por compressão, em qualquer concentração 
+de mistura com o diesel de origem mineral, por exemplo com 
+girassol, rícino, soja, dendém, jatropha, algodão ou gordura 
+animal; 
+ 
+Bioetanol:   -  combustível obtido por meio da fermentação controlada de 
 açúcares, a partir de diversas matérias-primas, tais como cana-
-de-açúcar, trigo, milho, beterraba, uva, mandioca, batata-doce,
-massango e massambala;
-Biometano: - combustível gasoso obtido a partir do processamento do biogás;
-Biomassa: - material não fóssil de origem biológica (culturas com vocação
-energética, resíduos e subprodutos agrícolas e florestais); toda
-matéria orgânica de origem vegetal ou animal usada com a
-finalidade de produzir energia e os seus resíduos biodegradáveis;
-Combustíveis fósseis: - formados por meio da decomposição de matéria
-orgânica e usados para geração de energia;
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10173
-Descarbonização: - processo de redução de emissões de carbono na atmosfera,
-especialmente de dióxido de carbono (CO );
-2
-Energia verde: - energia produzida através de fontes renováveis que não
-gera substâncias contaminadoras nem gases de efeito de
-estufa, preservando a biodiversidade e o ser humano;
-Gases de Efeito de Estufa (GEE): - são compostos gasosos que retém calor
-na atmosfera terrestre contribuindo para
-o aquecimento global e as mudanças
-climáticas;
-Hidrogénio verde: - hidrogénio produzido por meio de electrólise da água, onde
-é utilizada energia eléctrica de fontes renováveis;
-Hidrogénio da Biomassa: - hidrogénio produzido por meio de processos de
-gaseificação da biomassa;
-Sustainable Aviation Fuel (SAF): - Combustível Sustentável para a Aviação,
-misturado com querosene de origem fóssil
-em JET A-1 e utilizado como combustível
-para jactos.
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10174
-1. Sumário executivo
-O mercado global de energia tem sofrido alterações resultantes da transição
-energética. O Executivo angolano reconhece o forte impacto que o Sector de
-Petróleo e Gás desempenha na economia nacional e considera importante a
-continuidade das actividades deste Sector. No entanto, com o objectivo de
-mitigar os efeitos das actividades do Sector Petrolífero sobre o ambiente,
-elaborou-se a presente Estratégia dos Biocombustíveis considerando o seu
-impacto para a redução de gases de efeito de estufa, diversificação das fontes
-de receitas e da matriz energética, bem como contribuir para desenvolvimento
-do Sector da Agricultura e a geração de emprego.
-Angola é um país produtor de petróleo, mas também possui um grande potencial
-para o desenvolvimento da agricultura. O Sector dos Biocombustíveis oferece
-oportunidades para o alcance das metas dos Objectivos de Desenvolvimento
-Sustentável (ODS), definidos pelas Nações Unidas e com o potencial de
-abrangência para ambos os sectores (petrolífero e agricultura).
-A Estratégia dos Biocombustíveis de Angola para o período de 2026 a 2050 está
-alinhada com os objectivos da Estratégia de longo prazo - Angola 2050, no
-domínio da transição energética. A proposta de Estratégia dos Biocombustíveis
-visa incentivar o investimento em novas energias verdes e criar um ambiente
-propício para que produtores e intervenientes possam contribuir e investir em
-tecnologias verdes que possibilitam a produção de biocombustíveis, como parte
-de seu portfólio.
-Investir em biocombustíveis pode:
-a) Criar empregos e gerar valor económico;
-b) Contribuir para a redução da pobreza e da fome;
-c) Incentivar a fixação das populações nas áreas rurais;
-d) Promover a melhoria das infra-estruturas, como estradas, para conectar
-as comunidades rurais.
-A implementação da Estratégia dos Biocombustíveis é importante para a
-diversificação da economia angolana, com impactos significativos na promoção
-do desenvolvimento sustentável. O mesmo está centrado na produção de
-biocombustíveis de primeira geração, nomeadamente o bioetanol, biogás e
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10175
-biodiesel, e de segunda geração, para a produção de biometano a partir do
-biogás, dióxido de carbono também oriundo do biogás, biohidrogénio e
-Combustível de Aviação Sustentável (SAF) de origem biológica, utilizando
-matérias-primas como resíduos agrícolas, florestais, urbanos e oleaginosas. Este
-Sector vai promover a economia circular, contribuir para a diversificação da
-matriz energética nacional, gerar um impacto positivo na criação de empregos e
-fomentar o desenvolvimento da agricultura e das infra-estruturas rurais.
-A visão geral para a elaboração da estratégia aborda as premissas a seguir: o
-modelo de envolvimento com os parceiros, o estudo de mercado, as visitas de
-campo, as entrevistas com partes interessadas, cooperativas, fazendeiros,
-instituições financeiras e organizações governamentais e não governamentais.
-De igual modo, formulou-se o modelo económico para avaliação da contribuição
-da cadeia de valor dos biocombustíveis no desenvolvimento social e económico,
-bem como o seu impacto na redução das emissões de gases de efeito de estufa.
-Além disso, foram considerados os produtos energéticos mais apropriados e que
-proporcionam potenciais benefícios para o país, com foco específico no
-Combustível Sustentável de Aviação (SAF) para comercialização interna e
-exportação.
-O modelo económico utilizado contribuiu para analisar o impacto social e
-económico, considerando objectivos-chave como redução das emissões de
-gases de efeito de estufa, contribuição para o crescimento económico,
-desenvolvimento social e exportações de produtos verdes.
-Finalmente, foram identificados quatro pilares estratégicos e as acções a serem
-desenvolvidas no período de 2026 a 2050. A proposta de Estratégia dos
-Biocombustíveis concentra-se na produção a curto, médio e longo prazos de
-biocombustíveis convencionais e avançados em pequena escala. Isso inclui
-produtos energéticos como biodiesel, bioetanol, biogás, biometano e
-Combustível Sustentável de Aviação (SAF). A implementação dessa Estratégia
-tem como principais acções a aprovação de um quadro legal favorável, o
-zoneamento agroecológico, a caracterização da biomassa e projectos para a
-produção de biocombustíveis em Angola.
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10176
-2. Introdução
-Os biocombustíveis oferecem múltiplos benefícios, incluindo a redução das
-emissões de gases de efeito de estufa (GEE), o desenvolvimento económico e
-social nacional e regional, melhorias na estrutura social e agrícola, assim como a
-segurança no fornecimento de energia. Importa referir que os biocombustíveis
-são renováveis, uma vez que são criados a partir de recursos que podem ser
-reaproveitados ou repostos.
-Em Angola, foram dados os primeiros passos para dinamizar o Sector dos
-Biocombustíveis com a aprovação da Resolução do Conselho de Ministros nº
-122/09, de 23 de Dezembro, que estabelece a estratégia para o desenvolvimento
-dos biocombustíveis. Essa estratégia culminou com a aprovação da Lei nº 6/10
-de 23 de Abril, sobre os biocombustíveis.
-Os principais objectivos desses diplomas incluem:
-a) Contribuição para o desenvolvimento rural por meio da integração
-económica dos produtores agrícolas nacionais e das comunidades rurais;
-b) Suprimento de parte das necessidades energéticas nacionais, promovendo
-a diversificação energética;
-c) Preservação do ambiente;
-d) Contribuição para a diversificação da economia;
-e) Análise das vantagens e desvantagens da produção de biocombustíveis em
-Angola.
-A estratégia definida pela Resolução do Conselho de Ministros nº 122/09, de 23
-de Dezembro, tinha como objectivo atingir metas progressivas relacionadas com
-o aumento da cultura da cana-de-açúcar e a redução da importação de açúcar
-até o ano de 2015. Além disso, previa a obrigatoriedade, a médio prazo, da
-incorporação dos biocombustíveis nos combustíveis convencionais, o impulso da
-produção de biodiesel por meio de culturas oleaginosas, o aumento do emprego
-nas comunidades rurais, bem como a promoção do empresariado agrícola.
+de-açúcar, trigo, milho, beterraba, uva, mandioca, batata-doce, 
+massango e massambala;  
+ 
+Biometano: - combustível gasoso obtido a partir do processamento do   biogás; 
+ 
+Biomassa: - material não fóssil de origem biológica (culturas com vocação 
+energética, resíduos e subprodutos agrícolas e florestais); toda 
+matéria orgânica de origem vegetal ou animal usada com a 
+finalidade de produzir energia e os seus resíduos biodegradáveis; 
+ 
+Combustíveis fósseis: -  
+formados por meio da decomposição de matéria 
+orgânica e usados para geração de energia; 
+ 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10173
+       
+Descarbonização: - processo de redução de emissões de carbono na atmosfera, 
+especialmente de dióxido de carbono (CO2); 
+ 
+Energia verde: -  
+energia produzida através de fontes renováveis que não 
+gera substâncias contaminadoras nem gases de efeito de 
+estufa, preservando a biodiversidade e o ser humano; 
+ 
+Gases de Efeito de Estufa (GEE): -  
+são compostos gasosos que retém calor 
+na atmosfera terrestre contribuindo para 
+o aquecimento global e as mudanças 
+climáticas; 
+ 
+Hidrogénio verde: - hidrogénio produzido por meio de electrólise da água, onde 
+é utilizada energia eléctrica de fontes renováveis; 
+ 
+Hidrogénio da Biomassa: - hidrogénio produzido por meio de processos de 
+gaseificação da biomassa; 
+ 
+Sustainable Aviation Fuel (SAF): - Combustível Sustentável para a Aviação, 
+misturado com querosene de origem fóssil 
+em JET A-1 e utilizado como combustível 
+para jactos. 
+ 
+ 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10174
+                                                                    
+1. 
+Sumário executivo  
+ 
+O mercado global de energia tem sofrido alterações resultantes da transição 
+energética. O Executivo angolano reconhece o forte impacto que o Sector de 
+Petróleo e Gás desempenha na economia nacional e considera importante a 
+continuidade das actividades deste Sector. No entanto, com o objectivo de 
+mitigar os efeitos das actividades do Sector Petrolífero sobre o ambiente, 
+elaborou-se a presente Estratégia dos Biocombustíveis considerando o seu 
+impacto para a redução de gases de efeito de estufa, diversificação das fontes 
+de receitas e da matriz energética, bem como contribuir para desenvolvimento 
+do Sector da Agricultura e a geração de emprego. 
+ 
+Angola é um país produtor de petróleo, mas também possui um grande potencial 
+para o desenvolvimento da agricultura. O Sector dos Biocombustíveis oferece 
+oportunidades para o alcance das metas dos Objectivos de Desenvolvimento 
+Sustentável (ODS), definidos pelas Nações Unidas e com o potencial de 
+abrangência para ambos os sectores (petrolífero e agricultura).  
+ 
+A Estratégia dos Biocombustíveis de Angola para o período de 2026 a 2050 está 
+alinhada com os objectivos da Estratégia de longo prazo - Angola 2050, no 
+domínio da transição energética. A proposta de Estratégia dos Biocombustíveis 
+visa incentivar o investimento em novas energias verdes e criar um ambiente 
+propício para que produtores e intervenientes possam contribuir e investir em 
+tecnologias verdes que possibilitam a produção de biocombustíveis, como parte 
+de seu portfólio. 
+ 
+Investir em biocombustíveis pode:  
+ 
+a) Criar empregos e gerar valor económico;  
+ 
+b) Contribuir para a redução da pobreza e da fome;  
+ 
+c) Incentivar a fixação das populações nas áreas rurais;  
+ 
+d) Promover a melhoria das infra-estruturas, como estradas, para conectar 
+as comunidades rurais.  
+ 
+A implementação da Estratégia dos Biocombustíveis é importante para a 
+diversificação da economia angolana, com impactos significativos na promoção 
+do desenvolvimento sustentável. O mesmo está centrado na produção de 
+biocombustíveis de primeira geração, nomeadamente o bioetanol, biogás e 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10175
+        
+biodiesel, e de segunda geração, para a produção de biometano a partir do 
+biogás, dióxido de carbono também oriundo do biogás, biohidrogénio e 
+Combustível de Aviação Sustentável (SAF) de origem biológica, utilizando 
+matérias-primas como resíduos agrícolas, florestais, urbanos e oleaginosas. Este 
+Sector vai promover a economia circular, contribuir para a diversificação da 
+matriz energética nacional, gerar um impacto positivo na criação de empregos e 
+fomentar o desenvolvimento da agricultura e das infra-estruturas rurais.  
+ 
+A visão geral para a elaboração da estratégia aborda as premissas a seguir: o 
+modelo de envolvimento com os parceiros, o estudo de mercado, as visitas de 
+campo, as entrevistas com partes interessadas, cooperativas, fazendeiros, 
+instituições financeiras e organizações governamentais e não governamentais. 
+ 
+De igual modo, formulou-se o modelo económico para avaliação da contribuição 
+da cadeia de valor dos biocombustíveis no desenvolvimento social e económico, 
+bem como o seu impacto na redução das emissões de gases de efeito de estufa. 
+Além disso, foram considerados os produtos energéticos mais apropriados e que 
+proporcionam potenciais benefícios para o país, com foco específico no 
+Combustível Sustentável de Aviação (SAF) para comercialização interna e 
+exportação. 
+ 
+O modelo económico utilizado contribuiu para analisar o impacto social e 
+económico, considerando objectivos-chave como redução das emissões de 
+gases de efeito de estufa, contribuição para o crescimento económico, 
+desenvolvimento social e exportações de produtos verdes.  
+ 
+Finalmente, foram identificados quatro pilares estratégicos e as acções a serem 
+desenvolvidas no período de 2026 a 2050. A proposta de Estratégia dos 
+Biocombustíveis concentra-se na produção a curto, médio e longo prazos de 
+biocombustíveis convencionais e avançados em pequena escala. Isso inclui 
+produtos energéticos como biodiesel, bioetanol, biogás, biometano e 
+Combustível Sustentável de Aviação (SAF). A implementação dessa Estratégia 
+tem como principais acções a aprovação de um quadro legal favorável, o 
+zoneamento agroecológico, a caracterização da biomassa e projectos para a 
+produção de biocombustíveis em Angola. 
+ 
+ 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10176
+                                                                    
+2. Introdução 
+Os biocombustíveis oferecem múltiplos benefícios, incluindo a redução das 
+emissões de gases de efeito de estufa (GEE), o desenvolvimento económico e 
+social nacional e regional, melhorias na estrutura social e agrícola, assim como a 
+segurança no fornecimento de energia. Importa referir que os biocombustíveis 
+são renováveis, uma vez que são criados a partir de recursos que podem ser 
+reaproveitados ou repostos. 
+Em Angola, foram dados os primeiros passos para dinamizar o Sector dos 
+Biocombustíveis com a aprovação da Resolução do Conselho de Ministros nº 
+122/09, de 23 de Dezembro, que estabelece a estratégia para o desenvolvimento 
+dos biocombustíveis. Essa estratégia culminou com a aprovação da Lei nº 6/10 
+de 23 de Abril, sobre os biocombustíveis.  
+Os principais objectivos desses diplomas incluem: 
+a) Contribuição para o desenvolvimento rural por meio da integração 
+económica dos produtores agrícolas nacionais e das comunidades rurais; 
+ 
+b) Suprimento de parte das necessidades energéticas nacionais, promovendo 
+a diversificação energética; 
+ 
+c) Preservação do ambiente; 
+ 
+d) Contribuição para a diversificação da economia; 
+ 
+e) Análise das vantagens e desvantagens da produção de biocombustíveis em 
+Angola. 
+ 
+A estratégia definida pela Resolução do Conselho de Ministros nº 122/09, de 23 
+de Dezembro, tinha como objectivo atingir metas progressivas relacionadas com 
+o aumento da cultura da cana-de-açúcar e a redução da importação de açúcar 
+até o ano de 2015. Além disso, previa a obrigatoriedade, a médio prazo, da 
+incorporação dos biocombustíveis nos combustíveis convencionais, o impulso da 
+produção de biodiesel por meio de culturas oleaginosas, o aumento do emprego 
+nas comunidades rurais, bem como a promoção do empresariado agrícola. 
 No entanto, a referida estratégia não especifica outras culturas e matérias-
-primas com impacto na produção de biodiesel, biogás, hidrogénio, Combustível
-Sustentável de Aviação (SAF) e combustíveis de baixa emissão de carbono, que
-seriam relevantes para a diversificação da economia. Considerando que já se
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10177
-passaram 15 anos desde a aprovação da referida Estratégia e a evolução
-observada nesse Sector a nível mundial e os adventos da transição energética,
-tornou-se imperioso a revisão desses diplomas para proporcionar maior
-orientação aos resultados e atracção de investimentos. Assim, o Executivo
-orientou a revisão dessa Estratégia para impulsionar a produção de
-biocombustíveis.
-Para este feito, o Ministério dos Recursos Minerais, Petróleo e Gás por via da
-Agência Nacional de Petróleo, Gás e Biocombustíveis (ANPG) preparou uma nova
-Estratégia dos Biocombustíveis, tendo como propósito fomentar a produção e a
-utilização dos biocombustíveis em Angola. A mesma assenta em 4 (quatro)
-objectivos-chave a redução de gases de efeito de estufa (GEE), contribuição para
+primas com impacto na produção de biodiesel, biogás, hidrogénio, Combustível 
+Sustentável de Aviação (SAF) e combustíveis de baixa emissão de carbono, que 
+seriam relevantes para a diversificação da economia. Considerando que já se 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10177
+passaram 15 anos desde a aprovação da referida Estratégia e a evolução 
+observada nesse Sector a nível mundial e os adventos da transição energética, 
+tornou-se imperioso a revisão desses diplomas para proporcionar maior 
+orientação aos resultados e atracção de investimentos. Assim, o Executivo 
+orientou a revisão dessa Estratégia para impulsionar a produção de 
+biocombustíveis. 
+Para este feito, o Ministério dos Recursos Minerais, Petróleo e Gás por via da 
+Agência Nacional de Petróleo, Gás e Biocombustíveis (ANPG) preparou uma nova 
+Estratégia dos Biocombustíveis, tendo como propósito fomentar a produção e a 
+utilização dos biocombustíveis em Angola. A mesma assenta em 4 (quatro) 
+objectivos-chave a redução de gases de efeito de estufa (GEE), contribuição para 
 o crescimento económico, desenvolvimento social e exportação de produtos
-verdes. É importante destacar que para a definição da presente Estratégia foram
-consultadas as principais entidades engajadas na elaboração da Resolução do
-Conselho de Ministros nº 122/09, e procurou-se considerar as recomendações
-que dela constam, bem como a inserção de novos aspectos, tais como o contexto
-da economia mundial, adequação dos pressupostos da transição energética,
-exportação de produtos verdes, critérios de sustentabilidade e créditos de
-carbono.
-Deste modo, para a formulação da Estratégia dos Biocombustíveis, adoptou-se
-uma metodologia de trabalho que envolveu várias fases, nomeadamente: (i)
-análise global do mercado dos biocombustíveis, com destaque para os mercados
-brasileiro, americano e europeu; (ii) estudo comparativo de cinco países de
-referência, nomeadamente, Alemanha, Brasil, Indonésia, EUA e Nigéria; (iii)
-entrevistas a parceiros internos e externos; (iv) finalmente a definição da
-estratégia para o sector, onde estão identificados quatro cenários de negócio e
-a elaboração de um modelo financeiro para determinar a sua viabilidade técnica
-e económica.
-3.DIAGNÓSTICO DO SECTOR DOS BIOCOMBUSTÍVEIS
-3.1 Contexto Internacional
-No contexto internacional os biocombustíveis encontram-se numa fase de
-maturação, marcada por forte dependência de produtos de primeira geração,
-sustentados por mandatos obrigatórios de incorporação e por sectores agrícolas
-robustos, observando-se uma transição gradual para biocombustíveis avançados
-como o biogás, biometano e Combustíveis Sustentáveis de Aviação, impulsionada
-por critérios Ambientais, Sociais e de Governação (ESG). Os biocombustíveis
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10178
-desempenham, igualmente, um papel relevante na descarbonização dos
-transportes, na produção de calor e electricidade de baixo carbono.
-Os principais mercados demonstram que o sucesso do Sector depende de três
-factores críticos: (i) disponibilidade de matérias-primas competitivas, (ii)
-estabilidade regulatória de longo prazo e (iii) coordenação eficaz entre Estado,
-sector privado e instituições financeiras.
-A produção mundial de biocombustíveis líquidos atingiu volumes na ordem das
-centenas de milhares de milhões de litros, evidenciando um crescimento
-consistente impulsionado por políticas de incorporação, metas de
-descarbonização e maior procura por combustíveis de baixo carbono. Neste
-conjunto, o etanol representa aproximadamente dois terços da produção global,
-enquanto o biodiesel corresponde a cerca de um terço, confirmando a
-centralidade destes produtos na transição energética do sector dos transportes.
-Os Combustíveis Sustentáveis de Aviação (SAF) emergem como um dos
-segmentos mais dinâmicos e estratégicos do mercado global de biocombustíveis.
-Apesar de ainda representarem uma fracção reduzida do consumo total de
-Combustíveis Sustentável de Aviação, os volumes de produção têm registado
-crescimentos muito expressivos, que reflecte a elevada procura por soluções de
-descarbonização num sector reconhecido como de difícil transição. O SAF
-distingue-se pelo seu elevado valor acrescentado, forte interesse por parte de
-operadores e investidores e pelo significativo potencial de exportação, sobretudo
-quando produzido a partir de resíduos agrícolas, florestais e urbanos, com
-observância a segurança alimentar.
-Em África, os biocombustíveis encontram-se em via de desenvolvimento, apesar
-do elevado potencial agrícola e da necessidade urgente de soluções energéticas
-limpas, especialmente em contextos de baixa electrificação sendo que Angola
-reflecte este padrão, com o Sector de Biocombustíveis numa fase de
-desenvolvimento inicial, com forte dependência da biomassa tradicional e uma
-implementação ainda limitada do quadro legal existente.
-3.2 Contexto Nacional
-Angola possui condições estruturais particularmente favoráveis, incluindo
-disponibilidade de terras, clima propício, recursos hídricos e capital humano, que
-permitem o desenvolvimento progressivo e sustentável do Sector dos
-Biocombustíveis, tendo aprovado uma estratégia nacional por via da Resolução
-do Conselho de Ministros n.º 122/09, de 23 de Dezembro, complementada pela
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10179
-Lei n.º 6/10, de 23 de Abril, que define o enquadramento jurídico dos
-biocombustíveis no país.
-Essa Estratégia centra-se essencialmente na produção de biocombustíveis de
-primeira geração, não especificando outras culturas e matérias-primas com
-impacto na produção de biodiesel, biogás, hidrogénio, Combustível Sustentável
-de Aviação (SAF) e outros biocombustíveis mais avançados e de baixa emissão de
-carbono, que seriam relevantes para a diversificação da economia. Volvidos cerca
-de dezassete (17) anos desde a sua aprovação, a evolução observada no Sector a
-nível mundial e os adventos da transição energética, justificam a sua revisão e a
-indicação de uma entidade reguladora independente, sinalizando o compromisso
-do Estado com a implementação e promoção dos biocombustíveis em Angola.
-4.Formulação da Estratégia dos Biocombustíveis
-A Estratégia está centrada na produção de biocombustíveis de primeira geração,
-nomeadamente o bioetanol, biogás, biodiesel e os de segunda geração, para a
-produção de biometano, biohidrogénio a partir do biogás e Combustível
-Sustentável de Aviação (SAF) de origem biológica, utilizando matérias-primas
-como resíduos agrícolas, florestais, urbanos e oleaginosas. Esta estratégia prevê
-promover a economia circular, contribuir para a diversificação da matriz
-energética nacional, impactar de forma positiva gerando empregos e fomentar
-odesenvolvimento da agricultura e das infra-estruturas rurais.
-Para a formulação da mesma foram definidas duas fases. Na primeira fase
-sistematizaram-se as opções estratégicas, o modelo económico e a avaliação das
-opções, bem como as recomendações estratégicas. Nessa etapa, foram
-identificados os principais desafios e preocupações, incluindo a forma de
-agrupar a terceira geração (biocombustíveis de algas) e a quarta geração
-(biocombustíveis sintéticos) de biocombustíveis com base na origem ou tipo de
-biomassa (cultivos, resíduos florestais, algas e outros avanços biotecnológicos).
-A segunda fase inclui a identificação dos aspectos fundamentais abaixo indicados
-e a divulgação do Plano Estratégico às principais partes externas interessadas
-envolvidas na primeira fase.
+verdes. É importante destacar que para a definição da presente Estratégia foram 
+consultadas as principais entidades engajadas na elaboração da Resolução do 
+Conselho de Ministros nº 122/09, e procurou-se considerar as recomendações 
+que dela constam, bem como a inserção de novos aspectos, tais como o contexto 
+da economia mundial, adequação dos pressupostos da transição energética, 
+exportação de produtos verdes, critérios de sustentabilidade e créditos de 
+carbono.  
+Deste modo, para a formulação da Estratégia  dos Biocombustíveis, adoptou-se 
+uma metodologia de trabalho que envolveu várias fases, nomeadamente: (i) 
+análise global do mercado dos biocombustíveis, com destaque para os mercados 
+brasileiro, americano e europeu; (ii) estudo comparativo de cinco países de 
+referência, nomeadamente, Alemanha, Brasil, Indonésia, EUA e Nigéria; (iii) 
+entrevistas a parceiros internos e externos; (iv) finalmente a definição da 
+estratégia para o sector, onde estão identificados quatro cenários de negócio e 
+a elaboração de um modelo financeiro para determinar a sua viabilidade técnica 
+e económica. 
+3. DIAGNÓSTICO DO SECTOR DOS BIOCOMBUSTÍVEIS
+3.1 Contexto Internacional 
+No contexto internacional os biocombustíveis encontram-se numa fase de 
+maturação, marcada por forte dependência de produtos de primeira geração, 
+sustentados por mandatos obrigatórios de incorporação e por sectores agrícolas 
+robustos, observando-se uma transição gradual para biocombustíveis avançados 
+como o biogás, biometano e Combustíveis Sustentáveis de Aviação, impulsionada 
+por critérios Ambientais, Sociais e de Governação (ESG). Os biocombustíveis 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10178
+desempenham, igualmente, um papel relevante na descarbonização dos 
+transportes, na produção de calor e electricidade de baixo carbono.  
+Os principais mercados demonstram que o sucesso do Sector depende de três 
+factores críticos: (i) disponibilidade de matérias-primas competitivas, (ii) 
+estabilidade regulatória de longo prazo e (iii) coordenação eficaz entre Estado, 
+sector privado e instituições financeiras. 
+A produção mundial de biocombustíveis líquidos atingiu volumes na ordem das 
+centenas de milhares de milhões de litros, evidenciando um crescimento 
+consistente 
+impulsionado 
+por políticas 
+de 
+incorporação, metas 
+de 
+descarbonização e maior procura por combustíveis de baixo carbono. Neste 
+conjunto, o etanol representa aproximadamente dois terços da produção global, 
+enquanto o biodiesel corresponde a cerca de um terço, confirmando a 
+centralidade destes produtos na transição energética do sector dos transportes.  
+Os Combustíveis Sustentáveis de Aviação (SAF) emergem como um dos 
+segmentos mais dinâmicos e estratégicos do mercado global de biocombustíveis. 
+Apesar de ainda representarem uma fracção reduzida do consumo total de 
+Combustíveis Sustentável de Aviação, os volumes de produção têm registado 
+crescimentos muito expressivos, que reflecte a elevada procura por soluções de 
+descarbonização num sector reconhecido como de difícil transição. O SAF 
+distingue-se pelo seu elevado valor acrescentado, forte interesse por parte de 
+operadores e investidores e pelo significativo potencial de exportação, sobretudo 
+quando produzido a partir de resíduos agrícolas, florestais e urbanos, com 
+observância a segurança alimentar. 
+Em África, os biocombustíveis encontram-se em via de desenvolvimento, apesar 
+do elevado potencial agrícola e da necessidade urgente de soluções energéticas 
+limpas, especialmente em contextos de baixa electrificação sendo que Angola 
+reflecte este padrão, com o Sector de Biocombustíveis numa fase de 
+desenvolvimento inicial, com forte dependência da biomassa tradicional e uma 
+implementação ainda limitada do quadro legal existente. 
+3.2 Contexto Nacional 
+Angola possui condições estruturais particularmente favoráveis, incluindo 
+disponibilidade de terras, clima propício, recursos hídricos e capital humano, que 
+permitem o desenvolvimento progressivo e sustentável do Sector dos 
+Biocombustíveis, tendo aprovado uma estratégia nacional por via da Resolução 
+do Conselho de Ministros n.º 122/09, de 23 de Dezembro, complementada pela 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10179
+Lei n.º 6/10, de 23 de Abril, que define o enquadramento jurídico dos 
+biocombustíveis no país.  
+Essa Estratégia centra-se essencialmente na produção de biocombustíveis de 
+primeira geração, não especificando outras culturas e matérias-primas com 
+impacto na produção de biodiesel, biogás, hidrogénio, Combustível Sustentável 
+de Aviação (SAF) e outros biocombustíveis mais avançados e de baixa emissão de 
+carbono, que seriam relevantes para a diversificação da economia. Volvidos cerca 
+de dezassete (17) anos desde a sua aprovação, a evolução observada no Sector a 
+nível mundial e os adventos da transição energética, justificam a sua revisão e a 
+indicação de uma entidade reguladora independente, sinalizando o compromisso 
+do Estado com a implementação e promoção dos biocombustíveis em Angola. 
+4. Formulação da Estratégia dos Biocombustíveis
+A Estratégia está centrada na produção de biocombustíveis de primeira geração, 
+nomeadamente o bioetanol, biogás, biodiesel e os de segunda geração, para a 
+produção de biometano, biohidrogénio a partir do biogás e Combustível 
+Sustentável de Aviação (SAF) de origem biológica, utilizando matérias-primas 
+como resíduos agrícolas, florestais, urbanos e oleaginosas. Esta estratégia prevê 
+promover a economia circular, contribuir para a diversificação da matriz 
+energética nacional, impactar de forma positiva gerando empregos e fomentar 
+o desenvolvimento da agricultura e das infra-estruturas rurais.
+Para a formulação da mesma foram definidas duas fases. Na primeira fase 
+sistematizaram-se as opções estratégicas, o modelo económico e a avaliação das 
+opções, bem como as recomendações estratégicas. Nessa etapa, foram 
+identificados os principais desafios e preocupações, incluindo a forma de 
+agrupar a terceira geração (biocombustíveis de algas) e a quarta geração 
+(biocombustíveis sintéticos) de biocombustíveis com base na origem ou tipo de 
+biomassa (cultivos, resíduos florestais, algas e outros avanços biotecnológicos). 
+A segunda fase inclui a identificação dos aspectos fundamentais abaixo indicados 
+e a divulgação do Plano Estratégico às principais partes externas interessadas 
+envolvidas na primeira fase. 
 i) Estrutura de Suporte
 ii) Matéria-prima
 iii) Produtos acabados
 iv) Economia e Investimentos
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10180
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10180
 v) Terra e Tecnologias
 vi) Infra-estruturas
 vii) Capital Humano
-Esses aspectos são essenciais para o desenvolvimento sustentável do Sector dos
-Biocombustíveis em Angola.
-4.1 Visão
-Tornar Angola em uma referência regional na produção sustentável de
-biocombustíveis.
-4.2 Missão
-Produzir biocombustíveis e derivados para mitigar os gases de efeito de estufa,
-diversificar os fluxos de receitas e a matriz energética, promovendo assim o
-crescimento económico e o bem-estar social.
-4.3 Objectivos
-A Estratégia dos Biocombustíveis estabeleceu dois níveis de objectivos, um (1)
-geral e quatro (4) específicos, que a seguir se apresentam com as respectivas
-acções ou linhas orientadoras a serem desenvolvidas.
-4.3.1 Objectivo geral
-O objectivo geral da Estratégia dos Biocombustíveis para Angola é estabelecer
-um modelo de negócio de biocombustíveis para diversificação da matriz
-energética e económica nacional.
-Para se alcançar este objectivo será necessário atrair investimentos privados
-para as energias verdes, com ênfase nos biocombustíveis, contribuir para o
-desenvolvimento das comunidades rurais, por meio da integração dos
-produtores agrícolas e alinhar o sector petrolífero com a transição energética,
-promovendo a descarbonização dos activos actuais.
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10181
-4.3.2 Objectivos específicos
-Os objectivos específicos para a Estratégia dos Biocombustíveis em Angola são:
+Esses aspectos são essenciais para o desenvolvimento sustentável do Sector dos 
+Biocombustíveis em Angola. 
+4.1 Visão 
+Tornar Angola em uma referência regional na produção sustentável de 
+biocombustíveis. 
+4.2 Missão 
+Produzir biocombustíveis e derivados para mitigar os gases de efeito de estufa, 
+diversificar os fluxos de receitas e a matriz energética, promovendo assim o 
+crescimento económico e o bem-estar social. 
+4.3 Objectivos 
+A Estratégia dos Biocombustíveis estabeleceu dois níveis de objectivos, um (1) 
+geral e quatro (4) específicos, que a seguir se apresentam com as respectivas 
+acções ou linhas orientadoras a serem desenvolvidas. 
+4.3.1 Objectivo geral 
+O objectivo geral da Estratégia dos Biocombustíveis para Angola é estabelecer 
+um modelo de negócio de biocombustíveis para diversificação da matriz 
+energética e económica nacional. 
+Para se alcançar este objectivo será necessário atrair investimentos privados 
+para as energias verdes, com ênfase nos biocombustíveis, contribuir para o 
+desenvolvimento das comunidades rurais, por meio da integração dos 
+produtores agrícolas e alinhar o sector petrolífero com a transição energética, 
+promovendo a descarbonização dos activos actuais. 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10181
+4.3.2 Objectivos específicos 
+Os objectivos específicos para a Estratégia dos Biocombustíveis em Angola são: 
 a) Reduzir as emissões de gases de efeito de estufa (GEE):
 i. Diminuir as emissões de gases de efeito de estufa (GEE) é fundamental
 para a sustentabilidade ambiental;
 ii. Melhorar a eficiência energética, promoção da utilização das energias
 renováveis, e práticas sustentáveis em diversos sectores tais como
 agricultura, indústria, construção, pescas, ambiente, etc.
-b)Contribuir para o Crescimento Económico:
+b) Contribuir para o Crescimento Económico:
 i. A estratégia delineada considera políticas que impulsionem o crescimento
 económico, como investimentos em infra-estruturas, indústria e
 comércio;
@@ -386,25 +465,28 @@ i. Criar políticas que promovam o bem-estar social das populações
 social);
 ii. Promover e expandir a electrificação rural, no âmbito dos sistemas
 eléctricos isolados.
-d)Exportação de Produtos Verdes:
-Explorar e/ou produzir produtos sustentáveis para impulsionar as exportações
-das energias verdes.
-4.3.3 Princípios orientadores
-Os princípios orientadores que norteiam as opções adoptadas nesta estratégia
-baseiam-se nas disposições das Leis de Base do Ambiente (Lei n.° 5/98, de 19 de
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10182
-Junho), de Terras (Lei n.º 9/04, de 9 de Novembro), de Bases do
-Desenvolvimento Agrário (Lei n.°15/05, de 7 de Dezembro), do Investimento
-Privado (Lei n.º 10/18, de 26 de Junho) e na Estratégia de Combate a Pobreza
-(Resolução n.° 9/04, de 4 de Julho).
-Os princípios que regem esta estratégia são os seguintes:
+d) Exportação de Produtos Verdes:
+Explorar e/ou produzir produtos sustentáveis para impulsionar as exportações 
+das energias verdes. 
+4.3.3 Princípios orientadores 
+Os princípios orientadores que norteiam as opções adoptadas nesta estratégia 
+baseiam-se nas disposições das Leis de Base do Ambiente (Lei n.° 5/98, de 19 de 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10182
+Junho), de Terras (Lei n.º 9/04, de 9 de Novembro), de Bases do 
+Desenvolvimento Agrário (Lei n.°15/05, de 7 de Dezembro), do Investimento 
+Privado (Lei n.º 10/18, de 26 de Junho) e na Estratégia de Combate a Pobreza 
+(Resolução n.° 9/04, de 4 de Julho).  
+Os princípios que regem esta estratégia são os seguintes: 
 a) Sustentabilidade ambiental, social e governança (ESG): a produção de
 biocombustíveis deverá avaliar o impacto ambiental e socioeconómico
 que inclui entre outros aspectos a gestão de emissões de gases de efeito
 de estufa (GEE), uso eficiente da terra, água e energia, protecção da
 biodiversidade e dos ecossistemas, gestão de resíduos e mitigação das
 alterações climáticas;
-b)Diversificação e segurança energética: referem-se as duas dimensões
+b) Diversificação e segurança energética: referem-se as duas dimensões
 complementares da política e gestão de energia, que consistem na
 ampliação das fontes de suprimento e na garantia de que o sistema
 energético seja confiável, acessível e resiliente diante de riscos;
@@ -414,9 +496,15 @@ locais, contribuindo para o desenvolvimento económico, social e
 ambiental dos territórios. Estes benefícios resultam da integração das
 famílias, agricultores, cooperativas e governos locais na cadeia de valor da
 biomassa e da energia;
-d)Segurança alimentar e uso sustentável dos recursos naturais: são pilares
+d) Segurança alimentar e uso sustentável dos recursos naturais: são pilares
 essenciais para o desenvolvimento económico e social. A implementação
-de projectos de biocombustíveis deve, portanto, assegurar
+de 
+projectos 
+de 
+biocombustíveis 
+deve, 
+portanto, 
+assegurar
 simultaneamente a protecção da produção alimentar e a preservação
 ambiental. É fundamental que a expansão da energia renovável contribua
 para o progresso económico, sem comprometer o abastecimento de
@@ -429,7 +517,10 @@ utilizar os recursos de forma eficiente e reduzir desperdícios, privilegiando
 matérias-primas residuais para transformar resíduos em recursos e
 diminuir emissões, assegurando um balanço ambiental, económico e
 social positivo rumo a uma economia de baixo carbono;
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10183
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10183
 f) Eficiência energética e económica: a produção de biocombustíveis deve
 garantir o uso racional de energia e recursos financeiros, reduzindo perdas
 e adoptando tecnologias eficientes que diminuam custos e emissões,
@@ -438,41 +529,44 @@ competitividade e sustentabilidade do sector;
 g) Cooperação inter-sectorial e simplificação administrativa: colaboração
 entre sectores para atingir objectivos comuns de forma eficiente, com
 processos institucionais mais simplificados e transparentes;
-h)Promoção da investigação, desenvolvimento e inovação: a dinâmica dos
+h) Promoção da investigação, desenvolvimento e inovação: a dinâmica dos
 biocombustíveis deve apoiar-se no avanço científico e tecnológico,
 promovendo novas matérias-primas e processos mais eficientes,
 avaliando os ganhos diretos e os impactos indiretos das inovações para
 garantir a evolução contínua e sustentável do sector.
-4.4 Metas
-Tendo em conta os objectivos específicos para o Sector dos Biocombustíveis e
-com base no modelo económico elaborado, foram definidas as seguintes metas:
+4.4 Metas 
+Tendo em conta os objectivos específicos para o Sector dos Biocombustíveis e 
+com base no modelo económico elaborado, foram definidas as seguintes metas: 
 a) Iniciar a produção dos biocombustíveis até ao ano 2030;
-b)Contribuir para o crescimento económico com uma receita acumulada
+b) Contribuir para o crescimento económico com uma receita acumulada
 estimada em cerca de 50 Mil Milhões de Dólares até ao ano de 2050;
 c) Criar cerca de 2 Milhões de postos de trabalho até ao ano de 2050.
-4.5 Pilares da Estratégia
-Considerando os objectivos acima mencionados, foram definidos quatro pilares
-que comportam as principais acções necessárias para desenvolver e materializar
-a Estratégia, a saber: I. Quadro Legal e de Incentivos ao Investimento; II. Infra-
-estruturas; III. Desenvolvimento social; IV. Exportação de Fontes de Energias
-Verdes.
-Para cada um dos pilares acima identificados serão desenvolvidas acções a curto,
-médio e longo prazo.
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10184
-I. Estabelecimento de um Quadro Legal e de Incentivos ao Investimento:
-A formulação de políticas, legislação e regulação para o Sector dos
-Biocombustíveis tem um papel crucial, especialmente para atrair/captar
-investimentos e garantir a segurança e o retorno do investimento.
-Acções Identificadas:
+4.5 Pilares da Estratégia 
+Considerando os objectivos acima mencionados, foram definidos quatro pilares 
+que comportam as principais acções necessárias para desenvolver e materializar 
+a Estratégia, a saber: I.  Quadro Legal e de Incentivos ao Investimento; II. Infra-
+estruturas; III. Desenvolvimento social; IV. Exportação de Fontes de Energias 
+Verdes. 
+Para cada um dos pilares acima identificados serão desenvolvidas acções a curto, 
+médio e longo prazo. 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10184
+I. Estabelecimento de um Quadro Legal e de Incentivos ao Investimento: 
+A formulação de políticas, legislação e regulação para o Sector dos 
+Biocombustíveis tem um papel crucial, especialmente para atrair/captar 
+investimentos e garantir a segurança e o retorno do investimento.  
+Acções Identificadas: 
 a) Reajustar o quadro legal existente no sentido de torná-lo mais atractivo ao
 investimento;
-b)Criar zonas económicas/aldeias bioenergéticas: O objectivo é definir e
+b) Criar zonas económicas/aldeias bioenergéticas: O objectivo é definir e
 mapear áreas designadas com incentivos e regulamentos especiais para os
 investidores;
 c) Estabelecer políticas de preço competitivo para os biocombustíveis. Isso
 incentiva a produção interna e garante preços justos para produtores e
 consumidores;
-d)Criar mecanismos de compensação sobre o carbono (licenças de emissões):
+d) Criar mecanismos de compensação sobre o carbono (licenças de emissões):
 Essa medida visa impulsionar e promover a produção de biocombustíveis,
 oferecendo incentivos financeiros para a redução de emissões de carbono;
 e) Criar mecanismos jurídico-legais e fiscais, para incentivar a agricultura
@@ -482,29 +576,39 @@ mobilização de investimentos;
 g) Desenvolver mecanismos institucionais, legais, fiscais e aduaneiros de
 estímulo à produção independente de energia, bem como a auto-produção
 de energia eléctrica;
-h)Criar um sistema de licenciamento ágil e centralizado (simplificação de
+h) Criar um sistema de licenciamento ágil e centralizado (simplificação de
 processos administrativos) para reduzir a burocracia e facilitar o
 investimento. Isso pode incluir um "balcão único" para investidores do
 sector de biocombustíveis;
 i) Desenvolver processo de produção de baixo custo para assegurar preços de
 mercado competitivos.
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10185
-II.Desenvolvimento de Infra-Estruturas
-Devido a necessidade de se criar infra-estruturas e/ou adaptar as existentes para
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10185
+II. Desenvolvimento de Infra-Estruturas
+Devido a necessidade de se criar infra-estruturas e/ou adaptar as existentes para 
 o desenvolvimento dos combustíveis verdes propostos, foram identificadas as
-seguintes acções:
+seguintes acções: 
 a) Desenvolver tecnologias e infra-estruturas de transporte, energia e
 telecomunicações dedicadas ao Sector dos Biocombustíveis;
-b)Reaproveitar as infra-estruturas e os activos existentes (activos de petróleo
+b) Reaproveitar as infra-estruturas e os activos existentes (activos de petróleo
 e gás não utilizados): reutilizar as infra-estruturas existentes para obter
 ganhos rápidos sem grandes investimentos iniciais e contribuir para o
 alcance das metas de redução de gases de efeito estufa (GEE);
-c) Recorrer ao financiamento nacional e internacional para o
+c) Recorrer 
+ao 
+financiamento 
+nacional 
+e 
+internacional 
+para 
+o
 desenvolvimento de infra-estruturas: atrair investimentos para o Sector e
 fornecer recursos financeiros para as infra-estruturas necessárias, além de
 transferência de conhecimento para a produção com qualidade de
 biocombustíveis em Angola;
-d)Incentivar o desenvolvimento e expansão de biorefinarias de pequeno e
+d) Incentivar o desenvolvimento e expansão de biorefinarias de pequeno e
 médio porte em diferentes zonas rurais de Angola, promovendo a produção
 descentralizada e o desenvolvimento económico local;
 e) Explorar sinergias entre a produção de biocombustíveis e outras energias
@@ -513,29 +617,36 @@ reduzir custos de energia;
 f) Promover, a nível nacional, o desenvolvimento de redes integradas de
 aproveitamento e transformação de resíduos, no quadro da política
 energética nacional.
-Com base no pilar acima (desenvolvimento de infra-estruturas), será necessário
-investimento público ou privado em biorefinarias de pequeno, médio e grande
-porte para a produção de biocombustíveis de primeira e segunda geração.
-III.Desenvolvimento Social
-O desenvolvimento social é uma prioridade para Angola, especialmente para as
-comunidades rurais. A Estratégia dos Biocombustíveis pode oferecer soluções
-para algumas limitações internas, como baixas taxas de electrificação e baixo
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10186
-desenvolvimento social. Para isso, foram identificadas as seguintes acções para
-estimular a criação de novos postos de trabalho e o crescimento das
-comunidades:
+Com base no pilar acima (desenvolvimento de infra-estruturas), será necessário 
+investimento público ou privado em biorefinarias de pequeno, médio e grande 
+porte para a produção de biocombustíveis de primeira e segunda geração. 
+III. Desenvolvimento Social
+O desenvolvimento social é uma prioridade para Angola, especialmente para as 
+comunidades rurais. A Estratégia dos Biocombustíveis pode oferecer soluções 
+para algumas limitações internas, como baixas taxas de electrificação e baixo 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10186
+desenvolvimento social. Para isso, foram identificadas as seguintes acções para 
+estimular a criação de novos postos de trabalho e o crescimento das 
+comunidades: 
 a) Criar programas específicos de formação e treinamento para os agricultores
 e comunidades rurais sobre o cultivo de matérias-primas para os
 biocombustíveis, como palma, cana-de-açúcar e oleaginosas;
-b)Incentivar a integração de pequenos agricultores (fortalecimento da
+b) Incentivar a integração de pequenos agricultores (fortalecimento da
 agricultura familiar) na cadeia de produção, oferecendo incentivos e apoio
 técnico para melhorar a produtividade e garantir o fornecimento contínuo
 de biomassa;
-c) Introduzir práticas de agricultura regenerativa (programas de
+c) Introduzir práticas 
+de 
+agricultura 
+regenerativa 
+(programas de
 sustentabilidade) que não só aumentem a produção de biomassa, mas
 também melhorem a qualidade do solo e a gestão dos recursos hídricos,
 aumentando a resiliência das comunidades rurais;
-d)Implementar um modelo de formação técnica e investigação para apoiar a
+d) Implementar um modelo de formação técnica e investigação para apoiar a
 política de promoção da empregabilidade nas zonas de intervenção do
 projecto;
 e) Criar planos de formação específicos para atender às necessidades da
@@ -546,12 +657,15 @@ oferecendo formação contínua por meio de eventos e oportunidades de
 incentivo ao emprego com parceiros e interessados;
 g) Promover e expandir a electrificação das zonas rurais, no âmbito dos
 sistemas eléctricos isolados;
-h)Adoptar o Serviço Integrado de Atendimento ao Cidadão (SIAC) para
+h) Adoptar o Serviço Integrado de Atendimento ao Cidadão (SIAC) para
 oferecer suporte ao Sector de Biocombustíveis em todo o país, através de
 um guichet único para licenciamento dos serviços incorporados;
 i) Desenvolver um plano de comunicação para sensibilizar e envolver os
 actores da cadeia de valor dos biocombustíveis;
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10187
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10187
 j) Utilizar a metodologia de Formação Itinerante para atender às localidades
 sem centros de formação, com a contribuição do INEFOP, ENAPP e SAPIENS,
 realizando um levantamento e diagnóstico preciso das necessidades
@@ -563,19 +677,19 @@ l) Diversificar a economia e promover empregos com foco nas zonas rurais,
 aproveitando o comércio e a cooperação internacional;
 m) Promover a requalificação das áreas rurais para gerar valor para o
 desenvolvimento social nas comunidades;
-n)Adoptar princípios de economia circular, utilizando resíduos para
+n) Adoptar princípios de economia circular, utilizando resíduos para
 biocombustíveis avançados e reduzindo a poluição ambiental;
-o)Realizar inspecções mais rigorosas das condições de trabalho e formação
+o) Realizar inspecções mais rigorosas das condições de trabalho e formação
 para aprimorar as condições de trabalho no sector agrícola.
-IV.Exportação de Energia Verde
-As exportações devem ser promovidas, para atrair capital estrangeiro e
-fomentar o desenvolvimento do Sector dos Biocombustíveis, atraindo
-investimentos que apoiem os objectivos económicos do país sem comprometer
-odesenvolvimento local. Para isso, foram identificadas as seguintes acções:
+IV. Exportação de Energia Verde
+As exportações devem ser promovidas, para atrair capital estrangeiro e 
+fomentar o desenvolvimento do Sector dos Biocombustíveis, atraindo 
+investimentos que apoiem os objectivos económicos do país sem comprometer 
+o desenvolvimento local. Para isso, foram identificadas as seguintes acções:
 a) Identificar regiões de procura internacional para o hidrogénio, amónia
 verde e bio/SAF: buscar oportunidades de mercado onde a procura por
 combustíveis verdes é alta;
-b)Diversificar a matriz das exportações de energia, reduzindo a dependência
+b) Diversificar a matriz das exportações de energia, reduzindo a dependência
 dos combustíveis fósseis e os riscos geopolíticos associados: diversificar as
 fontes de receitas de exportação para o Estado Angolano;
 c) Identificar parceiros internacionais (compradores): enquanto se criam as
@@ -583,8 +697,11 @@ condições para o processamento e refinação da biomassa em Angola,
 deverão ser criados incentivos para que os compradores estabeleçam
 vínculos directos com os produtores locais, reduzindo o risco de
 investimento e aumentando os rendimentos para os pequenos agricultores;
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10188
-d)Estabelecer acordos para exportações: promover a exportação de
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10188
+d) Estabelecer acordos para exportações: promover a exportação de
 biocombustíveis e posicionar Angola como um modelo para outros países
 africanos, sem negligenciar a sustentabilidade ambiental;
 e) Criar oportunidades de negócios e estabelecer parcerias robustas entre as
@@ -596,42 +713,45 @@ de redução de carbono;
 g) Criar mecanismos para que os biocombustíveis angolanos recebam
 certificações internacionais de sustentabilidade, como a certificação da
 união europeia, para aumentar sua competitividade nos mercados globais;
-h)Explorar o potencial de Angola para a produção de biohidrogénio a partir
+h) Explorar o potencial de Angola para a produção de biohidrogénio a partir
 de biomassa, visando a exportação para os países com alta demanda por
 hidrogénio verde;
 i) Criar indicadores de desempenho claros para monitorar o progresso da
 implementação da Estratégia, tais como quantidade de biocombustíveis
 produzidos, emissões de gases de efeito de estufa evitadas, empregos
 gerados e investimentos atraídos;
-4.6 Modelo Económico
-Para a análise económica da presente Estratégia, foi elaborado um modelo
-económico com três elementos principais: a curva de oferta, a curva de demanda
-e o preço de equilíbrio. Utilizaram-se informações provenientes do Ministério do
-Planeamento, Banco Mundial e do Instituto Nacional de Estatística, bem como
-alguns pressupostos inerentes à construção desse modelo. Com base no referido
-modelo, foram realizadas diferentes simulações e adoptou-se o cenário que
-inclui a utilização dos biocombustíveis convencionais (biodiesel, bioetanol,
-biogás) e biocombustíveis avançados (Combustível Sustentável de Aviação -
-SAF).
-A Estratégia será implementada a médio e longo prazos e terá um impacto
-positivo no desenvolvimento socioeconómico de Angola, onde existe o potencial
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10189
-agrícola de cerca de 35 milhões de hectares disponíveis e com uso prospectivo
-de cerca de 11 milhões de hectares para culturas com fins energéticos.
-A Estratégia visa o mercado interno e o externo, com destaque para os Sectores
-de Transporte, Eléctrico, Indústria e Agrícola.
-5.Análise SWOT
-Tendo em consideração todas as informações reunidas acima, procedeu-se ao
-desenvolvimento de uma análise SWOT, na qual foram identificadas as forças,
-fraquezas, oportunidades e ameaças do Sector dos Biocombustíveis em Angola.
-5.1 Forças
-Em primeiro lugar, começando pelas principais forças para a sustentabilidade do
-negócio de biocombustíveis, foi possível identificar as seguintes:
+4.6 Modelo Económico 
+Para a análise económica da presente Estratégia, foi elaborado um modelo 
+económico com três elementos principais: a curva de oferta, a curva de demanda 
+e o preço de equilíbrio. Utilizaram-se informações provenientes do Ministério do 
+Planeamento, Banco Mundial e do Instituto Nacional de Estatística, bem como 
+alguns pressupostos inerentes à construção desse modelo. Com base no referido 
+modelo, foram realizadas diferentes simulações e adoptou-se o cenário que 
+inclui a utilização dos biocombustíveis convencionais (biodiesel, bioetanol, 
+biogás) e biocombustíveis avançados (Combustível Sustentável de Aviação - 
+SAF).  
+A Estratégia será implementada a médio e longo prazos e terá um impacto 
+positivo no desenvolvimento socioeconómico de Angola, onde existe o potencial 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10189
+agrícola de cerca de 35 milhões de hectares disponíveis e com uso prospectivo 
+de cerca de 11 milhões de hectares para culturas com fins energéticos.  
+A Estratégia visa o mercado interno e o externo, com destaque para os Sectores 
+de Transporte, Eléctrico, Indústria e Agrícola. 
+5. Análise SWOT
+Tendo em consideração todas as informações reunidas acima, procedeu-se ao 
+desenvolvimento de uma análise SWOT, na qual foram identificadas as forças, 
+fraquezas, oportunidades e ameaças do Sector dos Biocombustíveis em Angola. 
+5.1 Forças 
+Em primeiro lugar, começando pelas principais forças para a sustentabilidade do 
+negócio de biocombustíveis, foi possível identificar as seguintes: 
 a) A elevada taxa de crescimento demográfico, especialmente nas zonas rurais
 e nos segmentos demográficos mais jovens, significa que haverá um maior
 potencial de mão de obra para a produção de matérias-primas para os
 biocombustíveis;
-b)Posição geográfica favorável para construir uma forte cooperação com
+b) Posição geográfica favorável para construir uma forte cooperação com
 outros países regionais, sul-americanos e europeus para a exportação de
 biocombustíveis, com destaque para as seguintes:
 i. Longa linha costeira que pode permitir o fluxo de biocombustíveis, bem
@@ -644,39 +764,45 @@ iii. As iniciativas existentes para a construção de gasodutos internacionais
 iv. Aproveitamento de infra-estruturas de suporte ao Sector de Petróleo e
 Gás: os gasodutos e refinarias poderão ser reconvertidos parcialmente
 para a produção de biocombustíveis e produtos verdes.
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10190
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10190
 c) A elevada disponibilidade de resíduos urbanos poderão constituir uma
 oportunidade para melhorar a qualidade de vida nas cidades;
-d)A elevada disponibilidade de resíduos florestais e agrícolas poderão ser
+d) A elevada disponibilidade de resíduos florestais e agrícolas poderão ser
 utilizados para a produção de biocombustíveis;
 e) A elevada disponibilidade de terras aráveis subutilizadas e de capital
 humano para explorar os solos;
 f) Condições edafoclimáticas atractivas (o clima tropical é propício à produção
 de matérias-primas que podem gerar biocombustíveis);
 g) Fortes incentivos para a melhoria do sector da agricultura e florestas.
-5.2 Fraquezas
-Considerando os principais pontos de melhoria a que se deve ter atenção, foram
-identificadas as seguintes fraquezas:
+5.2 Fraquezas 
+Considerando os principais pontos de melhoria a que se deve ter atenção, foram 
+identificadas as seguintes fraquezas: 
 a) A insuficiência de infraestruturas logísticas, de redes de transportes, de
 sistemas de gestão de resíduos eficientes e de eletrificação rural;
-b)Atraso na definição de zonas agro-ecológicas para o cultivo de culturas
+b) Atraso na definição de zonas agro-ecológicas para o cultivo de culturas
 energéticas;
 c) Inexistência de regulamentação actualizada ao contexto actual da transição
 energética e redução de emissões de gases de efeito estufa;
-d)Inexistência de experiência das comunidades rurais no cultivo de plantas
+d) Inexistência de experiência das comunidades rurais no cultivo de plantas
 oleaginosas para fins energéticos.
-5.3 Oportunidades
-Em Angola, a implementação do Sector dos Biocombustíveis apresenta diversas
-oportunidades que devem ser devidamente exploradas e aproveitadas:
+5.3 Oportunidades 
+Em Angola, a implementação do Sector dos Biocombustíveis apresenta diversas 
+oportunidades que devem ser devidamente exploradas e aproveitadas: 
 a) Os resíduos e subprodutos da produção agrícola poderão ser utilizados para
 a produção de biocombustíveis e por esta via estimular o aumento da
 produção de alimentos e a fixação da população no meio rural;
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10191
-b)Reduzir a dependência ao Sector de Petróleo e Gás e criar um mercado de
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10191
+b) Reduzir a dependência ao Sector de Petróleo e Gás e criar um mercado de
 energia mais diversificado e sustentável;
 c) Aumento da empregabilidade nos diversos segmentos da cadeia de valor
 dos biocombustíveis;
-d)Aumento de infraestruturas de suporte a cadeia de valor com realce para
+d) Aumento de infraestruturas de suporte a cadeia de valor com realce para
 as zonas rurais onde a actividade poderá ser realizada;
 e) Reduzir as emissões de gases de efeito de estufa nos Sectores de Transporte
 e Indústria, assim como o cumprimento das metas de sustentabilidade
@@ -686,151 +812,171 @@ rurais sem ligação à rede, através da utilização dos resíduos rurais ou d
 culturas energéticas;
 g) Explorar novas matérias primas agrícolas, em particular de espécies nativas
 para a produção de biocombustíveis;
-h)Prevê-se o crescimento internacional das necessidades de investimento e
+h) Prevê-se o crescimento internacional das necessidades de investimento e
 de procura de produtos "verdes" a longo prazo, como o hidrogénio e o SAF;
 i) Desenvolver legislação e regulamentação específicas de forma a atrair
 investimentos para o Sector dos Biocombustíveis;
 j) Estímulo para financiamentos à investigação científica e desenvolvimento
 tecnológico nacional.
-5.4 Ameaças
-A implementação do Sector dos Biocombustíveis em Angola poderá enfrentar as
-seguintes ameaças:
+5.4 Ameaças 
+A implementação do Sector dos Biocombustíveis em Angola poderá enfrentar as 
+seguintes ameaças: 
 a) Os elevados custos das tecnologias de conversão de biocombustíveis
 podem colocar desafios importantes aos investidores;
-b)O tempo necessário para optimização de infraestruturas críticas par ao
+b) O tempo necessário para optimização de infraestruturas críticas par ao
 suporte do Sector dos Biocombustíveis;
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10192
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10192
 c) A produção de biocombustíveis estará sujeita ao amplo debate social
 devido a percepção da existência de concorrência entre a produção dos
 biocombustíveis e a segurança alimentar, assim como na utilização veicular
 da mistura com os combustíveis fósseis.
-6.Impacto dos Biocombustíveis
-Com base nos pressupostos delineados para a Estratégia dos Biocombustíveis
-são reduzidas as emissões de gases com efeito de estufa, criar-se-á um mercado
-de exportação de produtos verdes e espera-se uma contribuição importante no
-crescimento económico e social do país.
-Para o desenvolvimento social, considerando os dados do Instituto Nacional de
-Estatística e do Banco Mundial, actualmente, cerca de 35% dos empregos
-provêm do Sector Agrícola. Com a implementação do Sector dos
-Biocombustíveis em toda a sua cadeia de valor, estima-se uma contribuição de
-aproximadamente 2 milhões de novos empregos directos e indirectos,
-principalmente para o Sector Agrícola.
-Quanto ao último objectivo referido na secção sobre a exportação dos produtos
-verdes, estima-se a geração de uma receita acumulada de cerca de 50 mil
-milhões de dólares americanos com a comercialização de Combustível
-Sustentável de Aviação (SAF). É importante destacar que pretende-se produzir
-aproximadamente 15 milhões de toneladas de SAF até ao ano de 2050. Para tal
-efeito, será necessária uma área estimada de aproximadamente 11 milhões de
-hectares para produção de matéria-prima.
-Desta forma, Angola poderá cumprir com alguns compromissos, tais como:
+6. Impacto dos Biocombustíveis
+Com base nos pressupostos delineados para a Estratégia dos Biocombustíveis 
+são reduzidas as emissões de gases com efeito de estufa, criar-se-á um mercado 
+de exportação de produtos verdes e espera-se uma contribuição importante no 
+crescimento económico e social do país. 
+Para o desenvolvimento social, considerando os dados do Instituto Nacional de 
+Estatística e do Banco Mundial, actualmente, cerca de 35% dos empregos 
+provêm do Sector Agrícola. Com a implementação do Sector dos 
+Biocombustíveis em toda a sua cadeia de valor, estima-se uma contribuição de 
+aproximadamente 2 milhões de novos empregos directos e indirectos, 
+principalmente para o Sector Agrícola. 
+Quanto ao último objectivo referido na secção sobre a exportação dos produtos 
+verdes, estima-se a geração de uma receita acumulada de cerca de 50 mil 
+milhões de dólares americanos com a comercialização de Combustível 
+Sustentável de Aviação (SAF). É importante destacar que pretende-se produzir 
+aproximadamente 15 milhões de toneladas de SAF até ao ano de 2050. Para tal 
+efeito, será necessária uma área estimada de aproximadamente 11 milhões de 
+hectares para produção de matéria-prima. 
+Desta forma, Angola poderá cumprir com alguns compromissos, tais como: 
 a) Diversificar a matriz energética nacional;
-b)Potencializar o sector agrícola capaz de suportar a produção de
+b) Potencializar o sector agrícola capaz de suportar a produção de
 biocombustíveis, melhorar a segurança alimentar e atrair/fixar a população
 rural nos centros de transformação e produção dos biocombustíveis no
 sector produtivo;
 c) Eliminar a necessidade de importação de biocombustíveis;
-d)Diversificar as fontes de receitas do país com exportação de produtos
+d) Diversificar as fontes de receitas do país com exportação de produtos
 verdes;
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10193
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10193
 e) Promover o desenvolvimento social;
 f) Contribuir para o alcance das metas de redução de gases de efeitos de
 estufa;
 g) Fomentar a participação do conteúdo local na cadeia de valor dos
 biocombustíveis;
-h)Promover o desenvolvimento do capital humano.
-7.Perspectivas sobre as Biorefinarias
-Com base nos pilares que sustentam os objectivos da presente Estratégia, com
-destaque para o desenvolvimento das infra-estruturas nacionais e o
-desenvolvimento interno, será necessário investir em biorefinarias de pequena,
-média e grande dimensões/capacidade de processamento para a produção de
-biocombustíveis de primeira e de segunda gerações.
-As biorefinarias são instalações que integram processos de conversão de
-biomassa como matéria-prima, dando origem a uma gama ampla de produtos
-de base biológica, incluindo:
-i. Biocombustíveis (como etanol, biodiesel, biogás e SAF);
-ii. Insumos químicos (como ácidos orgânicos, solventes e polímeros);
-iii. Materiais (como plásticos biodegradáveis e fibras naturais);
-iv. Alimentos (como proteínas e ingredientes funcionais);
-v. Ração para animais;
-vi. Energia eléctrica com o aproveitamento do calor a partir de resíduos de
+h) Promover o desenvolvimento do capital humano.
+7. Perspectivas sobre as Biorefinarias
+Com base nos pilares que sustentam os objectivos da presente Estratégia, com 
+destaque para o desenvolvimento das infra-estruturas nacionais e o 
+desenvolvimento interno, será necessário investir em biorefinarias de pequena, 
+média e grande dimensões/capacidade de processamento para a produção de 
+biocombustíveis de primeira e de segunda gerações. 
+As biorefinarias são instalações que integram processos de conversão de 
+biomassa como matéria-prima, dando origem a uma gama ampla de produtos 
+de base biológica, incluindo: 
+i.
+Biocombustíveis (como etanol, biodiesel, biogás e SAF);
+ii.
+Insumos químicos (como ácidos orgânicos, solventes e polímeros);
+iii.
+Materiais (como plásticos biodegradáveis e fibras naturais);
+iv.
+Alimentos (como proteínas e ingredientes funcionais);
+v.
+Ração para animais;
+vi.
+Energia eléctrica com o aproveitamento do calor a partir de resíduos de
 biomassa.
-Essas biorefinarias desempenham um papel crucial na transição para uma
-economia mais sustentável, aproveitando os recursos naturais de forma
-eficiente e reduzindo a dependência de combustíveis fósseis.
-Pretende-se implementar as biorefinarias a médio e longo prazo devido aos
-recursos e tecnologias envolvidos. Essas instalações convertem biomassa em
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10194
-biocombustíveis, produtos químicos e devem ser capazes de produzir múltiplos
-produtos, aproveitando as diferenças nos componentes intermédios da
-biomassa.
-Para a implementação e consolidação das biorefinarias, instalações industriais
-complexas que requerem tecnologias modernas e processos biotécnicos
-específicos, será necessário o apoio e/ou envolvimento do Executivo angolano.
-8.Considerações finais
-A presente proposta de Estratégia dos Biocombustíveis foi desenvolvida em
-alinhamento com os instrumentos do sistema de planeamento nacional,
-designadamente o Plano de Desenvolvimento Nacional (PDN) e a Estratégia de
-longo prazo de Angola 2050, desde a identificação do potencial da matéria-prima
-até a geração dos biocombustíveis. Além disso, houve um benchmarking com
-alguns países que já produzem biocombustíveis de primeira e segunda gerações
-(etanol, biodiesel e SAF) e foi desenvolvido um modelo económico adequado.
-É extremamente importante envolver as comunidades e as partes interessadas
-nas decisões relacionadas à produção de biocombustíveis. Além das sessões de
-auscultação pública previstas no processo de implementação da Estratégia dos
-Biocombustíveis, prevê-se a realização de actividades de sensibilização e
-capacitação envolvendo as partes interessadas com particular realce para as
-comunidades envolvidas directamente no Sector de Biocombustíveis.
-A produção dos biocombustíveis terá o potencial de geração de empregos de
-forma faseada, havendo a necessidade de formação técnica de acordo com a
-especificidade deste Sector.
-Considerando a valorização mundial de produtos verdes e o aumento
-exponencial da procura em relação à oferta, Angola tem uma oportunidade de
-produzir a matéria-prima que poderá levar à criação de produtos acabados com
-maior valor agregado.
-A utilização de resíduos florestais e urbanos abre caminho para a produção de
-combustíveis de baixo teor de carbono e mais especificamente, para o
-desenvolvimento de Combustível Sustentável de Aviação (SAF) que tem um
-impacto significativo na redução das emissões de gases de efeito estufa.
-Segundo a ANAC, na Terceira Conferência da Organização Internacional de
-Aviação Civil (OACI) sobre Aviação Civil e Combustíveis Alternativos (CAAF), foi
-adoptada uma nova Estrutura Global da OACI para Combustíveis de Aviação
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10195
-Sustentáveis (SAF), Combustíveis de Aviação de Baixo Carbono (LCAF) e outras
-energias mais limpas para a Aviação, onde os Estados signatários, concordaram
-em envidar esforços para o alcance de uma visão global e aspiracional
-de redução das emissões de CO na aviação internacional em 5% até 2030.
-2
-Após uma análise detalhada das opções estratégicas apresentadas, conclui-se
-que a Estratégia dos Biocombustíveis contempla o desenvolvimento de
-biocombustíveis convencionais e avançados. Esses biocombustíveis são
-produzidos a partir de matérias-primas, incluindo resíduos agrícolas e florestais,
-resíduos urbanos e oleaginosas. O desenvolvimento do Sector terá impactos
-sociais e económicos significativos, como a geração de empregos, o
-desenvolvimento das comunidades rurais, a distribuição dos benefícios
-económicos.
-9.Plano de Implementação do Sector dos Biocombustíveis
-A implementação do Sector dos Biocombustíveis contempla uma etapa inicial
-para estimar o potencial de geração de biomassa e a produção de
-biocombustíveis por zonas agrícolas. Para essa etapa é definida a seguinte
-metodologia:
+Essas biorefinarias desempenham um papel crucial na transição para uma 
+economia mais sustentável, aproveitando os recursos naturais de forma 
+eficiente e reduzindo a dependência de combustíveis fósseis. 
+Pretende-se implementar as biorefinarias a médio e longo prazo devido aos 
+recursos e tecnologias envolvidos. Essas instalações convertem biomassa em 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10194
+biocombustíveis, produtos químicos e devem ser capazes de produzir múltiplos 
+produtos, aproveitando as diferenças nos componentes intermédios da 
+biomassa. 
+Para a implementação e consolidação das biorefinarias, instalações industriais 
+complexas que requerem tecnologias modernas e processos biotécnicos 
+específicos, será necessário o apoio e/ou envolvimento do Executivo angolano. 
+8. Considerações finais
+A presente proposta de Estratégia dos Biocombustíveis foi desenvolvida em 
+alinhamento com os instrumentos do sistema de planeamento nacional, 
+designadamente o Plano de Desenvolvimento Nacional (PDN) e a Estratégia de 
+longo prazo de Angola 2050, desde a identificação do potencial da matéria-prima 
+até a geração dos biocombustíveis. Além disso, houve um benchmarking com 
+alguns países que já produzem biocombustíveis de primeira e segunda gerações 
+(etanol, biodiesel e SAF) e foi desenvolvido um modelo económico adequado. 
+É extremamente importante envolver as comunidades e as partes interessadas 
+nas decisões relacionadas à produção de biocombustíveis. Além das sessões de 
+auscultação pública previstas no processo de implementação da Estratégia dos 
+Biocombustíveis, prevê-se a realização de actividades de sensibilização e 
+capacitação envolvendo as partes interessadas com particular realce para as 
+comunidades envolvidas directamente no Sector de Biocombustíveis. 
+A produção dos biocombustíveis terá o potencial de geração de empregos de 
+forma faseada, havendo a necessidade de formação técnica de acordo com a 
+especificidade deste Sector. 
+Considerando a valorização mundial de produtos verdes e o aumento 
+exponencial da procura em relação à oferta, Angola tem uma oportunidade de 
+produzir a matéria-prima que poderá levar à criação de produtos acabados com 
+maior valor agregado.  
+A utilização de resíduos florestais e urbanos abre caminho para a produção de 
+combustíveis de baixo teor de carbono e mais especificamente, para o 
+desenvolvimento de Combustível Sustentável de Aviação (SAF) que tem um 
+impacto significativo na redução das emissões de gases de efeito estufa. 
+Segundo a ANAC, na Terceira Conferência da Organização Internacional de 
+Aviação Civil (OACI) sobre Aviação Civil e Combustíveis Alternativos (CAAF), foi 
+adoptada uma nova Estrutura Global da OACI para Combustíveis de Aviação 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10195
+Sustentáveis (SAF), Combustíveis de Aviação de Baixo Carbono (LCAF) e outras 
+energias mais limpas para a Aviação, onde os Estados signatários, concordaram 
+em envidar esforços para o alcance de uma visão global e aspiracional 
+de redução das emissões de CO2 na aviação internacional em 5% até 2030. 
+Após uma análise detalhada das opções estratégicas apresentadas, conclui-se 
+que a Estratégia dos Biocombustíveis contempla o desenvolvimento de 
+biocombustíveis convencionais e avançados. Esses biocombustíveis são 
+produzidos a partir de matérias-primas, incluindo resíduos agrícolas e florestais, 
+resíduos urbanos e oleaginosas. O desenvolvimento do Sector terá impactos 
+sociais e económicos significativos, como a geração de empregos, o 
+desenvolvimento das comunidades rurais, a distribuição dos benefícios 
+económicos. 
+9. Plano de Implementação do Sector dos Biocombustíveis
+A implementação do Sector dos Biocombustíveis contempla uma etapa inicial 
+para estimar o potencial de geração de biomassa e a produção de 
+biocombustíveis por zonas agrícolas. Para essa etapa é definida a seguinte 
+metodologia: 
 a) Análise de Matérias-primas: avaliar as fontes de matérias-primas
-disponíveis, incluindo resíduos agrícolas, florestais e urbanos;
-b)Identificação de Zonas Agrícolas: mapear as áreas com maior potencial
+disponíveis, incluindo resíduos agrícolas, florestais e urbanos; 
+b) Identificação de Zonas Agrícolas: mapear as áreas com maior potencial
 para produção de biomassa. Isso envolverá a análise de condições edafo-
 climáticas, disponibilidade de terras e infra-estruturas;
 c) Estimativa de Produção: com base nas matérias-primas e zonas agrícolas
 identificadas, deverá ser estimada a capacidade de produção de
 biocombustíveis de primeira geração;
-d)Priorização de Iniciativas: considerando o impacto e a complexidade, foi
+d) Priorização de Iniciativas: considerando o impacto e a complexidade, foi
 priorizado as acções a serem tomadas, garantindo que os recursos sejam
 alocados de forma eficiente.
-Bloco A: Optimização da Estratégia
+Bloco A: Optimização da Estratégia 
 i. Desenho do plano de implementação: priorização das iniciativas
 estratégicas anteriormente definidas e caracterizadas, calendarização
 detalhada das iniciativas, e levantamento dos requisitos de
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10196
-implementação e das principais responsabilidades das partes
-interessadas;
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10196
+implementação e das principais responsabilidades das partes 
+interessadas; 
 ii. Implementar uma estrutura de revisão periódica da Estratégia,
 permitindo ajustes com base nas tendências globais de mercado,
 avanços tecnológicos e feedback dos investidores e comunidades.
@@ -838,161 +984,294 @@ iii. Aprofundamento do estado actual: quantificação do potencial de
 matérias-primas, produtos, avaliação de disponibilidade de terras e/ou
 zoneamento das áreas agroecológicas, identificação das infra-estruturas
 ineficientes e avaliação das principais competências do capital humano.
-Bloco B: Desenho das ferramentas críticas
-i. Desenho do modelo de governança: definição das entidades e as
+Bloco B: Desenho das ferramentas críticas 
+i.
+Desenho do modelo de governança: definição das entidades e as
 responsabilidades de todas as partes envolvidas no processo de
 implementação do Sector dos Biocombustíveis, desenho dos processos e
 políticas internas necessárias;
-ii. Desenho dos frameworks (pacotes) de suporte: desenho da estrutura de
+ii.
+Desenho dos frameworks (pacotes) de suporte: desenho da estrutura de
 incentivos fiscais e financeiros, levantamento e recomendação de
 alterações dos quadros regulatórios e fiscais;
-iii. Construção de business case: construção de modelo de suporte aos
+iii.
+Construção de business case: construção de modelo de suporte aos
 projectos pilotos para a atracção de potenciais investidores,
 levantamento de precondições críticas para a construção e
 operacionalização de biorefinarias, fábricas e outras infra-estruturas.
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10197
-9.1 Cronograma
-Cronograma da Estratégia dos Biocombustíveis (2026 - 2050)
-Anos
-Pilares estratégicos/acções
-2026 2027 2028 2029 2030 2031 2035 2040 2045 2050
-I. Estabelecimento de um quadro legal atractivo ao investimento
-Reajustar o quadro legal existente (MIREMPET/MINFIN/MINEA)
-Gerar zonas económicas/aldeias bioenergéticas
-(MAPTSS/MINAGRIF/MINEA)
-Promover mecanismos de atribuição e comercialização de licenças
-sobre as emissões de carbono (MINFIN/MINAMB/MINEA)
-Adoptar benefícios fiscais/aduaneiros para os investimentos em activos
-e infra-estruturas para o suporte do Sector dos Biocombustíveis
-(MINFIN/MINEA)
-Estabelecer um quadro legal para as parceiras público-privadas
-(MIREMPET/MINEA)
-Criação de fundo para pesquisa e desenvolvimento (P&D)
-(MIREMPET/MINEA)
-Propor metas de descarbonização a longo prazo, alinhadas ao Sector de
-Biocombustíveis (MINAMB/MIREMPET/outros)
-II.Desenvolvimento das infra-estruturas
-Desenvolvimento de infra-estruturas de transporte, energia e das
-telecomunicações (MINTRANS/MINEA/MINTTICS/MINAMB)
-Promover o potencial de terras aráveis (MINAGRIF/MAPTSS/MINAMB)
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10197
+9.1 Cronograma 
+Obs: O Cronograma será optimizado na fase da elaboração do Plano 
+Nacional dos Biocombustíveis. 
+Cronograma da Estratégia dos Biocombustíveis (2026 - 2050) 
+Pilares estratégicos/acções 
+Anos 
+2026 2027 2028 2029 2030 
+2031 2035 2040 2045 2050 
+I. Estabelecimento de um quadro legal atractivo ao investimento 
+Reajustar o quadro legal existente (MIREMPET/MINFIN/MINEA) 
+Gerar 
+zonas 
+económicas/aldeias 
+bioenergéticas 
+(MAPTSS/MINAGRIF/MINEA) 
+Promover mecanismos de atribuição e comercialização de licenças 
+sobre as emissões de carbono (MINFIN/MINAMB/MINEA) 
+Adoptar benefícios fiscais/aduaneiros para os investimentos em activos 
+e infra-estruturas para o suporte do Sector dos Biocombustíveis 
+(MINFIN/MINEA) 
+Estabelecer um quadro legal para as parceiras público-privadas 
+(MIREMPET/MINEA) 
+Criação de fundo para pesquisa e desenvolvimento (P&D) 
+(MIREMPET/MINEA) 
+Propor metas de descarbonização a longo prazo, alinhadas ao Sector de 
+Biocombustíveis (MINAMB/MIREMPET/outros) 
+II. Desenvolvimento das infra-estruturas 
+Desenvolvimento de infra-estruturas de transporte, energia e das 
+telecomunicações (MINTRANS/MINEA/MINTTICS/MINAMB)  
+Promover o potencial de terras aráveis (MINAGRIF/MAPTSS/MINAMB) 
 Acesso ao financiamento internacional para o desenvolvimento de infra-
-estruturas (MINFIN/MIREMPET/MINAMB)
-Promover energias limpas e melhorar a taxa de utilização do biogás
-(MIREMPET/MINEA/MINAMB)
-Desenvolver a produção de energias verdes e transportar os pontos de
-escoamentos (MIREMPET/MINFIN/MINAMB)
-III.Desenvolvimento social
-Desenvolvimento de programa de formação e retenção de capital
-humano (MINPLAN/MESCTI/MAPTSS/MIREMPET)
-Criar empregos mais sustentáveis (Todos)
-Melhorar a gestão de resíduos e consciencialização
-(MINAMB/MINPLAN/MESCTI/MINAGRIF)
-Requalificação de zonas rurais (MAPTSS/MINAGRIF/MINPLAN)
-Criar planos de formação específicos para atender às necessidades da
-estratégia, ajustando e estruturando os perfis dos profissionais em toda
-a cadeia de valor dos biocombustíveis (MAPTSS/MED/MINPLAN)
-Realizar programas de sensibilização pública para os biocombustíveis
-(MINTTICS/MINAGRIF/MAPTSS)
-IV.Exportação de energia verde
-Identificar as regiões de procura internacional de energias verdes
-(MINPLAN/MINDCOM/MAPTSS/MINFIN/BNA/BDA)
-Identificar os (off-takers) parceiros internacionais
-(MINPLAN/MINDCOM/MAPTSS/MINAGRIF)
-Estabelecer parcerias de exportações (MINAMB/MINPLAN)
-Criar oportunidades de negócio entre empresas nacionais e estrangeiras
-(MINPLAN/MINDCOM)
-Obs: O Cronograma será optimizado na fase da elaboração do Plano
-Nacional dos Biocombustíveis.
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10198
+estruturas (MINFIN/MIREMPET/MINAMB) 
+Promover energias limpas e melhorar a taxa de utilização do biogás 
+(MIREMPET/MINEA/MINAMB) 
+Desenvolver a produção de energias verdes e transportar os pontos de 
+escoamentos (MIREMPET/MINFIN/MINAMB) 
+III. Desenvolvimento social
+Desenvolvimento de programa de formação e retenção de capital 
+humano (MINPLAN/MESCTI/MAPTSS/MIREMPET) 
+Criar empregos mais sustentáveis (Todos) 
+Melhorar 
+a 
+gestão 
+de 
+resíduos 
+e 
+consciencialização 
+(MINAMB/MINPLAN/MESCTI/MINAGRIF) 
+Requalificação de zonas rurais (MAPTSS/MINAGRIF/MINPLAN) 
+Criar planos de formação específicos para atender às necessidades da 
+estratégia, ajustando e estruturando os perfis dos profissionais em toda 
+a cadeia de valor dos biocombustíveis (MAPTSS/MED/MINPLAN) 
+Realizar programas de sensibilização pública para os biocombustíveis 
+(MINTTICS/MINAGRIF/MAPTSS) 
+IV. Exportação de energia verde
+Identificar as regiões de procura internacional de energias verdes 
+(MINPLAN/MINDCOM/MAPTSS/MINFIN/BNA/BDA)  
+Identificar 
+os 
+(off-takers) 
+parceiros 
+internacionais 
+(MINPLAN/MINDCOM/MAPTSS/MINAGRIF) 
+Estabelecer parcerias de exportações (MINAMB/MINPLAN) 
+Criar oportunidades de negócio entre empresas nacionais e estrangeiras 
+(MINPLAN/MINDCOM) 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10198
 10. Referências
-[1] Cadeia de valor – premissas
-[2] Estudo do mercado africano
-[3] Estudo do mercado angolano
-[4] Benchmarking: Análise comparativa de 5 países
-[5] Análise do mercado do Brasil
-[6] Análise do mercado da Indonésia
-[7] Análise do mercado da Nigéria
-[8] Análise do mercado da Alemanha
-[9] Análise do mercado dos Estados Unidos da América
-[10] Compilação das entrevistas dos parceiros externos
-[11] Modelação estratégica
-[12] Modelo Económico
-[13] Banco Mundial
-[14] Instituto Nacional de Estatística
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10199
-11� Anexos
-11.1 Matriz de Risco
-MMaattrriizz ddee RRiissccoo ddee RReellaaççããoo PPrroobbaabbiilliiddaaddee vs IImmppaaccttoo
-PPrroobbaabbiilliiddaaddee AAmmeeaaççaass ((AA)) OOppoorrttuunniiddaaddee ((OO))
-Muito alta 5 5 10 15 20 25 25 20 15 10 5
-Alta 4 4 8 12 16 20 20 16 12 8 4
-Médio 3 3 6 9 12 15 15 12 9 6 3
-Baixa 2 2 4 6 8 10 10 8 6 4 2
-Muito Baixa 1 1 2 3 4 5 5 4 3 2 1
-1 2 3 4 5 5 4 3 2 1
-MMuuiittoo BBaaiixxoo MMééddiioo AAllttaa MMuuiittoo MMuuiittoo AAllttaa MMééddiioo BBaaiixxoo MMuuiittoo
-BBaaiixxoo AAllttoo AAllttoo BBaaiixxoo
-IImmppaaccttooss
-Efectuar análises e gerenciar por meio de
-Manter a melhoria continua.
-procedimentos periódicos.
-Ponto de atenção, manter os riscos sobre
-Criação de planos de acção e monitoramento.
-observação e contigiências.
-Ponto crítico. Implementar acções
-Desenvolver acções para essas oportunidades
-imediatamente.
-Identificação de riscos
-RISCOS POLÍTICOS E
-RISCO DE MERCADO RISCOS DE INFRA-ESTRUTURAS
-ECONÓMICOS
-(i) Infra-estruturas rodoviárias, ferroviárias
-(i) Revisão e ou actualização do
-(i) Preços não competitivos (A-16); e aeroportuárias ineficientes para escoar
-quadro regulatório (O-25).
-produtos verdes (A-25);
-(ii) Ausência de infra-estruturas de
-(ii) Custos de produção elevados (A- (ii) Incentivos e benefícios fiscais
-logística para a matéria-prima e produto
-12); (A-20).
-acabado (A-16);
-(iii) Cumprimento da legislação
-(iii) Dificuldades em identificar (iii) Ausência de infra-estruturas
-referente aos direitos das terras
-investidores internacionais (A-12); específicas do sector (O-20).
-(A-25),
-(iv) Imprevisibilidades dos custos de (iv) Desflorestação e perda de
-produção do SAF (O -9); activos naturais nacionais (A-12),
-(v) Dificuldades em estabelecer
+[1] Cadeia de valor – premissas 
+[2] Estudo do mercado africano 
+[3] Estudo do mercado angolano 
+[4] Benchmarking: Análise comparativa de 5 países 
+[5] Análise do mercado do Brasil 
+[6] Análise do mercado da Indonésia 
+[7] Análise do mercado da Nigéria 
+[8] Análise do mercado da Alemanha 
+[9] Análise do mercado dos Estados Unidos da América 
+[10] Compilação das entrevistas dos parceiros externos 
+[11] Modelação estratégica 
+[12] Modelo Económico 
+[13] Banco Mundial 
+[14] Instituto Nacional de Estatística 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10199
+11.1 Matriz de Risco 
+Identificação de riscos 
+RISCO DE MERCADO 
+RISCOS POLÍTICOS E 
+ECONÓMICOS 
+RISCOS DE INFRA-ESTRUTURAS 
+(i) Preços não competitivos (A-16); 
+(i) Revisão e ou actualização do 
+quadro regulatório (O-25). 
+(i) Infra-estruturas rodoviárias, ferroviárias 
+e aeroportuárias ineficientes para escoar 
+produtos verdes (A-25);  
+(ii) Custos de produção elevados (A-
+12); 
+(ii) Incentivos e benefícios fiscais 
+(A-20). 
+(ii)  Ausência de infra-estruturas de 
+logística para a matéria-prima e produto 
+acabado (A-16); 
+(iii) 
+Dificuldades 
+em 
+identificar 
+investidores internacionais (A-12); 
+(iii) Cumprimento da legislação 
+referente aos direitos das terras 
+(A-25), 
+(iii) 
+Ausência 
+de 
+infra-estruturas 
+específicas do sector (O-20). 
+(iv) Imprevisibilidades dos custos de 
+produção do SAF (O -9); 
+(iv) Desflorestação e perda de 
+activos naturais nacionais (A-12), 
+(v)  Dificuldades em estabelecer 
+relações 
+comerciais 
+com 
+os 
+investidores (O-9); 
 (v) Compliance com riscos ESG (O-
-relações comerciais com os
-12).
-investidores (O-9);
-(vi) Agregar habitantes das zonas
-(vi) Aceitação de mercado (A-20); rurais nos centros de
-transformação e produção (O-8).
-(vii) Zoneamento e classificação de (vii) Elevada prevalência de
-terras com aptidão (0 -16); processos burocráticos (A-25);
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10200
-11.1.1 Principais Riscos e Oportunidades
-O processo de definição da Estratégia dos Biocombustíveis, teve em
-consideração os riscos associados ao mercado em constante evolução. No
-entanto, acredita-se que estes riscos devem ser encarados como oportunidades
-à referida actividade para melhor mitigá-los. Como resultado, apresenta-se um
-plano de melhoria e desafio em três áreas distintas: (I) mercado, (II) políticas
-públicas e económicas e (III) infra-estruturas.
-Os principais riscos de mercado incluem preços pouco atractivos e altos custos
-de produção, dificuldade em encontrar compradores internacionais a longo
-prazo e estabelecer relações comerciais. Os riscos de políticas públicas e
-económicas envolvem processos burocráticos, questões de direitos das terras,
-desflorestação, conformidade com riscos ESG – Governança, Social e Ambiente
-e conectividade com áreas rurais. Os riscos de infra-estruturas incluem a
-construção de biorefinarias, vias de acessos e meios de transportes.
-11.1.1.1 Mitigação de Riscos
-Considerando as simulações no modelo financeiro utilizado para a viabilidade
-técnica e económica foi possível identificar os principais riscos associados à
-cadeia de valor dos biocombustíveis, bem como o perfil de mitigação.
-Esses riscos foram divididos em três categorias:
+12). 
+(vi) Aceitação de mercado (A-20); 
+(vi) Agregar habitantes das zonas 
+rurais 
+nos 
+centros 
+de 
+transformação e produção (O-8).  
+(vii) Zoneamento e classificação de 
+terras com aptidão (0 -16); 
+(vii) 
+Elevada 
+prevalência 
+de 
+processos burocráticos (A-25); 
+Matriz de Risco de Relação Probabilidade vs Impacto 
+Probabilidade 
+Ameaças (A) 
+Oportunidade (O) 
+Muito alta 
+5 
+5 
+10 
+15 
+20 
+25 
+25 
+20 
+15 
+10 
+5 
+Alta 
+4 
+4 
+8 
+12 
+16 
+20 
+20 
+16 
+12 
+8 
+4 
+Médio 
+3 
+3 
+6 
+9 
+12 
+15 
+15 
+12 
+9 
+6 
+3 
+Baixa 
+2 
+2 
+4 
+6 
+8 
+10 
+10 
+8 
+6 
+4 
+2 
+Muito Baixa 
+1 
+1 
+2 
+3 
+4 
+5 
+5 
+4 
+3 
+2 
+1 
+1 
+2 
+3 
+4 
+5 
+5 
+4 
+3 
+2 
+1 
+Muito
+Baixo 
+Baixo 
+Médio 
+Alta 
+Muito
+Alto 
+Muito
+Alto 
+Alta 
+Médio 
+Baixo 
+Muito
+Baixo 
+Impactos 
+Efectuar análises e gerenciar por meio de
+procedimentos periódicos. 
+Manter a melhoria continua. 
+Ponto de atenção, manter os riscos sobre
+observação e contigiências.  
+Criação de planos de acção e monitoramento. 
+Ponto crítico. Implementar acções
+imediatamente. 
+Desenvolver acções para essas oportunidades 
+11. Anexos
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10200
+11.1.1 Principais Riscos e Oportunidades 
+O processo de definição da Estratégia dos Biocombustíveis, teve em 
+consideração os riscos associados ao mercado em constante evolução. No 
+entanto, acredita-se que estes riscos devem ser encarados como oportunidades 
+à referida actividade para melhor mitigá-los. Como resultado, apresenta-se um 
+plano de melhoria e desafio em três áreas distintas: (I) mercado, (II) políticas 
+públicas e económicas e (III) infra-estruturas.  
+Os principais riscos de mercado incluem preços pouco atractivos e altos custos 
+de produção, dificuldade em encontrar compradores internacionais a longo 
+prazo e estabelecer relações comerciais. Os riscos de políticas públicas e 
+económicas envolvem processos burocráticos, questões de direitos das terras, 
+desflorestação, conformidade com riscos ESG – Governança, Social e Ambiente 
+e conectividade com áreas rurais. Os riscos de infra-estruturas incluem a 
+construção de biorefinarias, vias de acessos e meios de transportes. 
+11.1.1.1 Mitigação de Riscos 
+Considerando as simulações no modelo financeiro utilizado para a viabilidade 
+técnica e económica foi possível identificar os principais riscos associados à 
+cadeia de valor dos biocombustíveis, bem como o perfil de mitigação.  
+Esses riscos foram divididos em três categorias: 
 a) Risco de Mercado:
 i. Aplicação de preços competitivos de mercado: garantir que os preços
 dos biocombustíveis sejam competitivos em relação a outras fontes de
@@ -1006,12 +1285,15 @@ precisão os custos de produção do Combustível Sustentável de
 Aviação (SAF);
 v. Dificuldades em estabelecer relações comerciais com investidores:
 construir parcerias sólidas com investidores;
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10201
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10201
 vi. Aceitação de mercado: garantir que os biocombustíveis sejam aceitos
 pelos consumidores;
 vii. Zoneamento e classificação de terras com aptidão: identificar áreas
 adequadas para o cultivo de matérias-primas.
-b)Riscos de Políticas Públicas e Económicas:
+b) Riscos de Políticas Públicas e Económicas:
 i. Revisão e actualização do quadro regulatório: acompanhar mudanças
 nas políticas e regulamentações;
 ii. Insuficiência de incentivos e benefícios fiscais: atribuir incentivos
@@ -1024,7 +1306,12 @@ v. Compliance com riscos ESG: considerar critérios Ambientais, Sociais e
 de Governança;
 vi. Agregação de habitantes das zonas rurais aos centros de produção:
 integrar comunidades rurais nos centros de transformação e produção;
-vii. Elevada prevalência de processos burocráticos: simplificar
+vii. Elevada 
+prevalência 
+de 
+processos 
+burocráticos: 
+simplificar
 procedimentos administrativos.
 c) Riscos de Infra-Estruturas:
 i. Infra-estruturas rodoviárias, ferroviárias e aeroportuárias ineficientes
@@ -1034,2059 +1321,2216 @@ ii. Ausência de Infra-estruturas de logística para a matéria-prima e
 produto acabado: garantir uma cadeia logística robusta;
 iii. Ausência de infra-estruturas específicas do sector: construção de infra-
 estruturas para a produção e distribuição de biocombustíveis.
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10202
-Acções Mitigatórias (Preliminar)
-Riscos identificados Acções Mitigatórias - Preliminar
-Elaboração de novos diplomas regulatórios com o objectivo de fortalecer as acções
-Revisão e/ou actualização do
-propostas pela Lei nº 6/10, Lei sobre os Biocombustíveis, bem como para revisar e
-quadro regulatório (O-25).
-actualizar a Estratégia definida pela Resolução nº 122/09.
-Cumprimento da legislação Proporcionar mecanismos ágeis para a atribuição de terras, considerando o disposto
-referente aos direitos das terras na Lei nº 9/04 – Lei de Terras, para a actividade dos biocombustíveis, mediante a
-(A-25) definição do modelo de negócio de iniciativa pública ou privada.
-Elevada prevalência de processos Equacionar o procedimento do projecto simplificado para actos e procedimentos da
-burocráticos (A-25), administração pública, com o objectivo de dinamizar o Sector dos Biocombustíveis.
-Infra-estruturas rodoviárias,
-ferroviárias e aeroportuárias Impulsionar a definição da estratégia de longo prazo do Governo de Angola e
-ineficientes para escoar produtos promover a criação de sinergias de infra-estruturas técnicas e de apoio à actividade.
-verdes. (A-25)
-Desenvolver projectos pilotos e práticas experimentais com recurso a academia e
-Aceitação de mercado (A-20)
-universidades, desvendando os benefícios e o potencial dos Biocombustíveis.
-Conciliar, para o Sector dos Biocombustíveis, a adequação do disposto na Lei nº
-8/22, que aprova o Código dos Benefícios Fiscais, bem como a Lei nº 10/21 – Lei
-Insuficiência de incentivos e
-sobre o Investimento Privado. Acautelar, se necessário, a proposta de criação de um
-benefícios fiscais (A-20)
-regime tributário próprio, por exemplo, a Lei nº 13/04, Lei sobre a Tributação das
-Actividades Petrolíferas
-Ausência de infra-estruturas Promoção de incentivos aos investidores para o desenvolvimento de infra-
-específicas do Sector (O-20). estruturas técnica e de apoio à actividade.
-Efectuar estudos de oferta e demanda para estabelecer preços competitivos no
-mercado nacional e regional, bem como realizar a monitorização e análise contínua.
-Preços não competitivos (A-16);
-Contudo, considerando os benefícios sistemáticos nas vertentes sociais e
-ambientais.
-Zoneamento e classificação de Em colaboração com o MINAGRIF identificar e definir as zonas adequadas para
-terras com aptidão (0 -16); promover a produção de matéria-prima agrícola e florestal.
-Ausência de Infra-estruturas de
-Fomentar a criação de Zonas Económicas para infra-estruturas de transformação,
-logística para a matéria-prima e
-armazenamento, distribuição de matérias-primas e produtos acabados.
-produto acabado (A-16);
-Optimizar os processos de produção, adoptar tecnologias mais eficientes e reduzir o
-Custos de produção elevados Tempo Não Produtivo (NPT). Proporcionar benefícios fiscais/aduaneiros para a
-(A- 12); redução de custos de insumos para a produção de matérias-primas, bem como para
-a aquisição de equipamentos destinados à produção de biocombustíveis.
-Promoção do potencial de produção dos biocombustíveis por meio de roadshows,
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10202
+Acções Mitigatórias (Preliminar) 
+Riscos identificados 
+Acções Mitigatórias - Preliminar 
+Revisão e/ou actualização do 
+quadro regulatório (O-25). 
+Elaboração de novos diplomas regulatórios com o objectivo de fortalecer as acções 
+propostas pela Lei nº 6/10, Lei sobre os Biocombustíveis, bem como para revisar e 
+actualizar a Estratégia definida pela Resolução nº 122/09. 
+Cumprimento 
+da 
+legislação 
+referente aos direitos das terras 
+(A-25) 
+Proporcionar mecanismos ágeis para a atribuição de terras, considerando o disposto 
+na Lei nº 9/04 – Lei de Terras, para a actividade dos biocombustíveis, mediante a 
+definição do modelo de negócio de iniciativa pública ou privada. 
+Elevada prevalência de processos 
+burocráticos (A-25), 
+Equacionar o procedimento do projecto simplificado para actos e procedimentos da 
+administração pública, com o objectivo de dinamizar o Sector dos Biocombustíveis. 
+Infra-estruturas 
+rodoviárias, 
+ferroviárias 
+e 
+aeroportuárias 
+ineficientes para escoar produtos 
+verdes. (A-25) 
+Impulsionar a definição da estratégia de longo prazo do Governo de Angola e 
+promover a criação de sinergias de infra-estruturas técnicas e de apoio à actividade. 
+Aceitação de mercado (A-20) 
+Desenvolver projectos pilotos e práticas experimentais com recurso a academia e 
+universidades, desvendando os benefícios e o potencial dos Biocombustíveis.   
+Insuficiência de incentivos e 
+benefícios fiscais (A-20) 
+Conciliar, para o Sector dos Biocombustíveis, a adequação do disposto na Lei nº 
+8/22, que aprova o Código dos Benefícios Fiscais, bem como a Lei nº 10/21 – Lei 
+sobre o Investimento Privado. Acautelar, se necessário, a proposta de criação de um 
+regime tributário próprio, por exemplo, a Lei nº 13/04, Lei sobre a Tributação das 
+Actividades Petrolíferas 
+Ausência de infra-estruturas 
+específicas do Sector (O-20). 
+Promoção de incentivos aos investidores para o desenvolvimento de infra-
+estruturas técnica e de apoio à actividade. 
+Preços não competitivos (A-16); 
+ Efectuar estudos de oferta e demanda para estabelecer preços competitivos no 
+mercado nacional e regional, bem como realizar a monitorização e análise contínua. 
+Contudo, considerando os benefícios sistemáticos nas vertentes sociais e 
+ambientais.  
+Zoneamento e classificação de 
+terras com aptidão (0 -16); 
+Em colaboração com o MINAGRIF identificar e definir as zonas adequadas para 
+promover a produção de matéria-prima agrícola e florestal.  
+Ausência de Infra-estruturas de 
+logística para a matéria-prima e 
+produto acabado (A-16); 
+Fomentar a criação de Zonas Económicas para infra-estruturas de transformação, 
+armazenamento, distribuição de matérias-primas e produtos acabados.  
+Custos de produção elevados
+(A- 12); 
+Optimizar os processos de produção, adoptar tecnologias mais eficientes e reduzir o 
+Tempo Não Produtivo (NPT). Proporcionar benefícios fiscais/aduaneiros para a 
+redução de custos de insumos para a produção de matérias-primas, bem como para 
+a aquisição de equipamentos destinados à produção de biocombustíveis. 
 Dificuldades em identificar inves-
-workshop e eventos de magnitude internacional. Atrair os investidores do sector de
-tidores internacionais (A- 12);
-Petróleo e Gás em Angola. Realizar sessões de one-to-one com potenciais
-investidores.
-Assegurar que o desenvolvimento de projectos de biocombustíveis esteja em
-Desflorestação e perda de activos conformidade com o disposto na Lei nº5/98, de 19 de Junho 10, Lei de Base do
-naturais nacionais (A-12); Ambiente, no que diz respeito à obtenção do licenciamento ambiental e aos
-respectivos planos de mitigação e restauração.
-Adequação às metas de desempenho nacional no que diz respeito ao meio
-Compliance com ESG (O-12).
-ambiente, sector social e governança.
-Criação de um plano de monitoramento dos custos internacionais do Combustível
-Imprevisibilidades dos custos de
-Sustentável de Aviação e os seus impactos na viabilidade económica na cadeia dos
-produção do SAF (O -9)
-biocombustíveis.
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10203
-Riscos identificados Acções Mitigatórias - Preliminar
-Dificuldades em estabelecer Adopção de condições atractivas para o investimento e engajamento dos
-relações comerciais com compradores (offtakers).
-investidores (O -9)
-Agregar habitantes das zonas Promover o desenvolvimento de infra-estruturas logísticas entre as comunidades
-rurais nos centros de rurais, o centro de processamento da matéria-prima e os produtos acabados.
-transformação e produção de
-biocombustíveis (O-8).
-11.2 Plano de Acção por Entidades
-N/º Actividades/Acções Entidades Executivas Principais parceiros
-Pilar I: Estabelecimento de um quadro legal e de incentivos ao investimento
-Reajustar o quadro legal Ministério dos Recursos Minerais,
-existente Petróleo e Gás; Ministério das Organizações da Sociedade Civil,
-1
-Finanças; Ministério do Órgãos Legislativos
-Planeamento
-Ministério da Agricultura e Florestas;
-Garantir direitos de Investidores em biocombustíveis,
-Ministério das Obras Públicas,
-2 propriedade de terras. Criar comunidades locais, organizações
-Urbanismo e Habitação; Ministério
-leis e políticas fundiárias internacionais
-da Administração do Território
-Ministério do Planeamento;
-Criar zonas económicas Ministério da Indústria e Comércio; Associações industriais, produtores
-3
-especiais (ZEE) Ministério dos Recursos Minerais, de biocombustíveis
-Petróleo e Gás
-Simplificar os procedimentos
-4 Departamentos ministeriais Órgãos legislativos
-administrativos
-Ministério dos Recursos Minerais,
-Fornecedores,
-Estabelecer políticas de Petróleo e Gás; Ministério do
-Investidores/especialistas em
-mistura de biocombustíveis Planeamento; Ministério da
-5 biocombustíveis, Organismos
-nos combustíveis Indústria e Comércio; Ministério da
-governamentais, associações de
-convencionais. Energia e Águas; Ministério dos
-transportes
-Transportes
-Alinhar a produção de
-Ministério do Ambiente; Ministério Órgãos governamentais/legislativos,
-biocombustíveis com a
-6 dos Recursos Minerais, Petróleo e instituições, peritos ambientais e
-protecção e legislação
-Gás stakeholders
-a mbiental
-Elaborar políticas públicas para Ministério da Agricultura e Florestas; Órgãos governamentais/legislativos,
-a produção de biocombustíveis Ministério do Planeamento; Comunidades locais,
-7
-com o suporte da agricultura Ministério dos Recursos Minerais, Representantes da
-familiar Petróleo e Gás agricultura/parceiros
-Permitir a inserção de
-Ministério do Planeamento; Órgãos governamentais/legislativos,
-Pequenas e Médias Empresas
-Ministério das Finanças; Ministério representantes das PMEs,
-8 (PME) e conceder benefícios
-dos Recursos Minerais, Petróleo e produtores/agricultores agrícolas
-fiscais aos produtores de
-Gás locais, bancos de desenvolvimento
-matérias-primas
-Definição das zonas Ministério da Agricultura e Florestas;
-Órgãos governamentais/legislativos,
-agroecológicas e locais de Ministério do Ambiente; Ministério
-9 Empresas de análise de dados,
-recolha de resíduos agrícolas e dos Recursos Minerais, Petróleo e
-autoridades tradicionais
-florestais Gás
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10204
-N/º Actividades/Acções Entidades Executivas Principais parceiros
-Pilar I: Estabelecimento de um quadro legal e de incentivos ao investimento
-Assegurar políticas de adopção Ministério das Finanças; Ministério
-10 de preços competitivos para os do Planeamento; Ministério dos Órgãos governamentais/legislativos
-biocombustíveis Recursos Minerais, Petróleo e Gás
-Ministério das Finanças; Ministério Órgãos governamentais/legislativos,
-Estabelecer incentivos aos
-11 do Planeamento; Ministério dos Representantes da indústria,
-produtores de biocombustíveis
-Recursos Minerais, Petróleo e Gás agricultura/comunidades locais
-Ministério das Finanças; Ministério
-Promover mecanismos de
-do Planeamento; Ministério da
-atribuição e comercialização de Órgãos governamentais/legislativos,
-12 Indústria e Comércio; Ministério dos
-licenças sobre as emissões de organismos internacionais
-Recursos Minerais, Petróleo e Gás,
-carbono
-Ministério do Ambiente
-Ministério do Planeamento; Órgãos governamentais/legislativos,
-Promover financiamentos
-Ministério das Finanças; Ministério bancos de desenvolvimento,
-13 acessíveis para projectos de
-dos Recursos Minerais, Petróleo e instituições financeiras nacionais e
-energias verdes
-Gás internacionais
-Ministério do Planeamento;
-Adopção de taxas de Ministério das Finanças; Ministério
-14 exportação de matérias-primas da Indústria e Comércio; Ministério Órgãos governamentais/legislativos
-de energias verdes dos Recursos Minerais, Petróleo e
-Gás
-Adoptar benefícios
-Ministério do Planeamento;
-fiscais/aduaneiros para os Órgãos governamentais/legislativos,
-Ministério das Finanças; Ministério
-investimentos em activos, especialistas e investidores da
-15 da Indústria e Comércio; Ministério
-equipamentos e infra- indústria de biocombustíveis,
-dos Recursos Minerais, Petróleo e
-estruturas para o suporte do bancos de investimento
-Gás
-Sector dos Biocombustíveis
-Ministério dos Recursos Minerais,
-Petróleo e Gás; Ministério das Produtores de Biocombustíveis,
-Criação de fundo para Pesquisa
-16 Finanças; Ministério do Ensino Universidades e Centros de
-& Desenvolvimento
-Superior, Ciência, Tecnologia e Pesquisas e Desenvolvimento
-Inovação;
-Propor metas de Ministério dos Recursos Minerais,
-Órgãos governamentais/legislativos,
-descarbonização a longo prazo, Petróleo e Gás; Ministério do
-17 instituições internacionais e
-alinhadas ao Sector de Ambiente, Ministério da Indústria e
-produtores de biocombustíveis
-Biocombustíveis Comércio
-Criar um regime de "Selo
-Ministério dos Recursos Minerais, Órgãos governamentais/legislativos,
-Combustível Social" que
-Petróleo e Gás; Ministério da produtores de biocombustíveis,
-18 permita aos pequenos
-Agricultura e Florestas; Ministério do comunidades locais, representantes
-agricultores familiares
-Planeamento da agricultura/parceiros
-beneficiarem de incentivos
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10205
-Pilar II: Desenvolvimento de Infra-estruturas
-Ministério dos Transportes;
-Empresas de petróleo/gás, parceiros
-Ministério da Indústria e
-Reaproveitar as infra-estruturas interessados em biocombustíveis
-1 Comércio; Ministério dos
-existentes (produtores/empresas), organismos
-Recursos Minerais, Petróleo
-governamentais
-e Gás
-Ministério dos Recursos
-Minerais, Petróleo e Gás;
-Construção das novas infra- Ministério dos Transportes;
-Parceiros no sector dos biocombustíveis
-estruturas necessárias que inclui Ministério da Indústria e
-(produtores/empresas), organismos
-2 osistema de gestão de resíduos, Comércio; Ministério do
-governamentais, parceiros locais e
-nas proximidades de produção Planeamento; Ministério das
-ambientais
-de biocombustíveis Obras Públicas, Urbanismo e
-Habitação; Ministério do
-Ambiente
-Ministério da Agricultura e
-Florestas; Ministério das
-Melhorar o sistema de gestão Finanças; Ministério do
-Agricultores, proprietários de terras,
-sustentável de resíduos Planeamento; Ministério das
-3 parceiros interessados em infra-estruturas
-agrícolas, urbanos e florestais Pescas e Recursos Marinhos;
-e indústrias, comunidades locais e outros
-para fins energéticos Ministério dos Recursos
-Minerais, Petróleo e Gás;
-Ministério do Ambiente
-Ministério dos Recursos
-Minerais, Petróleo e Gás;
-Ministério da Energia e
-Promover energias limpas e
-Águas; Ministério das Especialistas em biogás, fornecedor de
-4 melhorar a taxa de utilização do
-Finanças; Ministério do geração de calor e energia e distribuidores
-biogás
-Planeamento; Ministério da
-Indústria e Comércio;
-Ministério do Ambiente
-Ministério da Energia e
-Águas; Ministério das
-Desenvolver a produção de
-Finanças; Ministério do Associações de transportes, fornecedores
-5 energias verdes e transportar
-Planeamento; Ministério da de produção de calor e electricidade
-para os pontos de escoamentos
-Indústria e Comércio;
-Ministério dos Transportes
-Ministério dos Recursos
-Acesso ao financiamento Minerais, Petróleo e Gás;
-internacional para o Ministério do Planeamento;
-6 Instituições financeiras internacionais
-desenvolvimento de infra- Ministério das Finanças;
-estruturas Ministério da Indústria e
-Comércio;
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10206
-Pilar III: Desenvolvimento Social
-Ministério dos Recursos Minerais,
-Agricultores, ONG, Universidades,
-Promover instrumentos de Petróleo e Gás; Ministério da
-1 Parceiros Nacionais e Internacionais,
-apoio as cooperativas agrícolas Agricultura e Florestas; Ministério
-Instituições Financeiras
-do Ambiente
-Ministério dos Recursos Minerais,
-Desenvolvimento das infra- Petróleo e Gás; Ministério das Empresas de transporte, fornecedor
-2 estruturas de transportes, de Telecomunicações, Tecnologias de energia, fornecedor de
-energia e das telecomunicações de Informação e Comunicação telecomunicações
-Social, Ministério dos Transportes
-Ministério dos Recursos Minerais,
-Petróleo e Gás; Ministério da
-Educação, Ministério do Ensino Organismos governamentais,
-Desenvolver programas de
-Superior, Ciência, Tecnologia e consultores, fornecedores/empresas
-3 capacitação e retenção do
-Inovação; Ministério da de biocombustíveis, Parceiros e
-capital humano
-Administração Pública, Trabalho e Universidades, Centros de Pesquisas
-Segurança Social; Ministério do
-Ambiente
-Ministério dos Recursos Minerais,
-Melhorar o fornecimento de Parceiros ambientais, ONGs,
-Petróleo e Gás; Ministério da
-4 água doce nas proximidades de empresas de logística, comunidades
-Energia e Águas; Ministério do
-produção identificados locais, Produtores de Biocombustíveis
-Ambiente
-Ministério dos Recursos Minerais,
-Gerar empregos, melhorar os Petróleo e Gás; Ministério da
-Organismos governamentais,
-5 rendimentos e reduzir a Administração Pública, Trabalho e
-produtores de biocombustíveis
-pobreza Segurança Social; Ministério do
-Planeamento;
-Ministério dos Recursos Minerais,
-Melhorar a gestão de resíduos e Comunidades locais, ONGs, parceiros
-Petróleo e Gás; Ministério da
-6 executar campanhas para a internacionais, organizações
-Agricultura e Florestas; Ministério
-consciencialização ambientais
-do Ambiente
-Ministério dos Recursos Minerais,
-Petróleo e Gás; Ministério da Comunidades Locais, Empresas
-Administração do Território; agrícolas e pequenos agricultores,
-7 Requalificação de zonas rurais
-Ministério da Agricultura e parceiros logísticos, Autoridades
-Florestas; Ministério do Tradicionais
-Planeamento
-Ministério dos Recursos Minerais,
-Inspecção das condições de Petróleo e Gás; Ministério da
-trabalho e realizar formações Administração Pública, Trabalho e Agências governamentais locais,
-8
-para definir um alto nível de Segurança Social; Ministério do ONGs, representantes sindicais
-condição de produção Planeamento; Ministério da
-Educação
-Ministério dos Recursos Minerais,
-Petróleo e Gás; Ministério das
-Realização de programas de Telecomunicações, Tecnologias
-sensibilização pública para os de Informação e Comunicação Agências de comunicação,
-9
-biocombustíveis e a energia Social; Ministério da Agricultura e instituições de ensino superior
-verde Florestas; Ministério da
-Administração Pública, Trabalho e
-Segurança Social
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10207
-Pilar IV: Exportação de Energias Verdes
-Ministério do Planeamento;
-Ministério da Indústria e
-Comércio; Ministério dos Investidores e fornecedores de
-Identificar regiões de procura Transportes; Ministério das biocombustíveis, organizações e
-1
-internacional de energias verdes Finanças; Ministério das instituições internacionais, organismos
-Relações Exteriores; governamentais
-Ministério de Energia e
-Águas
-Ministério dos Recursos
-Minerais, Petróleo e Gás;
-Ministério do Planeamento;
-Ministério da Indústria e Consultorias, investidores internacionais
-Identificar off-takers
-2 Comércio; Ministério dos em biocombustíveis, organismos
-internacionais
-Transportes; Ministério da governamentais
-Agricultura e Florestas;
-Ministério de Energia e
-Águas
-Ministério dos Recursos
-Minerais, Petróleo e Gás;
-Ministério do Ambiente; Instituições e organizações internacionais,
-Estabelecer parcerias de
-3 Ministério do Planeamento; parceiros do país, comunidades locais,
-exportações
-Ministério de Indústria e órgãos governamentais
-Comércio; Ministério de
-Energia e Águas
-Ministério dos Recursos
-Minerais, Petróleo e Gás;
-Comunidades locais, Instituições
-Ministério do Planeamento;
-4 Gerar entrada de capital Financeiras, ONGs, Associações industriais,
-Ministério das Finanças;
-empresas de logística e distribuidores
-Ministério de Energia e
-Águas
-Ministério dos Recursos
-Criar oportunidades de negócio
-Minerais, Petróleo e Gás;
-entre empresas angolanas e Empresas estrangeiras, organismos
-Ministério do Planeamento;
-5 estrangeiras (potenciais governamentais, associações industriais,
-Ministério da Indústria e
-offtakers, companhias parceiros internacionais
-Comércio; Ministério de
-petrolíferas, etc.)
-Energia e Águas
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10208
-OÃÇATNEMELPMI
-ED
-ONALP
-SATEM
-EVAHC RODACIDNI - IPK
-OVITCEJBO
-SIEVÁSNOPSER
-0502
-5402
-0402
-5302
-1302
-0302
-9202
-8202
-7202
-6202
-sortuO/GPNA/TEPMERIM
-%001
-%54
-%51
-;7202
-éta
-sievítsubmocoiB sod ieL )amu( 1 ed atsoporp
-a rarobalE
-etnetsixe lagel ordauq o ratsujaeR
-.1
-%001
-%04
-%01
-;7202 éta sacincét
-samroN )sêrT(
-3
-otnemivlovnesed
-o arap sadairporpa sanoz )ocnic(
-5 ed oãçinifeD
-rairC .sarret
-ed edadeirporp
-ed sotierid ritnaraG
-.2
-sortuO/GPNA/TEPMERIM
-%001
-%06
-%03
-%01
-;sievítsubmocoib/aigreneoib
-ad
-sairáidnuf sacitílop
-e
-siel
-sortuO/GPNA/TEPMERIM
-%001
-%06
-%03
-%01
-;oriegnartse otcerid
-otnemitsevnI
-)EEZ( siaicepse
-sacimónoce sanoz rairC
-.3
-%5
-:siessóf
-sievítsubmoc so moc oãçaroprocni
-a ratnemelpmI
-ed arutsim
-ed sacitílop recelebatsE
-.4
-sortuO/GPNA/TEPMERIM
-%001
-%05
-%02
-;0302 leseidoiB %3
-- 1 ;0302 lonate
-.sianoicnevnoc
-sievítsubmoc son sievítsubmocoib
-oiem
-oa
-otcapmi ed acincét oãçatnemaluger )saud(
-2 rarobalE
-a moc
-sievítsubmocoib
-ed oãçudorp a rahnilA
-.5
-sortuO/GPNA/TEPMERIM
-%001
-%08
-%06
-%04
-%02
-%01
-,0302
-éta etneibma
-latneibma oãçalsigel e oãçcetorp
-saidéM
-e saneuqeP
-ed oãçresni a revomorP
-.6
-ed
-etropus
-o arap siauna sotartnoc )zed( 01 ominím
-on revomorP
-sortuO/GPNA/TEPMERIM
-%001
-%08
-%07
-%06
-%05
-%04
-%03
-%02
-%01
-%5
-soa siacsif
-soicífeneb redecnoc e )EMP( saserpmE
-;sievítsubmocoib sod rotces
-on sedadivitca
-samirp-sairétam ed serotudorp
-soudíser
-ed ahlocer arap sanoz )ortauq( 4 ominím
-on rinifeD
-ed siacol
-e sacigóloceorga
-sanoz sad oãçinifeD
-.7
-sortuO/GPNA/TEPMERIM
-%001
-%07
-%06
-%05
-%03
-%02
-%5
-.5302
-éta siatserolf
-siatserolf e salocírga soudíser ed
-ahlocer
-ed
-otnemicelebatse
-arap odacrem ed odutse
-)mu( 1 rarobalE
-soçerp ed
-oãçpoda ed sacitílop rarugessA
-.8
-sortuO/GPNA/TEPMERIM
-%001
-%07
-%06
-%04
-%01
-;9202 éta sievítsubmocoib so arap ovititepmoc
-soçerp
-sievítsubmocoib so arap sovititepmoc
-ed
-otnemicelebatse
-arap odacrem ed odutse
-)mu( 1 rarobalE
-ed serotudorp
-soa sovitnecni recelebatsE
-.9
-sortuO/GPNA/TEPMERIM
-%001
-%06
-%04
-%02
-%01
-;9202 éta sievítsubmocoib arap laudarg
-sovitnecni
-sievítsubmocoib
-sod
-laicnetop
-o erbos wohsdaor )sêrT(
-3 revomorP
-arap sievísseca
-sotnemaicnanif revomorP
-.01
-sortuO/GPNA/TEPMERIM
-%001
-%57
-%05
-%52
-%51
-%5
-sariecnanif
-seõçiutitsni sad otnuj ,alognA me
-sievítsubmocoiB
-sedrev saigrene ed sotcejorp
-;0302 éta sianoicanretni
-e sianoican
-otnemivlovnesed
-o e oãçavoni a ravitnecnI
-.11
-arap
-asiuqsep
-ed )sesem 21( launa odnuf
-ed oãçomorP
-sortuO/GPNA/TEPMERIM
-%001
-%08
-%06
-%03
-%5
-mu
-ed sévarta
-sievítsubmocoib ed rotces on ocigóloncet
-;0302 éta
-sievítsubmocoiB
-.asiuqsep ed
-odnuf
-ed
-seõçiubirtnoc
-sad )sesem 21( launa oãçargetni
-a rinifeD
-ognol a oãçazinobracsed
-ed satem roporP
-.21
-sortuO/GPNA/TEPMERIM
-%001
-%08
-%06
-%03
-%5
-etnemlanoicaN
-oãçiubirtnoC( CDN oa EEG
-ed oãçuder
-sievítsubmocoiB
-ed rotceS oa sadahnila
-,ozarp
-;)adanimreteD
-"laicoS
-levítsubmoC
-oleS" ed emiger mu rairC
-.31
-rop
-siaicos
-sievítsubmoc ed soles ed oãçpoda
-a ratnemelpmI
-sortuO/GPNA/TEPMERIM
-%001
-%08
-%06
-%03
-%01
-serailimaf
-serotlucirga soneuqep soa atimrep
-euq
-;8202 éta serodiubirtsid
-e serotudorp
-sovitnecni ed meraicifeneb
-e
-oãçudorp
-me %01 lanoican acitégrene zirtam
-a rargetnI
-ed axat
-a rarohlem
-e sapmil saigrene revomorP
-.41
-sortuO/GPNA/TEPMERIM
-%001
-%07
-%54
-%52
-%5
-;5302 éta ságoiB
-ed omusnoc
-ságoib od oãçazilitu
-sod
-laicnetop
-o erbos wohsdaor )sêrt(
-3 revomorP
-o arap
-lanoicanretni
-otnemaicnanif oa ossecA
-.51
-sortuO/GPNA/TEPMERIM
-%001
-%58
-%07
-%55
-%04
-%52
-%01
-sariecnanif
-seõçiutitsni sad otnuj ,alognA me
-sievítsubmocoib
-saruturtse-arfni ed otnemivlovnesed
-;0302 éta sianoicanretni
-e sianoican
-serotudorp
-arap launa oãçazilibisnes ed ahnapmac
-ed oãçomorP
-sa oiopa
-ed sotnemurtsni revomorP
-.61
-sortuO/GPNA/TEPMERIM
-%001
-%57
-%05
-%52
-savitarepooc
-sa raiopa arap ,0302 éta sievítsubmocoib
-ed
-salocírga savitarepooc
-;salocírga
-saruturtse-arfni
-ed oãçatnemelpmi e ocitsóngaid
-)mu( 1 rautcefE
-ed saruturtse-arfni
-sad otnemivlovneseD
-.71
-sortuO/GPNA/TEPMERIM
-%001
-%57
-%06
-%54
-%03
-%51
-;0302
-éta sairássecen
-seõçacinumocelet
-sad e aigrene ed ,setropsnart
-seõçiutitsni
-sad mulucirruc on sedrev saigrene erbos
-samet riresnI
-e oãçaticapac
-ed samargorp revlovneseD
-.81
-sortuO/GPNA/TEPMERIM
-%001
-%06
-%04
-%02
-;8202 éta roirepus e ocincét
-onisne
-ed
-onamuh latipac od oãçneter
-8.1
-,sievítsubmocoib ed rotces on sogerpme
-ed oãçomorP
-e sotnemidner
-so rarohlem ,sogerpme rareG
-.91
-sortuO/GPNA/TEPMERIM
-%001
-%57
-%05
-%52
-.5302 éta sogerpme
-ed seõhlim
-azerbop a
-rizuder
-04
-.oçneruoL
-sevlaçnoG
-leunaM
-oãoJ
-,acilbúpeR
-ad etnediserP
-O
-)RP-B-5870-62(
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10209
+tidores internacionais (A- 12); 
+Promoção do potencial de produção dos biocombustíveis por meio de roadshows, 
+workshop e eventos de magnitude internacional. Atrair os investidores do sector de 
+Petróleo e Gás em Angola. Realizar sessões de one-to-one com potenciais 
+investidores. 
+Desflorestação e perda de activos 
+naturais nacionais (A-12); 
+Assegurar que o desenvolvimento de projectos de biocombustíveis esteja em 
+conformidade com o disposto na Lei nº5/98, de 19 de Junho 10, Lei de Base do 
+Ambiente, no que diz respeito à obtenção do licenciamento ambiental e aos 
+respectivos planos de mitigação e restauração. 
+Compliance com ESG (O-12). 
+Adequação às metas de desempenho nacional no que diz respeito ao meio 
+ambiente, sector social e governança.   
+Imprevisibilidades dos custos de 
+produção do SAF (O -9) 
+Criação de um plano de monitoramento dos custos internacionais do Combustível 
+Sustentável de Aviação e os seus impactos na viabilidade económica na cadeia dos 
+biocombustíveis. 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10203
+Riscos identificados 
+Acções Mitigatórias - Preliminar 
+Dificuldades 
+em 
+estabelecer 
+relações 
+comerciais 
+com 
+investidores (O -9) 
+ Adopção de condições atractivas para o investimento e engajamento dos 
+compradores (offtakers). 
+Agregar habitantes das zonas 
+rurais 
+nos 
+centros 
+de 
+transformação e produção de 
+biocombustíveis (O-8). 
+ Promover o desenvolvimento de infra-estruturas logísticas entre as comunidades 
+rurais, o centro de processamento da matéria-prima e os produtos acabados. 
+11.2 Plano de Acção por Entidades 
+N/º 
+Actividades/Acções 
+Entidades Executivas 
+Principais parceiros 
+Pilar I: Estabelecimento de um quadro legal e de incentivos ao investimento 
+1 
+Reajustar 
+o 
+quadro 
+legal 
+existente 
+Ministério dos Recursos Minerais, 
+Petróleo e Gás; Ministério das 
+Finanças; 
+Ministério 
+do 
+Planeamento 
+Organizações da Sociedade Civil, 
+Órgãos Legislativos 
+2 
+Garantir 
+direitos 
+de 
+propriedade de terras. Criar 
+leis e políticas fundiárias 
+Ministério da Agricultura e Florestas; 
+Ministério 
+das 
+Obras 
+Públicas, 
+Urbanismo e Habitação; Ministério 
+da Administração do Território 
+Investidores em biocombustíveis, 
+comunidades locais, organizações 
+internacionais 
+3 
+Criar 
+zonas 
+económicas 
+especiais (ZEE) 
+Ministério 
+do 
+Planeamento; 
+Ministério da Indústria e Comércio; 
+Ministério dos Recursos Minerais, 
+Petróleo e Gás 
+Associações industriais, produtores 
+de biocombustíveis 
+4 
+Simplificar os procedimentos 
+administrativos 
+Departamentos ministeriais 
+Órgãos legislativos 
+5 
+Estabelecer 
+políticas 
+de 
+mistura de biocombustíveis 
+nos 
+combustíveis 
+convencionais. 
+Ministério dos Recursos Minerais, 
+Petróleo e Gás; Ministério 
+do 
+Planeamento; 
+Ministério 
+da 
+Indústria e Comércio; Ministério da 
+Energia e Águas; Ministério dos 
+Transportes 
+Fornecedores, 
+Investidores/especialistas 
+em 
+biocombustíveis, 
+Organismos 
+governamentais, 
+associações 
+de 
+transportes 
+6 
+Alinhar 
+a 
+produção 
+de 
+biocombustíveis 
+com 
+a 
+protecção 
+e 
+legislação 
+ambiental 
+ 
+Ministério do Ambiente; Ministério 
+dos Recursos Minerais, Petróleo e 
+Gás 
+Órgãos governamentais/legislativos, 
+instituições, peritos ambientais e 
+stakeholders 
+7 
+Elaborar políticas públicas para 
+a produção de biocombustíveis 
+com o suporte da agricultura 
+familiar 
+Ministério da Agricultura e Florestas; 
+Ministério 
+do 
+Planeamento; 
+Ministério dos Recursos Minerais, 
+Petróleo e Gás 
+Órgãos governamentais/legislativos, 
+Comunidades 
+locais, 
+Representantes 
+da 
+agricultura/parceiros 
+8 
+Permitir 
+a 
+inserção 
+de 
+Pequenas e Médias Empresas 
+(PME) e conceder benefícios 
+fiscais 
+aos 
+produtores 
+de 
+matérias-primas 
+Ministério 
+do 
+Planeamento; 
+Ministério das Finanças; Ministério 
+dos Recursos Minerais, Petróleo e 
+Gás 
+Órgãos governamentais/legislativos, 
+representantes 
+das 
+PMEs, 
+produtores/agricultores 
+agrícolas 
+locais, bancos de desenvolvimento 
+9 
+Definição 
+das 
+zonas 
+agroecológicas 
+e locais 
+de 
+recolha de resíduos agrícolas e 
+florestais 
+Ministério da Agricultura e Florestas; 
+Ministério do Ambiente; Ministério 
+dos Recursos Minerais, Petróleo e 
+Gás 
+Órgãos governamentais/legislativos, 
+Empresas de análise de dados, 
+autoridades tradicionais 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10204
+N/º 
+Actividades/Acções 
+Entidades Executivas 
+Principais parceiros 
+Pilar I: Estabelecimento de um quadro legal e de incentivos ao investimento 
+10 
+Assegurar políticas de adopção 
+de preços competitivos para os 
+biocombustíveis 
+Ministério das Finanças; Ministério 
+do Planeamento; Ministério dos 
+Recursos Minerais, Petróleo e Gás 
+Órgãos governamentais/legislativos 
+11 
+Estabelecer 
+incentivos 
+aos 
+produtores de biocombustíveis 
+Ministério das Finanças; Ministério 
+do Planeamento; Ministério dos 
+Recursos Minerais, Petróleo e Gás 
+Órgãos governamentais/legislativos, 
+Representantes 
+da 
+indústria, 
+agricultura/comunidades locais 
+12 
+Promover 
+mecanismos 
+de 
+atribuição e comercialização de 
+licenças sobre as emissões de 
+carbono 
+Ministério das Finanças; Ministério 
+do Planeamento; 
+Ministério 
+da 
+Indústria e Comércio; Ministério dos 
+Recursos Minerais, Petróleo e Gás, 
+Ministério do Ambiente 
+Órgãos governamentais/legislativos, 
+organismos internacionais 
+13 
+Promover 
+financiamentos 
+acessíveis para projectos de 
+energias verdes 
+Ministério 
+do 
+Planeamento; 
+Ministério das Finanças; Ministério 
+dos Recursos Minerais, Petróleo e 
+Gás 
+Órgãos governamentais/legislativos, 
+bancos 
+de 
+desenvolvimento, 
+instituições financeiras nacionais e 
+internacionais  
+14 
+Adopção 
+de 
+taxas 
+de 
+exportação de matérias-primas 
+de energias verdes 
+Ministério 
+do 
+Planeamento; 
+Ministério das Finanças; Ministério 
+da Indústria e Comércio; Ministério 
+dos Recursos Minerais, Petróleo e 
+Gás 
+Órgãos governamentais/legislativos 
+15 
+Adoptar 
+benefícios 
+fiscais/aduaneiros 
+para 
+os 
+investimentos 
+em 
+activos, 
+equipamentos 
+e 
+infra-
+estruturas para o suporte do 
+Sector dos Biocombustíveis 
+Ministério 
+do 
+Planeamento; 
+Ministério das Finanças; Ministério 
+da Indústria e Comércio; Ministério 
+dos Recursos Minerais, Petróleo e 
+Gás 
+Órgãos governamentais/legislativos, 
+especialistas 
+e 
+investidores 
+da 
+indústria 
+de 
+biocombustíveis, 
+bancos de investimento 
+16 
+Criação de fundo para Pesquisa 
+& Desenvolvimento 
+Ministério dos Recursos Minerais, 
+Petróleo e Gás; Ministério das 
+Finanças; 
+Ministério 
+do 
+Ensino 
+Superior, Ciência, 
+Tecnologia 
+e 
+Inovação; 
+Produtores 
+de 
+Biocombustíveis, 
+Universidades 
+e 
+Centros 
+de 
+Pesquisas e Desenvolvimento 
+17 
+Propor 
+metas 
+de 
+descarbonização a longo prazo, 
+alinhadas 
+ao 
+Sector 
+de 
+Biocombustíveis 
+Ministério dos Recursos Minerais, 
+Petróleo e Gás; Ministério 
+do 
+Ambiente, Ministério da Indústria e 
+Comércio 
+Órgãos governamentais/legislativos, 
+instituições 
+internacionais 
+e 
+produtores de biocombustíveis 
+18 
+Criar um regime de "Selo 
+Combustível 
+Social" 
+que 
+permita 
+aos 
+pequenos 
+agricultores 
+familiares 
+beneficiarem de incentivos 
+Ministério dos Recursos Minerais, 
+Petróleo e Gás; 
+Ministério 
+da 
+Agricultura e Florestas; Ministério do 
+Planeamento 
+Órgãos governamentais/legislativos, 
+produtores 
+de 
+biocombustíveis, 
+comunidades locais, representantes 
+da agricultura/parceiros 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10205
+Pilar II: Desenvolvimento de Infra-estruturas 
+1 
+Reaproveitar as infra-estruturas 
+existentes 
+Ministério dos Transportes; 
+Ministério da Indústria e 
+Comércio; Ministério 
+dos 
+Recursos Minerais, Petróleo 
+e Gás 
+Empresas 
+de 
+petróleo/gás, 
+parceiros 
+interessados 
+em 
+biocombustíveis 
+(produtores/empresas), 
+organismos 
+governamentais 
+2 
+Construção das novas infra-
+estruturas necessárias que inclui 
+o sistema de gestão de resíduos,
+nas proximidades de produção 
+de biocombustíveis 
+Ministério 
+dos 
+Recursos 
+Minerais, Petróleo e Gás; 
+Ministério dos Transportes; 
+Ministério da Indústria e 
+Comércio; 
+Ministério 
+do 
+Planeamento; Ministério das 
+Obras Públicas, Urbanismo e 
+Habitação; 
+Ministério 
+do 
+Ambiente 
+Parceiros no sector dos biocombustíveis 
+(produtores/empresas), 
+organismos 
+governamentais, 
+parceiros 
+locais 
+e 
+ambientais 
+3 
+Melhorar o sistema de gestão 
+sustentável 
+de 
+resíduos 
+agrícolas, urbanos e florestais 
+para fins energéticos  
+Ministério da Agricultura e 
+Florestas; 
+Ministério 
+das 
+Finanças; 
+Ministério 
+do 
+Planeamento; Ministério das 
+Pescas e Recursos Marinhos; 
+Ministério 
+dos 
+Recursos 
+Minerais, Petróleo e Gás; 
+Ministério do Ambiente 
+Agricultores, 
+proprietários 
+de 
+terras, 
+parceiros interessados em infra-estruturas 
+e indústrias, comunidades locais e outros 
+4 
+Promover energias limpas e 
+melhorar a taxa de utilização do 
+biogás 
+Ministério 
+dos 
+Recursos 
+Minerais, Petróleo e Gás; 
+Ministério 
+da 
+Energia 
+e 
+Águas; 
+Ministério 
+das 
+Finanças; 
+Ministério 
+do 
+Planeamento; Ministério da 
+Indústria 
+e 
+Comércio; 
+Ministério do Ambiente 
+Especialistas em biogás, fornecedor de 
+geração de calor e energia e distribuidores 
+5 
+Desenvolver a produção 
+de 
+energias verdes e transportar 
+para os pontos de escoamentos 
+Ministério 
+da 
+Energia 
+e 
+Águas; 
+Ministério 
+das 
+Finanças; 
+Ministério 
+do 
+Planeamento; Ministério da 
+Indústria 
+e 
+Comércio; 
+Ministério dos Transportes 
+Associações de transportes, fornecedores 
+de produção de calor e electricidade 
+6 
+Acesso 
+ao 
+financiamento 
+internacional 
+para 
+o 
+desenvolvimento 
+de 
+infra-
+estruturas  
+Ministério 
+dos 
+Recursos 
+Minerais, Petróleo e Gás; 
+Ministério do Planeamento; 
+Ministério 
+das 
+Finanças; 
+Ministério da Indústria e 
+Comércio;  
+Instituições financeiras internacionais 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10206
+                   
+Pilar III: Desenvolvimento Social 
+1 
+Promover instrumentos de 
+apoio as cooperativas agrícolas 
+Ministério dos Recursos Minerais, 
+Petróleo e Gás; Ministério da 
+Agricultura e Florestas; Ministério 
+do Ambiente 
+Agricultores, ONG, 
+Universidades, 
+Parceiros Nacionais e Internacionais, 
+Instituições Financeiras 
+2 
+Desenvolvimento das infra-
+estruturas de transportes, de 
+energia e das telecomunicações 
+Ministério dos Recursos Minerais, 
+Petróleo e Gás; Ministério das 
+Telecomunicações, 
+Tecnologias 
+de Informação e Comunicação 
+Social, Ministério dos Transportes 
+Empresas de transporte, fornecedor 
+de 
+energia, 
+fornecedor 
+de 
+telecomunicações 
+3 
+Desenvolver programas de 
+capacitação e retenção do 
+capital humano 
+Ministério dos Recursos Minerais, 
+Petróleo e Gás; Ministério da 
+Educação, Ministério do Ensino 
+Superior, Ciência, Tecnologia e 
+Inovação; 
+Ministério 
+da 
+Administração Pública, Trabalho e 
+Segurança Social; Ministério do 
+Ambiente 
+Organismos 
+governamentais, 
+consultores, fornecedores/empresas 
+de 
+biocombustíveis, 
+Parceiros e 
+Universidades, Centros de Pesquisas 
+4 
+Melhorar o fornecimento de 
+água doce nas proximidades de 
+produção identificados 
+Ministério dos Recursos Minerais, 
+Petróleo e Gás; Ministério da 
+Energia e Águas; Ministério do 
+Ambiente 
+Parceiros 
+ambientais, 
+ONGs, 
+empresas de logística, comunidades 
+locais, Produtores de Biocombustíveis 
+5 
+Gerar empregos, melhorar os 
+rendimentos e reduzir a 
+pobreza 
+Ministério dos Recursos Minerais, 
+Petróleo e Gás; Ministério da 
+Administração Pública, Trabalho e 
+Segurança Social; Ministério do 
+Planeamento;  
+Organismos 
+governamentais, 
+produtores de biocombustíveis 
+6 
+Melhorar a gestão de resíduos e 
+executar campanhas para a 
+consciencialização 
+Ministério dos Recursos Minerais, 
+Petróleo e Gás; Ministério da 
+Agricultura e Florestas; Ministério 
+do Ambiente 
+Comunidades locais, ONGs, parceiros 
+internacionais, 
+organizações 
+ambientais 
+7 
+Requalificação de zonas rurais 
+Ministério dos Recursos Minerais, 
+Petróleo e Gás; Ministério da 
+Administração 
+do 
+Território; 
+Ministério 
+da 
+Agricultura 
+e 
+Florestas; 
+Ministério 
+do 
+Planeamento 
+Comunidades 
+Locais, 
+Empresas 
+agrícolas e pequenos agricultores, 
+parceiros 
+logísticos, 
+Autoridades 
+Tradicionais 
+8 
+Inspecção das condições de 
+trabalho e realizar formações 
+para definir um alto nível de 
+condição de produção 
+Ministério dos Recursos Minerais, 
+Petróleo e Gás; Ministério da 
+Administração Pública, Trabalho e 
+Segurança Social; Ministério do 
+Planeamento; 
+Ministério 
+da 
+Educação 
+Agências 
+governamentais 
+locais, 
+ONGs, representantes sindicais 
+9 
+Realização de programas de 
+sensibilização pública para os 
+biocombustíveis e a energia 
+verde 
+Ministério dos Recursos Minerais, 
+Petróleo e Gás; Ministério das 
+Telecomunicações, 
+Tecnologias 
+de Informação e Comunicação 
+Social; Ministério da Agricultura e 
+Florestas; 
+Ministério 
+da 
+Administração Pública, Trabalho e 
+Segurança Social 
+Agências 
+de 
+comunicação, 
+instituições de ensino superior 
+ 
+ 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10207
+                                                                    
+Pilar IV: Exportação de Energias Verdes 
+1 
+Identificar regiões de procura 
+internacional de energias verdes 
+Ministério do Planeamento; 
+Ministério da Indústria e 
+Comércio; Ministério dos 
+Transportes; Ministério das 
+Finanças; Ministério das 
+Relações Exteriores; 
+Ministério de Energia e 
+Águas 
+Investidores 
+e 
+fornecedores 
+de 
+biocombustíveis, 
+organizações 
+e 
+instituições 
+internacionais, 
+organismos 
+governamentais 
+2 
+Identificar off-takers 
+internacionais 
+Ministério dos Recursos 
+Minerais, Petróleo e Gás; 
+Ministério do Planeamento; 
+Ministério da Indústria e 
+Comércio; Ministério dos 
+Transportes; Ministério da 
+Agricultura e Florestas; 
+Ministério de Energia e 
+Águas 
+Consultorias, investidores internacionais 
+em 
+biocombustíveis, 
+organismos 
+governamentais 
+3 
+Estabelecer parcerias de 
+exportações 
+Ministério dos Recursos 
+Minerais, Petróleo e Gás; 
+Ministério do Ambiente; 
+Ministério do Planeamento; 
+Ministério de Indústria e 
+Comércio; Ministério de 
+Energia e Águas 
+Instituições e organizações internacionais, 
+parceiros do país, comunidades locais, 
+órgãos governamentais 
+4 
+Gerar entrada de capital 
+Ministério dos Recursos 
+Minerais, Petróleo e Gás; 
+Ministério do Planeamento; 
+Ministério das Finanças; 
+Ministério de Energia e 
+Águas 
+Comunidades 
+locais, 
+Instituições 
+Financeiras, ONGs, Associações industriais, 
+empresas de logística e distribuidores 
+5 
+Criar oportunidades de negócio 
+entre empresas angolanas e 
+estrangeiras (potenciais 
+offtakers, companhias 
+petrolíferas, etc.) 
+Ministério dos Recursos 
+Minerais, Petróleo e Gás; 
+Ministério do Planeamento; 
+Ministério da Indústria e 
+Comércio; Ministério de 
+Energia e Águas 
+Empresas 
+estrangeiras, 
+organismos 
+governamentais, associações industriais, 
+parceiros internacionais 
+ 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10208
+PLANO DE IMPLEMENTAÇÃO 
+OBJECTIVO 
+KPI - INDICADOR CHAVE 
+METAS 
+2026 
+2027 
+2028 
+2029 
+2030 
+2031 
+2035 
+2040 
+2045 
+2050 
+RESPONSÁVEIS 
+1. 
+ Reajustar o quadro legal existente  
+Elaborar a proposta de 1 (uma) Lei dos Biocombustíveis até 2027;  
+15% 
+45% 
+100% 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MIREMPET/ANPG/Outros 
+3 (Três) Normas técnicas até 2027; 
+10% 
+40% 
+100% 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2. 
+Garantir direitos de propriedade de terras. Criar 
+leis e políticas fundiárias  
+Definição de 5 (cinco) zonas apropriadas para o desenvolvimento 
+da bioenergia/biocombustíveis; 
+10% 
+30% 
+60% 
+100% 
+ 
+ 
+ 
+ 
+ 
+ 
+MIREMPET/ANPG/Outros 
+3. 
+Criar zonas económicas especiais (ZEE)  
+ Investimento directo estrangeiro; 
+ 
+ 
+10% 
+30% 
+60% 
+100% 
+ 
+ 
+ 
+ 
+MIREMPET/ANPG/Outros 
+4. 
+ Estabelecer políticas de mistura de 
+biocombustíveis nos combustíveis convencionais. 
+Implementar a incorporação com os combustíveis fósseis: 5% 
+etanol 2030; 1 - 3% Biodiesel 2030; 
+ 
+ 
+ 
+20% 
+50% 
+100% 
+ 
+ 
+ 
+ 
+MIREMPET/ANPG/Outros 
+5. 
+Alinhar a produção de biocombustíveis com a 
+protecção e legislação ambiental   
+Elaborar 2 (duas) regulamentação técnica de impacto ao meio 
+ambiente até 2030, 
+10% 
+20% 
+40% 
+60% 
+80% 
+100% 
+ 
+ 
+ 
+ 
+MIREMPET/ANPG/Outros 
+6. 
+Promover a inserção de Pequenas e Médias 
+Empresas (PME) e conceder benefícios fiscais aos 
+produtores de matérias-primas  
+Promover no mínimo 10 (dez) contratos anuais para o suporte de 
+actividades no sector dos biocombustíveis; 
+5% 
+10% 
+20% 
+30% 
+40% 
+50% 
+60% 
+70% 
+80% 
+100% 
+MIREMPET/ANPG/Outros 
+7. 
+Definição das zonas agroecológicas e locais de 
+recolha de resíduos agrícolas e florestais  
+Definir no mínimo 4 (quatro) zonas para recolha de resíduos 
+florestais até 2035. 
+5% 
+20% 
+30% 
+50% 
+60% 
+70% 
+100% 
+ 
+ 
+ 
+MIREMPET/ANPG/Outros 
+8. 
+Assegurar políticas de adopção de preços 
+competitivos para os biocombustíveis  
+Elaborar 1 (um) estudo de mercado para estabelecimento de 
+preços competitivo para os biocombustíveis até 2029;  
+10% 
+40% 
+60% 
+70% 
+100% 
+ 
+ 
+ 
+ 
+ 
+MIREMPET/ANPG/Outros 
+9. 
+Estabelecer incentivos aos produtores de 
+biocombustíveis  
+Elaborar 1 (um) estudo de mercado para estabelecimento de 
+incentivos gradual para biocombustíveis até 2029;  
+10% 
+20% 
+40% 
+60% 
+100% 
+ 
+ 
+ 
+ 
+ 
+MIREMPET/ANPG/Outros 
+10. 
+Promover financiamentos acessíveis para 
+projectos de energias verdes  
+Promover 
+3 
+(Três) 
+roadshow 
+sobre 
+o 
+potencial 
+dos 
+Biocombustíveis em Angola, junto das instituições financeiras 
+nacionais e internacionais até 2030; 
+5% 
+15% 
+25% 
+50% 
+75% 
+100% 
+ 
+ 
+ 
+ 
+MIREMPET/ANPG/Outros 
+11. 
+Incentivar a inovação e o desenvolvimento 
+tecnológico no sector de biocombustíveis através de um 
+fundo de pesquisa. 
+Promoção de fundo anual (12 meses) de pesquisa para 
+Biocombustíveis até 2030; 
+ 
+5% 
+30% 
+60% 
+80% 
+100% 
+ 
+ 
+ 
+ 
+MIREMPET/ANPG/Outros 
+12. 
+Propor metas de descarbonização a longo 
+prazo, alinhadas ao Sector de Biocombustíveis  
+Definir a integração anual (12 meses) das contribuições de 
+redução 
+de GEE 
+ao 
+NDC 
+(Contribuição 
+Nacionalmente 
+Determinada); 
+ 
+ 
+ 
+5% 
+30% 
+60% 
+80% 
+100% 
+ 
+ 
+MIREMPET/ANPG/Outros 
+13. 
+Criar um regime de "Selo Combustível Social" 
+que permita aos pequenos agricultores familiares 
+beneficiarem de incentivos  
+Implementar a adopção de selos de combustíveis sociais por 
+produtores e distribuidores até 2028; 
+ 
+ 
+10% 
+30% 
+60% 
+80% 
+100% 
+ 
+ 
+ 
+MIREMPET/ANPG/Outros 
+14. 
+Promover energias limpas e melhorar a taxa de 
+utilização do biogás  
+Integrar a matriz energética nacional 10% em produção e 
+consumo de Biogás até 2035; 
+ 
+ 
+ 
+5% 
+25% 
+45% 
+70% 
+100% 
+ 
+ 
+MIREMPET/ANPG/Outros 
+15. 
+Acesso ao financiamento internacional para o 
+desenvolvimento de infra-estruturas   
+Promover 
+3 
+(três) 
+roadshow 
+sobre 
+o 
+potencial 
+dos 
+biocombustíveis em Angola, junto das instituições financeiras 
+nacionais e internacionais até 2030; 
+10% 
+25% 
+40% 
+55% 
+70% 
+85% 
+100% 
+ 
+ 
+ 
+MIREMPET/ANPG/Outros 
+16. 
+Promover instrumentos de apoio as 
+cooperativas agrícolas  
+Promoção de campanha de sensibilização anual para produtores 
+de biocombustíveis até 2030, para apoiar as cooperativas 
+agrícolas; 
+25% 
+50% 
+75% 
+100% 
+ 
+ 
+ 
+ 
+ 
+ 
+MIREMPET/ANPG/Outros 
+17. 
+Desenvolvimento das infra-estruturas de 
+transportes, de energia e das telecomunicações  
+Efectuar 1 (um) diagnóstico e implementação de infra-estruturas 
+necessárias até 2030;  
+15% 
+30% 
+45% 
+60% 
+75% 
+100% 
+ 
+ 
+ 
+ 
+MIREMPET/ANPG/Outros 
+18. 
+Desenvolver programas de capacitação e 
+retenção do capital humano  
+Inserir temas sobre energias verdes no curriculum das instituições 
+de ensino técnico e superior até 2028; 
+20% 
+40% 
+60% 
+100% 
+ 
+ 
+ 
+ 
+ 
+ 
+MIREMPET/ANPG/Outros 
+19. 
+Gerar empregos, melhorar os rendimentos e 
+reduzir a pobreza  
+Promoção de empregos no sector de biocombustíveis, 1.8 
+milhões de empregos até 2035. 
+25% 
+50% 
+75% 
+100% 
+ 
+ 
+ 
+ 
+ 
+ 
+MIREMPET/ANPG/Outros 
+ 
+O Presidente da República, João Manuel Gonçalves Lourenço.
+(26-0785-B-PR)
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10209
 MINISTÉRIO DA ENERGIA E ÁGUAS
-Decreto Executivo n.º 482/26
+Decreto Executivo n.º 482/26
 de 24 de Dezembro
-Considerando o previsto no Decreto Presidencial n.º 12/12, de 25 de Janeiro, que aprova
-o Regulamento sobre Radioprotecção, torna-se necessário estabelecer as regras e proce-
-dimentos relativos à utilização do Fundo de Investigação e Desenvolvimento da AREA, nos
-termos da alínea e) do n.º 3 do artigo 90.º do mesmo diploma, e do disposto no artigo 30.º do
-Decreto Presidencial n.º 116/21, de 5 de Maio, que aprova o Estatuto Orgânico da Autoridade
-Reguladora de Energia Atómica — AREA, segundo o qual, a organização e o funcionamento dos
-serviços internos da AREA são estabelecidos por regulamento interno próprio, aprovado em
+Considerando o previsto no Decreto Presidencial n.º 12/12, de 25 de Janeiro, que aprova 
+o Regulamento sobre Radioprotecção, torna-se necessário estabelecer as regras e proce­
+dimentos relativos à utilização do Fundo de Investigação e Desenvolvimento da AREA, nos 
+termos da alínea e) do n.º 3 do artigo 90.º do mesmo diploma, e do disposto no artigo 30.º do 
+Decreto Presidencial n.º 116/21, de 5 de Maio, que aprova o Estatuto Orgânico da Autoridade 
+Reguladora de Energia Atómica — AREA, segundo o qual, a organização e o funcionamento dos 
+serviços internos da AREA são estabelecidos por regulamento interno próprio, aprovado em 
 Conselho Directivo e submetido ao Órgão de Superintendência;
-Em conformidade com os poderes delegados pelo Presidente da República, nos termos
-do artigo 137.º da Constituição da República de Angola, e de acordo com o estabelecido no
-Despacho Presidencial n.º 289/17, de 13 de Outubro, e no artigo 21.º do Decreto Presidencial
-n.º 223/20, de 28 de Agosto, que aprova o Estatuto Orgânico do Ministério da Energia e Águas,
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos 
+do artigo 137.º da Constituição da República de Angola, e de acordo com o estabelecido no 
+Despacho Presidencial n.º 289/17, de 13 de Outubro, e no artigo 21.º do Decreto Presidencial 
+n.º 223/20, de 28 de Agosto, que aprova o Estatuto Orgânico do Ministério da Energia e Águas, 
 determino:
-1.º — É aprovado o Regulamento Interno sobre a Utilização do Fundo de Investigação e
-Desenvolvimento da Autoridade Reguladora de Energia Atómica — AREA, anexo ao presente
+1.º — É aprovado o Regulamento Interno sobre a Utilização do Fundo de Investigação e 
+Desenvolvimento da Autoridade Reguladora de Energia Atómica — AREA, anexo ao presente 
 Diploma do qual é parte integrante.
-2.º — As dúvidas e omissões que resultem da interpretação e aplicação deste Decreto
+2.º — As dúvidas e omissões que resultem da interpretação e aplicação deste Decreto 
 Executivo serão resolvidas por Despacho do Ministro da Energia e Águas.
-3.º — Este Diploma entra em vigor na data da sua publicação.
+3.º — Este Diploma entra em vigor na data da sua publicação.
 Publique-se.
-Luanda, aos 4 de Novembro de 2026.
+Luanda, aos 4 de Novembro de 2026.
 O Ministro, João Baptista Borges.
-REGULAMENTO INTERNO SOBRE A UTILIZAÇÃO DO FUNDO
+REGULAMENTO INTERNO SOBRE A UTILIZAÇÃO DO FUNDO 
 DE INVESTIGAÇÃO E DESENVOLVIMENTO DA AREA
 CAPÍTULO I
 Disposições Gerais
-ARTIGO 1.º
+ARTIGO 1.º
 (Âmbito)
-O presente Regulamento estabelece as regras e os procedimentos relativos à utilização do
+O presente Regulamento estabelece as regras e os procedimentos relativos à utilização do 
 Fundo de Investigação e Desenvolvimento da AREA.
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10210
-ARTIGO 2.º
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10210
+ARTIGO 2.º
 (Objectivo)
-O Fundo de Investigação e Desenvolvimento da AREA tem como objectivo apoiar as acti-
-vidades de investigação e de carácter científico, proporcionar os incentivos aos quadros
-que participem em projectos de investigação conduzido pela AREA, assim como assegurar
-a aquisição de equipamentos e outros meios necessários para a condução de actividades
+O Fundo de Investigação e Desenvolvimento da AREA tem como objectivo apoiar as acti­
+vidades de investigação e de carácter científico, proporcionar os incentivos aos quadros 
+que participem em projectos de investigação conduzido pela AREA, assim como assegurar 
+a aquisição de equipamentos e outros meios necessários para a condução de actividades 
 técnico-científicas.
-ARTIGO 3.º
+ARTIGO 3.º
 (Constituição)
-1. O Fundo de Investigação e Desenvolvimento da AREA é constituído por recursos finan-
-ceiros variáveis e ilimitados, suportados pelo valor fixo de 30% das receitas provenientes da
-aplicação de multas, previstas na alínea e) do n.º 3 do artigo 90.º do Decreto Presidencial
-n.º 12/12, de 25 de Janeiro, e demais receitas consignadas à AREA.
-2. O Fundo de Investigação e Desenvolvimento da AREA pode ainda ser constituído por quais-
-quer outros valores que venham a ser atribuídos ou doados por qualquer entidade pública ou
+1. O Fundo de Investigação e Desenvolvimento da AREA é constituído por recursos finan­
+ceiros variáveis e ilimitados, suportados pelo valor fixo de 30% das receitas provenientes da 
+aplicação de multas, previstas na alínea e) do n.º 3 do artigo 90.º do Decreto Presidencial 
+n.º 12/12, de 25 de Janeiro, e demais receitas consignadas à AREA.
+2. O Fundo de Investigação e Desenvolvimento da AREA pode ainda ser constituído por quais­
+quer outros valores que venham a ser atribuídos ou doados por qualquer entidade pública ou 
 privada, nacional ou estrangeira.
-ARTIGO 4.º
+ARTIGO 4.º
 (Investigador e pessoal de apoio à investigação)
-1. Para efeitos do disposto no presente Regulamento, considera-se Investigador todo o pes-
-soal integrado na carreira de investigação e técnicos que possuam requisitos profissionais,
-habilitações e trabalham na concepção ou na criação de novos conhecimentos, produtos, pro-
+1. Para efeitos do disposto no presente Regulamento, considera-se Investigador todo o pes­
+soal integrado na carreira de investigação e técnicos que possuam requisitos profissionais, 
+habilitações e trabalham na concepção ou na criação de novos conhecimentos, produtos, pro­
 cessos, métodos, sistemas e gestão de projectos.
-2. Considera-se Pessoal Auxiliar de Investigação toda a pessoa que realiza actividades rela-
-cionadas com a manutenção e apoio logístico, técnico-científico, administrativo, coordenação
+2. Considera-se Pessoal Auxiliar de Investigação toda a pessoa que realiza actividades rela­
+cionadas com a manutenção e apoio logístico, técnico-científico, administrativo, coordenação 
 e execução de acções inerentes à pesquisa e outras actividades científicas.
 CAPÍTULO II
 Procedimentos Gerais
-ARTIGO 5.º
+ARTIGO 5.º
 (Afectação de receitas)
-1. As receitas destinadas ao Fundo de Investigação e Desenvolvimento da AREA devem ser
+1. As receitas destinadas ao Fundo de Investigação e Desenvolvimento da AREA devem ser 
 alocadas para:
 a) Desenvolver projectos no domínio da investigação científica na Área de Energia Nuclear;
-b) Adquirir reagentes e outros produtos necessários para o bom funcionamento dos equi-
+b) Adquirir reagentes e outros produtos necessários para o bom funcionamento dos equi­
 pamentos do laboratório;
-c) Comparticipar no pagamento do subsídio dos investigadores, estagiários e técnicos
+c) Comparticipar no pagamento do subsídio dos investigadores, estagiários e técnicos 
 engajados na investigação científica;
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10211
-d) Adquirir equipamentos que garantam a protecção, segurança e higiene no local de
-trabalho e meios capazes de melhorar o desenvolvimento e capacidade técnico-
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10211
+d) Adquirir equipamentos que garantam a protecção, segurança e higiene no local de 
+trabalho e meios capazes de melhorar o desenvolvimento e capacidade técnico­
 -profissionais dos investigadores;
-e) Apoiar eventos científicos, designadamente a realização de seminários, workshops e
-colóquios, com a logística necessária, dentro e no exterior do País, através da atribui-
+e) Apoiar eventos científicos, designadamente a realização de seminários, workshops e 
+colóquios, com a logística necessária, dentro e no exterior do País, através da atribui­
 ção de bilhetes de passagem e ajudas de custo;
-f) Realizar outras despesas definidas por lei ou aprovadas pelo Conselho Directivo da
+f) Realizar outras despesas definidas por lei ou aprovadas pelo Conselho Directivo da 
 AREA.
-ARTIGO 6.º
+ARTIGO 6.º
 (Plano de formação)
-O plano de formação científica deve descrever todas as actividades que a AREA venha
-implementar para o desenvolvimento das suas infra-estruturas, projectos, assim como garan-
-tir que os investigadores e técnicos engajados nesta tarefa disponham de informações relativas
-à oferta formativa, no domínio da investigação científica, devendo o mesmo plano ser homolo-
+O plano de formação científica deve descrever todas as actividades que a AREA venha 
+implementar para o desenvolvimento das suas infra-estruturas, projectos, assim como garan­
+tir que os investigadores e técnicos engajados nesta tarefa disponham de informações relativas 
+à oferta formativa, no domínio da investigação científica, devendo o mesmo plano ser homolo­
 gado pelo Ministro da Energia e Águas, após aprovação pelo Conselho de Direcção.
-ARTIGO 7.º
+ARTIGO 7.º
 (Execução)
-1. A execução de qualquer programa ou plano no âmbito do presente Regulamento, devi-
-damente justificado, deve ser aprovada pelo Conselho Directivo da AREA e posteriormente
+1. A execução de qualquer programa ou plano no âmbito do presente Regulamento, devi­
+damente justificado, deve ser aprovada pelo Conselho Directivo da AREA e posteriormente 
 homologada pelo Ministro da Energia e Águas.
-2. De acordo com o estabelecido no ponto anterior, qualquer programa no âmbito do pre-
+2. De acordo com o estabelecido no ponto anterior, qualquer programa no âmbito do pre­
 sente Regulamento, deve ser submetido ao Conselho Fiscal.
-ARTIGO 8.º
+ARTIGO 8.º
 (Realização de despesas)
-Compete ao Departamento de Administração e Serviços Gerais instruir os processos necessá-
+Compete ao Departamento de Administração e Serviços Gerais instruir os processos necessá­
 rios para a realização de despesas e encaminhá-los ao Director-Geral da AREA para a assinatura.
-ARTIGO 9.º
+ARTIGO 9.º
 (Responsabilidade)
-A utilização indevida dos recursos por qualquer funcionário ou entidade, sem prejuízo da
-responsabilidade criminal, pode dar lugar à responsabilidade disciplinar e à reposição dos valo-
+A utilização indevida dos recursos por qualquer funcionário ou entidade, sem prejuízo da 
+responsabilidade criminal, pode dar lugar à responsabilidade disciplinar e à reposição dos valo­
 res indevidamente utilizados.
 O Ministro, João Baptista Borges.
 (26-0793-A-MIA)
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10212
-MINISTÉRIO DO ENSINO SUPERIOR, CIÊNCIA,
+ 
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10212
+MINISTÉRIO DO ENSINO SUPERIOR, CIÊNCIA, 
 TECNOLOGIA E INOVAÇÃO
-Decreto Executivo n.º 483/26
+Decreto Executivo n.º 483/26
 de 24 de Dezembro
-Considerando que, por via do Decreto Executivo n.º 381/17, de 15 de Agosto, foi aprovado
-o Plano de Estudos do Curso de Licenciatura em Gestão do Turismo, que confere o grau aca-
-démico de Licenciado, ministrado na Escola Superior de Hotelaria e Turismo da Universidade
+Considerando que, por via do Decreto Executivo n.º 381/17, de 15 de Agosto, foi aprovado 
+o Plano de Estudos do Curso de Licenciatura em Gestão do Turismo, que confere o grau aca­
+démico de Licenciado, ministrado na Escola Superior de Hotelaria e Turismo da Universidade 
 Agostinho Neto;
-Havendo a necessidade de se proceder à alteração do Plano de Estudos do referido Curso;
-Em conformidade com os poderes delegados pelo Presidente da República, nos termos do
-artigo 137.º da Constituição da República de Angola, e de acordo com o n.º 3 do Despacho
-Presidencial n.º 289/17, de 13 de Outubro, conjugado com o n.º 2 do artigo 5.º do Decreto
-Presidencial n.º 221/20, de 27 de Agosto, determino:
-ARTIGO 1.º
+Havendo a necessidade de se proceder à alteração do Plano de Estudos do referido Curso; 
+Em conformidade com os poderes delegados pelo Presidente da República, nos termos do 
+artigo 137.º da Constituição da República de Angola, e de acordo com o n.º 3 do Despacho 
+Presidencial n.º 289/17, de 13 de Outubro, conjugado com o n.º 2 do artigo 5.º do Decreto 
+Presidencial n.º 221/20, de 27 de Agosto, determino:
+ARTIGO 1.º
 (Alteração)
-É alterado o Plano de Estudos do Curso de Licenciatura em Gestão do Turismo, que con-
-fere o grau académico de Licenciado, ministrado na Escola Superior de Hotelaria e Turismo da
-Universidade Agostinho Neto, constante do anexo ao presente Decreto Executivo, de que é
+É alterado o Plano de Estudos do Curso de Licenciatura em Gestão do Turismo, que con­
+fere o grau académico de Licenciado, ministrado na Escola Superior de Hotelaria e Turismo da 
+Universidade Agostinho Neto, constante do anexo ao presente Decreto Executivo, de que é 
 parte integrante.
-ARTIGO 2.º
+ARTIGO 2.º
 (Dúvidas e omissões)
-As dúvidas e omissões resultantes da aplicação e interpretação do presente Decreto
-Executivo são resolvidas pelo Titular do Departamento Ministerial responsável pela gestão do
+As dúvidas e omissões resultantes da aplicação e interpretação do presente Decreto 
+Executivo são resolvidas pelo Titular do Departamento Ministerial responsável pela gestão do 
 Subsistema de Ensino Superior.
-ARTIGO 3.º
+ARTIGO 3.º
 (Entrada em vigor)
-O presente Decreto Executivo entra em vigor na data da sua publicação em Diário da
+O presente Decreto Executivo entra em vigor na data da sua publicação em Diário da 
 República.
 Publique-se.
-Luanda, aos 16 de Dezembro de 2026.
+Luanda, aos 16 de Dezembro de 2026.
 O Ministro, Albano Vicente Lopes Ferreira.
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10213
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10213
+ANEXO I
+A que se refere no n° 1 do artigo n° 2
+Plano de Estudos do Curso de Licenciatura em Gestão do Turismo
+TOTAL DE UNIDADES DE CRÉDITO: 80
+l°Ano
+10 Semestre (15 semanas)
+2o Semestre (15 semanas)
+Unidade Curricular
+UC
+HT
+AULA»S
+TA
+OT
+AV
+Unidade Curricular
+UC
+HT
+AULAS
+TA
+OT
+AV
+T
+TP
+P
+T
+TP
+P
+Introdução ao Turismo
+6
+90
+40
+15
+15
+10
+5
+5
+Estatística Aplicada ao Turismo
+6
+90
+15
+25
+30
+10
+5
+5
+Economia do Turismo
+4
+60
+15
+15
+15
+5
+5
+5
+Introdução à Gestão
+4
+60
+20
+15
+10
+5
+5
+5
+Introdução às Operações Hoteleiras
+4
+60
+15
+15
+15
+5
+5
+5
+Direito e Legislação Turística
+5
+75
+15
+20
+15
+15
+5
+5
+Informática Aplicada ao Turismo
+4
+60
+15
+15
+15
+5
+5
+5
+Sociologia do Turismo
+3
+45
+15
+10
+5
+5
+5
+5
+Análise Matemática em Turismo
+4
+60
+10
+15
+15
+10
+5
+5
+Ética e Responsabilidade Social
+4
+60
+15
+15
+15
+5
+5
+5
+Metodologia de Investigação Científica
 I
-OXENA
-2
-°n
-ogitra
-od
-1
-°n
-on
-erefer
-es
-euq
-A
-omsiruT
-od
-oãtseG
-me
-arutaicneciL
-ed
-osruC
-od
-sodutsE
-ed
-onalP
-onA°l
-SALUA)sanames
-51(
-ertsemeS
-o2
-ralucirruC
-edadinU
-S»ALUA
-)sanames
-51(
-ertsemeS
-01
-ralucirruC
-edadinU
-VA
-TO
-AT
-P
-PT
+4
+60
+10
+20
+15
+5
+5
+5
+Metodologia de Investigação 
+Científica 11
+4
+60
+10
+20
+15
+5
+5
+5
+Práticas de Aproximação à Actividade 
+Turística I
+3
+45
+5
+5
+20
+5
+5
+5
+Práticas de Aproximação à 
+Actividade Turística II
+3
+45
+5
+5
+20
+5
+5
+5
+Língua Portuguesa I
+3
+45
+15
+10
+5
+5
+5
+5
+Língua Portuguesa II
+3
+45
+15
+10
+5
+5
+5
+5
+Língua Inglesa 1
+4
+60
+15
+15
+15
+5
+5
+5
+Língua Inglesa II
+4
+60
+15
+15
+15
+5
+5
+5
+História de Angola
+4
+60
+15
+15
+15
+5
+5
+5
+Introdução à Antropologia Cultural
+4
+60
+15
+15
+15
+5
+5
+5
+SUBTOTAL
+40
+600
+155
+140
+145
+60
+50
+50
+SUBTOTAL
+40
+600
+140
+150
+145
+65
+50
+50
+TOTAL DE HORAS NO 1° ANO: 1200
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10214
+TOTAL DE UNIDADES DE CRÉDITO: 80
+2o Ano
+3o Semestre (15 semanas)
+4o Semestre (15 semanas)
+Unidade Curricular
+UC
+HT
+AULAS
+TA
+OT
+AV
+Unidade Curricular
+UC
+HT
+AULAS
+TA
+OT
+AV
 T
-TH
-CU
-VA
-TO
-AT
+TP
 P
-PT
 T
-TH
-CU
-5
-5
-01
-03
-52
-51
-09
-6
-omsiruT
-oa
-adacilpA
-acitsítatsE
-5
-5
-01
-51
-51
-04
-09
-6
-omsiruT
-oa
-oãçudortnI
-5
-5
-5
-01
-51
-02
-06
-4
-oãtseG
-à
-oãçudortnI
-5
-5
-5
-51
-51
-51
-06
-4
-omsiruT
-od
-aimonocE
-5
-5
-51
-51
-02
-51
-57
-5
-acitsíruT
-oãçalsigeL
-e otieriD
-5
-5
-5
-51
-51
-51
-06
-4
-sarieletoH
-seõçarepO
-sà
-oãçudortnI
-5
-5
-5
-5
-01
-51
-54
-3
-omsiruT
-od
-aigoloicoS
-5
-5
-5
-51
-51
-51
-06
-4
-omsiruT
-oa
-adacilpA
-acitámrofnI
-5
-5
-5
-51
-51
-51
-06
-4
-laicoS
-edadilibasnopseR
-e
-acitÉ
-5
-5
-01
-51
-51
-01
-06
-4
-omsiruT
-me
-acitámetaM
-esilánA
-oãçagitsevnI
-ed
-aigolodoteM
-acifítneiC
-oãçagitsevnI
-ed
-aigolodoteM
-5
-5
-5
-51
-02
-01
-06
-4
-5
-5
-5
-51
-02
-01
-06
-4
-11
-acifítneiC
-I
-à
-oãçamixorpA
-ed
-sacitárP
-edadivitcA
-à
-oãçamixorpA
-ed
-sacitárP
-5
-5
-5
-02
-5
-5
-54
-3
-5
-5
-5
-02
-5
-5
-54
-3
-II
-acitsíruT
-edadivitcA
-I
-acitsíruT
-06
-5
-5
-5
-5
-01
-51
-54
-3
-II
-aseugutroP
-augníL
-5
-5
-5
-5
-01
-51
-54
-3
-I aseugutroP
-augníL
-5
-5
-5
-51
-51
-51
-06
-4
-II
-aselgnI
-augníL
-5
-5
-5
-51
-51
-51
-4
-1
-aselgnI
-augníL
-05
-05
-56
-541
-051
-041
-006
-04
-LATOTBUS
-05
-05
-06
-541
-041
-551
-006
-04
-LATOTBUS
-5
-5
-5
-51
-51
-51
-06
-4
-larutluC
-aigoloportnA
-à
-oãçudortnI
-5
-5
-5
-51
-51
-51
-06
-4
-alognA
-ed
-airótsiH
-0021
-:ONA
-°1
-ON
-SAROH
-ED
-LATOT
-08
-:OTIDÉRC
-ED
-SEDADINU
-ED
-LATOT
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10214
-onA
-o2
-SALUA)sanames
-51(
-ertsemeS
-o4
-ralucirruC
-edadinU
-SALUA)sanames
-51(
-ertsemeS
-o3
-ralucirruC
-edadinU
-VA
-TO
-AT
+TP
 P
-PT
+Geografia Turística de Angola
+4
+60
+20
+10
+15
+5
+5
+5
+Gestão Financeira
+4
+60
+15
+15
+15
+5
+5
+5
+Cultura Angolana
+4
+60
+15
+15
+15
+5
+5
+5
+Gestão de Recursos Humanos
+4
+60
+15
+15
+15
+5
+5
+5
+Fundamentos de Contabilidade
+5
+75
+15
+30
+15
+5
+5
+5
+Contabilidade Aplicada ao Turismo
+4
+60
+15
+15
+15
+5
+5
+5
+Marketing Turístico
+4
+60
+15
+15
+15
+5
+5
+5
+Gestão de Serviços Turístico e 
+Hospitalidade
+5
+75
+20
+15
+15
+15
+5
+5
+Direcção e Estratégia
+4
+60
+15
+15
+15
+5
+5
+5
+Planeamento e Desenvolvimento do 
+Turismo
+3
+45
+15
+10
+5
+5
+5
+5
+Mercados e Destinos Turísticos
+4
+60
+15
+15
+15
+5
+5
+5
+Gestão da Qualidade
+5
+75
+30
+15
+15
+5
+5
+5
+Património Histórico e Cultural
+4
+60
+15
+15
+15
+5
+5
+5
+Comércio Electrónico no Turismo
+4
+60
+15
+15
+15
+5
+5
+5
+Tecnologia da Informação e 
+Comunicação no Turismo
+4
+60
+10
+15
+20
+5
+5
+5
+Práticas de Gestão de Informação 
+Turística II
+3
+45
+5
+5
+20
+5
+5
+5
+Práticas de Gestão de Informação 
+Turística I
+3
+45
+5
+5
+20
+5
+5
+5
+Segunda Língua Estrangeira I 
+(Espanhol/Francês/Alemão)
+4
+60
+15
+15
+15
+5
+5
+5
+Língua Inglesa III
+4
+60
+15
+15
+15
+5
+5
+5
+Língua Inglesa IV
+4
+60
+15
+15
+15
+5
+5
+5
+SUBTOTAL
+40
+600
+140
+150
+160
+50
+50
+50
+SUBTOTAL
+40
+600
+160
+135
+145
+60
+50
+50
+TOTAL DE HORAS NO 2o ANO: 1200
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10215
+3o Ano
+6o Semestre (15 semanas)
+5o Semestre (15 semanas)
+Unidade Curricular
+UC
+HT
+AULAS
+TA
+OT
+AV
+Unidade Curricular
+UC
+HT
+AULAS
+TA
+OT
+AV
 T
-TH
-CU
-VA
-TO
-AT
+TP
 P
-PT
 T
-TH
-CU
-5
-5
-5
-51
-51
-51
-06
-4
-ariecnaniF
-oãtseG
-5
-5
-5
-51
-01
-02
-06
-4
-alognA
-ed
-acitsíruT
-aifargoeG
-5
-5
-5
-51
-51
-51
-06
-4
-sonamuH
-sosruceR
-ed
-oãtseG
-5
-5
-5
-51
-51
-51
-06
-4
-analognA
-arutluC
-5
-5
-5
-51
-51
-51
-06
-4
-omsiruT
-oa
-adacilpA
-edadilibatnoC
-5
-5
-5
-51
-03
-51
-57
-5
-edadilibatnoC
-ed
-sotnemadnuF
-e ocitsíruT
-soçivreS
-ed
-oãtseG
-5
-5
-51
-51
-51
-02
-57
-5
-5
-5
-5
-51
-51
-51
-06
-4
-ocitsíruT
-gnitekraM
-edadilatipsoH
-od
-otnemivlovneseD
-e otnemaenalP
-5
-5
-5
-5
-01
-51
-54
-3
-5
-5
-5
-51
-51
-51
-06
-4
-aigétartsE
-e oãçceriD
-omsiruT
-5
-5
-5
-51
-51
-03
-57
-5
-edadilauQ
-ad
-oãtseG
-5
-5
-5
-51
-51
-51
-06
-4
-socitsíruT
-sonitseD
-e sodacreM
-5
-5
-5
-51
-51
-51
-06
-4
-omsiruT
-on
-ocinórtcelE
-oicrémoC
-5
-5
-5
-51
-51
-51
-06
-4
-larutluC
-e
-ocirótsiH
-oinómirtaP
-oãçamrofnI
-ed
-oãtseG
-ed
-sacitárP
-e
-oãçamrofnI
-ad
-aigolonceT
-5
-5
-5
-02
-5
-5
-54
-3
-5
-5
-5
-02
-51
-01
-06
-4
-II
-acitsíruT
-omsiruT
-on
-oãçacinumoC
-I ariegnartsE
-augníL
-adnugeS
-oãçamrofnI
-ed
-oãtseG
-ed
-sacitárP
-5
-5
-5
-51
-51
-51
-06
-4
-5
-5
-5
-02
-5
-5
-54
-3
-)oãmelA/sêcnarF/lohnapsE(
-I acitsíruT
-05
-05
-06
-541
-531
-061
-006
-04
-LATOTBUS
-05
-05
-05
-061
-051
-041
-006
-04
-LATOTBUS
-5
-5
-5
-51
-51
-51
-06
-4
-VI
-aselgnI
-augníL
-5
-5
-5
-51
-51
-51
-06
-4
-III
-aselgnI
-augníL
-0021
-:ONA
-o2
-ON
-SAROH
-ED
-LATOT
-08
-:OTIDÉRC
-ED
-SEDADINU
-ED
-LATOT
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10215
-onA
-o3
-SALUA)sanames
-51(
-ertsemeS
-o6
-ralucirruC
-edadinU
-SALUA
-)sanames
-51(
-ertsemeS
-o5
-ralucirruC
-edadinU
-VA
-TO
-AT
+TP
 P
-PT
+Gestão de Alojamento
+3
+45
+5
+15
+10
+5
+5
+5
+Desenvolvimento de Produtos 
+Turísticos
+4
+60
+12
+12
+12
+14
+5
+5
+Assistência e Condução de Guias
+5
+75
+24
+12
+12
+17
+5
+5
+Gestão de Transportes Turísticos e 
+Agências de Viagem
+4
+60
+12
+12
+12
+14
+5
+5
+Gestão de Restauração
+3
+45
+5
+20
+5
+5
+5
+5
+Gestão de Destinos Turísticos
+4
+60
+12
+12
+12
+14
+5
+5
+Organização de Eventos
+3
+45
+5
+15
+10
+5
+5
+5
+Itinerários Turísticos
+4
+60
+12
+12
+12
+14
+5
+5
+Negociação no Turismo
+6
+90
+35
+20
+15
+10
+5
+5
+Optativa 2
+6
+90
+40
+15
+15
+10
+5
+5
+Optativa 1
+6
+90
+40
+15
+15
+10
+5
+5
+Estágio Curricular II (Agências de 
+Viagem On-the-job training-OJT)
+6
+90
+5
+5
+65
+5
+5
+5
+Estágio Curricular I (Guia de Turismo 
+On-the-job training-OJT)
+6
+90
+5
+5
+65
+5
+5
+5
+Língua Nacional 1 (Kikongo/ 
+Kimbundu/Umbundo/Tchokwe)
+4
+60
+12
+12
+12
+14
+5
+5
+Segunda Língua Estrangeira II 
+(Espanhol/Francês/Alemão)
+4
+60
+15
+15
+15
+5
+5
+5
+Segunda Língua Estrangeira III 
+(Espanhol/Francês/Alemão)
+4
+60
+15
+15
+15
+5
+5
+5
+Língua Inglesa V
+4
+60
+15
+15
+15
+5
+5
+5
+Língua Inglesa VI
+4
+60
+15
+15
+15
+5
+5
+5
+SUBTOTAL
+40
+600
+149
+132
+162
+67
+45
+45
+SUBTOTAL
+40
+600
+135
+110
+170
+95
+45
+45
+TOTAL DE HORAS NO 3o ANO: 1200
+TOTAL DE UNIDADES DE CRÉDITO: 80
+Optativa 1: Gestão de Operações de Empreendimentos Turísticos; 2) Psicossociologia das Organizações; 3) Comportamento do Consumidor no Turismo
+Optativa 2: Educação Ambiental; 2) Biodiversidade e Conservação; 3) Turismo Sustentável
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10216
+4o Ano
+7o Seme
+Unidade Curricular
+Empreendedorismo
+stre(15
+UC
+6
+semat
+HT 
+90
+ias)
+7^ULAS
+TA
+10
+OT
+5
+AV
+5
+8o Sen
+Unidade Curricular
+Estágio Curricular III
+lestre
+UC
+20
+15 sei
+HT
+300
+nanas)
+AULAS
+TA
+225
+OT
+AV
+5
 T
-TH
-CU
-VA
-TO
-AT
+35
+TP
+20
 P
-PT
+15
 T
-TH
-CU
-sotudorP
-ed
-otnemivlovneseD
-5
-5
-41
-21
-21
-21
-06
-4
-5
-5
-5
-01
-51
-5
-54
-3
-otnemajolA
-ed
-oãtseG
-socitsíruT
-e socitsíruT
-setropsnarT
-ed oãtseG
-5
-5
-41
-21
-2211
-21
-06
-4
-5
-5
-71
-21
-21
-42
-57
-5
-saiuG
-ed
-oãçudnoC
-e aicnêtsissA
-megaiV
-ed
-saicnêgA
-21
-5
-5
-41
-21
-21
-06
-4
-socitsíruT
-sonitseD
-ed oãtseG
-5
-5
-5
-5
-02
-5
-54
-3
-oãçaruatseR
-ed
-oãtseG
-5
-5
-41
-21
-21
-06
-4
-socitsíruT
-soirárenitI
-5
-5
-5
-01
-51
-5
-54
-3
-sotnevE
-ed
-oãçazinagrO
-5
-5
-01
-51
-51
-04
-09
-6
-2 avitatpO
-5
-5
-01
-51
-02
-53
-09
-6
-omsiruT
-on
-oãçaicogeN
-ed
-saicnêgA(
-II
-ralucirruC
-oigátsE
-5
-5
-5
-56
-5
-5
-09
-6
-5
-5
-01
-51
-51
-04
-09
-6
-1
-avitatpO
-)TJO-gniniart
-boj-eht-nO
-megaiV
-/ognokiK(
-1 lanoicaN
-augníL
-omsiruT
-ed
-aiuG(
-I
-ralucirruC
-oigátsE
-5
-5
-41
-21
-21
-21
-06
-4
-5
-5
-5
-56
-5
-5
-09
-6
-)ewkohcT/odnubmU/udnubmiK
-)TJO-gniniart
-boj-eht-nO
-III
-ariegnartsE
-augníL
-adnugeS
-II
-ariegnartsE
-augníL
-adnugeS
-5
-5
-5
-51
-51
-51
-06
-4
-5
-5
-5
-51
-51
-51
-06
-4
-)oãmelA/sêcnarF/lohnapsE(
-)oãmelA/sêcnarF/lohnapsE(
-54
-54
-59
-071
-011
-531
-006
-04
-LATOTBUS
-54
-54
-76
-261
-231
-941
-006
-04
-LATOTBUS
-5
-5
-5
-51
-51
-51
-06
-4
-IV
-aselgnI
-augníL
-5
-5
-5
-51
-51
-51
-06
-4
-V
-aselgnI
-augníL
-0021
-:ONA
-o3
-ON
-SAROH
-ED
-LATOT
-08
-:OTIDÉRC
-ED
-SEDADINU
-ED
-LATOT
-omsiruT
-on
-rodimusnoC
-od
-otnematropmoC
-)3
-;seõçazinagrO
-sad
-aigoloicossocisP
-)2
-;socitsíruT
-sotnemidneerpmE
-ed
-seõçarepO
-ed
-oãtseG
-:1 avitatpO
-levátnetsuS
-omsiruT
-)3
-;oãçavresnoC
-e
-edadisrevidoiB
-)2
-;latneibmA
-oãçacudE
-:2 avitatpO
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10216
-onA
-o4
-VA
-TO
-AT
+TP
 p
-SA
-P L T UA)sa
-T nanie
-T s H 51
-e C rt
-U selneS
-o8
-ralucirruC
-edadinU
-VA
-TO
-AT
-P
-SA
-P L T U^
-T )saita
-T m
-H es
-51
-C (e U rtsemeS
-o7
-ralucirruC
-edadinU
-7
-003
-5
-522
-03
--
--
-02
-III
-ralucirruC
-oigátsE
-5
-5
-01
-51
-02
-53
-09
+30
+Comercialização de Produtos Turísticos
 6
-omsirodedneerpmE
-01
-5 5 0 6 1
-0 5 5 2
-4 2
-0 - 3
+90
+35
+20
+15
+10
+5
+5
+Trabalho de Fim de Curso 
+(Relatório de Estágio)
+20
+300
 -
 -
-0 0 0 0 6 3
-0 0
-4 2
-osruC
-ed
-miF
-L
-e A d T
-o O h
-T la
-B ba U r
-S T
-5
-5
-01
-51
-02
-53
-09
-6
-socitsíruT
-sotudorP
-ed
-oãçazilaicremoC
-)oigátsE
-ed
-oirótaleR(
-EL
-5
-5
-5
-51
-51
-51
-06
+-
+225
+65
+10
+Metodologia de Redacção de Monografia
 4
-aifargonoM
-ed
-oãçcadeR
-ed
-aigolodoteM
-sacilbúP
-sacitíloP
-e
-otnemaenalP
-,oãtseG
+60
+15
+15
+15
 5
 5
 5
-51
-51
-03
-57
+SUBTOTAL
+40
+600
+-
+-
+30
+450
+105 LE
+Gestão, Planeamento e Políticas Públicas 
+do Turismo
 5
-omsiruT
-od
-3
-5
-5
-01
-51
-52
-51
-57
-5
-rezaL
-ed
-sedaditnE
-ed
-oãtseG
+75
+30
+15
+15
 5
 5
-01
-02
-02
-03
-09
+5
+Gestão de Entidades de Lazer
+5
+75
+15
+25
+15
+10
+5
+5
+Optativa 3
 6
-avitatpO
-/ognokiK(
-II
-lanoicaN
-augníL
+90
+30
+20
+20
+10
 5
 5
-5
-51
-51
-51
-06
+Língua Nacional II (Kikongo/ 
+Kimbundu/Umbundo/Tchokwe)
 4
-)ewkohcT/odnubmU/udnubmiK VI
-ariegnartsE
-augníL
-adnugeS
-054
-054
-056
-55211
-55411
-05911
-00066
-044
-LATOTBUS )oãmelA/sêcnarF/lohnapsE(
-0021
-:ONA
-o4
-ON
-SAROH
-ED
-LATOT
-08
-:OTIDÉRC
-ED
-SEDADINU
-ED
-LATOT
-0084
-:OSRUC
-OD
-SAROH
-ED
-LATOT
-023
-:OSRUC
-ON
-OTIDÉRC
-ED
-SEDADINU
-ED
-LATOT
-_______
-gnitekraM
-ed
-otnemaenalP
-)3
-;omsiruT
-me
-ocitsóngorP
-ed
-soledoM
-)2
-;sadigetorP
-siarutaN
-saerÁ
-ed
-oãtseG
-)1
-:3
-avitatpO
-ADNEGEL
-otidérC
-ed
-edadinU
-CU
-siatoT
-saroH
-TH
-aciróeT
+60
+15
+15
+15
+5
+5
+5
+Segunda Língua Estrangeira IV 
+(Espanhol/Francês/Alemão)
+4
+60
+15
+15
+15
+5
+5
+5
+SUBTOTAL
+40
+600
+190
+145
+125
+60
+40
+40
+TOTAL DE HORAS NO 4o ANO: 1200
+TOTAL DE UNIDADES DE CRÉDITO: 80
+TOTAL DE HORAS DO CURSO: 4800
+TOTAL DE UNIDADES DE CRÉDITO NO CURSO: 320
+Optativa 3: 1) Gestão de Áreas Naturais Protegidas; 2) Modelos de Prognóstico em Turismo; 3) Planeamento de Marketing 
+_____ __
+LEGENDA
+UC
+Unidade de Crédito
+HT
+Horas Totais
 T
-acitárP-ociróeT
-PT
-acitárP
+Teórica
+TP
+Teórico-Prática
 P
-omonótuA
-ohlabarT
-AT
-lairotuT
-oãçatneirO
-TO
-.arierreF
-sepoL
-etneciV
-onablA
-,ortsiniM
-O
-)AIM-A-4970-62(
-DIÁRIO DA REPÚBLICA DE 24 DE DEZEMBRO DE 2026 I SÉRIE, N.º 244 | 10217
-IMPRENSA NACIONAL - E�P�
+Prática
+TA
+Trabalho Autónomo
+OT
+Orientação Tutorial
+O Ministro, Albano Vicente Lopes Ferreira.
+(26-0794-A-MIA)
+
+DIÁRIO DA REPÚBLICA
+DE 24 DE DEZEMBRO DE 2026
+     I SÉRIE, N.º 244 | 10217
+IMPRENSA NACIONAL - E.P.
 Rua Henrique de Carvalho n.º 2
 E-mail: dr-online@imprensanacional.gov.ao
 Caixa Postal n.º 1306
 INFORMAÇÃO
-A Imprensa Nacional é hoje uma empresa pública, mas começou por ser inicialmente criada em 13 de Setembro de
-1845, pelo então regime colonial português, na antiga colónia e depois província de Angola, tendo publicado, nesse mesmo
+A Imprensa Nacional é hoje uma empresa pública, mas começou por ser inicialmente criada em 13 de Setembro de 
+1845, pelo então regime colonial português, na antiga colónia e depois província de Angola, tendo publicado, nesse mesmo 
 ano, o primeiro Jornal oficial de legislação, intitulado Boletim do Governo-Geral da Província de Angola.
-No dia 10 de Novembro de 1975, foi editado e distribuído o último Boletim Oficial, e no dia 11 de Novembro de 1975,
+No dia 10 de Novembro de 1975, foi editado e distribuído o último Boletim Oficial, e no dia 11 de Novembro de 1975, 
 foi publicado o primeiro Diário da República Popular de Angola.
-Em 19 de Dezembro de 1978 foi criada a Unidade Económica Estatal, denominada Imprensa Nacional U.E.E., através do
+Em 19 de Dezembro de 1978 foi criada a Unidade Económica Estatal, denominada Imprensa Nacional U.E.E., através do 
 Decreto n.º 129/78 da Presidência da República, publicado no Diário da República n.º 298.
-Mais tarde, aos 28 de Maio de 2004, a «Imprensa Nacional - U.E.E.» foi transformada em empresa pública sob a
-denominação de «Imprensa Nacional, E.P.» através do Decreto n.º 14/04, exarado pelo Conselho de Ministros. E, aos 22 de
+Mais tarde, aos 28 de Maio de 2004, a «Imprensa Nacional - U.E.E.» foi transformada em empresa pública sob a 
+denominação de «Imprensa Nacional, E.P.» através do Decreto n.º 14/04, exarado pelo Conselho de Ministros. E, aos 22 de 
 Dezembro de 2015, foi aprovado o Estatuto Orgânico da Imprensa Nacional, E.P. através do Decreto Presidencial n.º 221/15.
-Toda a correspondência, quer oficial, quer relativa a anúncio e assinaturas do «Diário da República», deve ser dirigida à Imprensa Nacional - E.P.,
-em Luanda, Rua Henrique de Carvalho n.º 2, Cidade Alta, Caixa Postal 1306, www.imprensanacional.gov.ao - End. teleg.: «Imprensa».
+Toda a correspondência, quer oficial, quer relativa a anúncio e assinaturas do «Diário da República», deve ser dirigida à Imprensa Nacional - E.P.,  
+em Luanda, Rua Henrique de Carvalho n.º 2, Cidade Alta, Caixa Postal 1306,  www.imprensanacional.gov.ao - End. teleg.: «Imprensa».
 O acesso ao acervo digital dos Diários da República é feito mediante subscrição à Plataforma Jurisnet.
+
