@@ -1,0 +1,244 @@
+ESTUDO DO PDF — https://dron.lexdata.ao/dr/i-serie/2026/244/download
+Gerado em: 2026-12-27T20:49:27.292650
+
+================================================================================
+== 1. BAIXAR O PDF
+================================================================================
+
+PDF: 1811164 bytes
+Primeiros bytes: b'%PDF-1.4\r%\xe2\xe3\xcf\xd3\r\n788 '
+
+================================================================================
+== 2. CABEÇALHO DO PDF
+================================================================================
+
+%PDF-1.4%âãÏÓ
+788 0 obj<</Linearized 1/L 1811164/O 791/E 367349/N 49/T 1795283/H [ 1242 1793]>>endobj        
+xref
+788 46
+0000000016 00000 n
+0000003222 00000 n
+0000003434 00000 n
+0000003470 00000 n
+0000005107 00000 n
+0000005190 00000 n
+0000005870 00000 n
+0000006552 00000 n
+0000007288 00000 n
+0000008025 00000 n
+0000008137 00000 n
+0000008394 00000 n
+0000008922 00000 n
+0000009179 00000 n
+0000009746 00000 n
+0000009997 00000 n
+0000010582 00000 n
+0000010857 00000 n
+0000011390
+
+================================================================================
+== 3. AS FONTES (pdfplumber)
+================================================================================
+
+Páginas: 49
+ERRO (pdfplumber): 'Page' object has no attribute 'fonts'
+
+================================================================================
+== 4. OS CARACTERES ESPECIAIS (pdfplumber)
+================================================================================
+
+Texto (primeiros 500 chars):
+24 de Dezembro de 244
+2026
+Quinta-feira, 24 de Dezembro de 2026 I Série – N.º 244
+DIÁRIO DA REPÚBLICA
+JORNAL OFICIAL DA REPÚBLICA DE ANGOLA
+Presidente da República
+Decreto Presidencial n.º 237/26 �����������������������������������������������������������������������������������10170
+Aprova a Estratégia dos Biocombustíveis de Angola.
+Ministério da Energia e Águas
+Decreto Executivo n.º 482/26 ���������������������������������������������������������������������������������������10209
+Aprova o Reg
+
+Caracteres especiais (ord > 127): 283
+  'é' (ord=233, hex=0xe9)
+  '–' (ord=8211, hex=0x2013)
+  'º' (ord=186, hex=0xba)
+  'Á' (ord=193, hex=0xc1)
+  'Ú' (ord=218, hex=0xda)
+  'Ú' (ord=218, hex=0xda)
+  'ú' (ord=250, hex=0xfa)
+  'º' (ord=186, hex=0xba)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+
+================================================================================
+== 5. O PYMUPDF (fitz) — se instalado
+================================================================================
+
+Páginas: 49
+Texto (primeiros 500 chars):
+Presidente da República
+Decreto Presidencial n.º 237/26................................................................................... 10170
+Aprova a Estratégia dos Biocombustíveis de Angola.
+Ministério da Energia e Águas
+Decreto Executivo n.º 482/26....................................................................................... 10209
+Aprova o Regulamento Interno sobre a Utilização do Fundo de Investigação e Desenvolvimento da 
+Autoridade Reguladora de Energia Atómica.
+Ministério do
+
+Caracteres especiais (ord > 127): 30
+  'ú' (ord=250, hex=0xfa)
+  'º' (ord=186, hex=0xba)
+  '\xa0' (ord=160, hex=0xa0)
+  'é' (ord=233, hex=0xe9)
+  'í' (ord=237, hex=0xed)
+  'é' (ord=233, hex=0xe9)
+  'Á' (ord=193, hex=0xc1)
+  'º' (ord=186, hex=0xba)
+  '\xa0' (ord=160, hex=0xa0)
+  'ç' (ord=231, hex=0xe7)
+  'ã' (ord=227, hex=0xe3)
+  'ç' (ord=231, hex=0xe7)
+  'ã' (ord=227, hex=0xe3)
+  'ó' (ord=243, hex=0xf3)
+  'é' (ord=233, hex=0xe9)
+  'ê' (ord=234, hex=0xea)
+  'ç' (ord=231, hex=0xe7)
+  'ã' (ord=227, hex=0xe3)
+  'º' (ord=186, hex=0xba)
+  '\xa0' (ord=160, hex=0xa0)
+
+================================================================================
+== 6. O PYPDF — se instalado
+================================================================================
+
+Páginas: 49
+Texto (primeiros 500 chars):
+24 de Dezembro de 
+2026
+244
+Presidente da República
+Decreto Presidencial n.º 237/26 ����������������������������������������������������������������������������������� 10170
+Aprova a Estratégia dos Biocombustíveis de Angola.
+Ministério da Energia e Águas
+Decreto Executivo n.º 482/26 ��������������������������������������������������������������������������������������� 10209
+Aprova o Regulamento Interno sobre a Utilização do Fundo de Investigação e Desenvolvimento da 
+Autoridade Reguladora de En
+
+Caracteres especiais (ord > 127): 283
+  'ú' (ord=250, hex=0xfa)
+  'º' (ord=186, hex=0xba)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+  '�' (ord=65533, hex=0xfffd)
+Fontes: {'/C2_0': IndirectObject(807, 0, 139968585017680), '/TT0': IndirectObject(793, 0, 139968585017680), '/TT1': IndirectObject(794, 0, 139968585017680), '/TT2': IndirectObject(795, 0, 139968585017680), '/TT3': IndirectObject(796, 0, 139968585017680)}
+
+================================================================================
+== 7. O ToUnicode CMap (pdfminer)
+================================================================================
+
+(o ToUnicode CMap — a ver no pdfplumber)
+
+================================================================================
+== 8. O ToUnicode (pdfplumber — page.chars[].attrib)
+================================================================================
+
+Char: '2'
+  fontname: AAQFAN+AbelPro-Bold
+  attrib: {}
+  matrix: (12.0, 0.0, 0.0, 12.0, 256.252, 885.3307)
+  bbox: None
+
+Char: '4'
+  fontname: AAQFAN+AbelPro-Bold
+  attrib: {}
+  matrix: (12.0, 0.0, 0.0, 12.0, 262.516, 885.3307)
+  bbox: None
+
+Char: ' '
+  fontname: AAQFAN+AbelPro-Bold
+  attrib: {}
+  matrix: (12.0, 0.0, 0.0, 12.0, 269.044, 885.3307)
+  bbox: None
+
+Char: 'd'
+  fontname: AAQFAN+AbelPro-Bold
+  attrib: {}
+  matrix: (12.0, 0.0, 0.0, 12.0, 271.80400000000003, 885.3307)
+  bbox: None
+
+Char: 'e'
+  fontname: AAQFAN+AbelPro-Bold
+  attrib: {}
+  matrix: (12.0, 0.0, 0.0, 12.0, 278.00800000000004, 885.3307)
+  bbox: None
+
+
+================================================================================
+== 9. COMPARAR OS 3 EXTRATORES
+================================================================================
+
+--- pdfplumber ---
+24 de Dezembro de 244
+2026
+Quinta-feira, 24 de Dezembro de 2026 I Série – N.º 244
+DIÁRIO DA REPÚBLICA
+JORNAL OFICIAL DA REPÚBLICA DE ANGOLA
+Presidente da República
+Decreto Presidencial n.º 237/26 �����������������������������������������������������������������������������������10170
+Aprova a Estratégia dos Biocombustíveis de Angola.
+Ministério da Energia e Águas
+Decreto Executivo n.º 482/26 ���������������������������������������������������������������������������������������10209
+Aprova o Reg
+
+--- pymupdf ---
+Presidente da República
+Decreto Presidencial n.º 237/26................................................................................... 10170
+Aprova a Estratégia dos Biocombustíveis de Angola.
+Ministério da Energia e Águas
+Decreto Executivo n.º 482/26....................................................................................... 10209
+Aprova o Regulamento Interno sobre a Utilização do Fundo de Investigação e Desenvolvimento da 
+Autoridade Reguladora de Energia Atómica.
+Ministério do
+
+--- pypdf ---
+24 de Dezembro de 
+2026
+244
+Presidente da República
+Decreto Presidencial n.º 237/26 ����������������������������������������������������������������������������������� 10170
+Aprova a Estratégia dos Biocombustíveis de Angola.
+Ministério da Energia e Águas
+Decreto Executivo n.º 482/26 ��������������������������������������������������������������������������������������� 10209
+Aprova o Regulamento Interno sobre a Utilização do Fundo de Investigação e Desenvolvimento da 
+Autoridade Reguladora de En
+
+================================================================================
+FIM
+================================================================================
