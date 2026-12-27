@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """
 PRAXIUS — Extração do Diário da República (I Série) do DRO.
-Lista as edições, descarrega os PDFs, extrai o texto (com pdfplumber) e organiza.
+Lista as edições, descarrega os PDFs, extrai o texto com o pymupdf
+(o melhor encoding — os caracteres especiais saem corretos) e organiza.
 """
 import io
 import re
 import sys
 from pathlib import Path
 import requests
-import pdfplumber
+import fitz  # pymupdf
 
 DRO_URL = "https://dron.lexdata.ao"
 CLONE_DIR = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(".")
@@ -24,17 +25,18 @@ def listar_edicoes():
 
 def baixar_pdf(ano, numero):
     url = f"{DRO_URL}/dr/i-serie/{ano}/{numero}/download"
-    response = requests.get(url, timeout=60)
+    response = requests.get(url, timeout=120)
     response.raise_for_status()
     return response.content
 
 
 def extrair_texto(pdf_bytes):
-    """Extrai o texto do PDF com o pdfplumber (melhor encoding)."""
+    """Extrai o texto do PDF com o pymupdf (encoding correto)."""
+    doc = fitz.open(stream=pdf_bytes, filetype="pdf")
     texto = ""
-    with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
-        for page in pdf.pages:
-            texto += (page.extract_text() or "") + "\n"
+    for page in doc:
+        texto += page.get_text() + "\n"
+    doc.close()
     return texto
 
 

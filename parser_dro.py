@@ -10,7 +10,7 @@ from pathlib import Path
 
 
 def normalizar(texto: str) -> str:
-    """Normaliza o texto extraído do PDF (já limpo pelo pdfplumber)."""
+    """Normaliza o texto (já limpo pelo pymupdf)."""
     linhas = texto.splitlines()
     resultado = []
     i = 0
@@ -40,23 +40,31 @@ def separar_diplomas(texto: str) -> list[dict]:
     if not matches:
         return []
 
-    diplomas = []
+    grupos = {}
     for idx, m in enumerate(matches):
         tipo = m.group(1).strip()
         numero = m.group(2)
         ano_curto = m.group(3)
         ano = int(ano_curto) if len(ano_curto) == 4 else 2000 + int(ano_curto)
+        chave = (tipo, numero, ano)
+        grupos.setdefault(chave, []).append((idx, m))
 
+    diplomas = []
+    for chave, lista in grupos.items():
+        tipo, numero, ano = chave
+        idx, m = lista[-1]
         inicio = m.start()
-        fim = matches[idx + 1].start() if idx + 1 < len(matches) else len(texto)
+        proximos = [g[0][1].start() for g in grupos.values() if g[0][0] > idx]
+        fim = min(proximos) if proximos else len(texto)
         bloco = texto[inicio:fim].strip()
 
-        # O título é a primeira linha — limpar o número da página e os º a mais
+        if "ARTIGO" not in bloco and "Artigo" not in bloco:
+            continue
+
         primeira_linha = bloco.splitlines()[0].strip()
-        primeira_linha = re.sub(r"\s*º{3,}.*$", "", primeira_linha).strip()
+        primeira_linha = re.sub(r"\.{3,}.*$", "", primeira_linha).strip()
         primeira_linha = re.sub(r"\s+\d{4,5}\s*$", "", primeira_linha).strip()
 
-        # A data é a segunda linha (ex.: "de 24 de Dezembro")
         linhas = bloco.splitlines()
         data = None
         if len(linhas) > 1:
