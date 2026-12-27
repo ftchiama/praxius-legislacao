@@ -1,21 +1,80 @@
 #!/usr/bin/env python3
 """
 PRAXIUS — Parser do Diário da República (I Série) extraído do DRO.
-Lê o .txt (o texto do PDF), normaliza, separa os diplomas, extrai os artigos
-e organiza no padrão da lexifina.
+Lê o .txt, normaliza (remove caracteres de controlo), separa os diplomas
+reais (exclui citações), extrai os artigos (limpa o rodapé da página) e
+organiza no padrão lexifina.
 """
 import re
 import sys
 from pathlib import Path
 
+TIPOS = (
+    "Decreto Presidencial",
+    "Decreto Executivo",
+    "Decreto Legislativo Presidencial",
+    "Decreto-Lei",
+    "Decreto",
+    "Lei",
+    "Resolução",
+    "Aviso",
+    "Instrutivo",
+    "Regulamento",
+    "Norma Regulamentar",
+    "Rectificação",
+)
+
+# Para o normalizar(): detectar linha que é título de diploma
+RE_DIPLOMA_LINHA = re.compile(
+    r"^(?:" + "|".join(TIPOS) + r")\s+n\.º\s+\d+/\d{2,4}",
+    re.IGNORECASE,
+)
+
+# Para o separar_diplomas(): match completo
+RE_DIPLOMA = re.compile(
+    r"^(?:" + "|".join(TIPOS) + r")\s+n\.º\s+(\d+)/(\d{2,4})",
+    re.MULTILINE | re.IGNORECASE,
+)
+
+# Artigos: ARTIGO 1.º (aceita 1.º ou 1 º)
+RE_ARTIGO = re.compile(r"\bARTIGO\s+(\d+)\s*\.?\s*º", re.MULTILINE)
+
+# Rodapé/cabeçalho da página do DR (2 formatos: 3 linhas ou 1 linha)
+RE_RODAPE = re.compile(
+    r"(?:DIÁRIO DA REPÚBLICA\s*\n?"
+    r"(?:DE\s+\d{1,2}\s+DE\s+\w+\s+DE\s+\d{4}\s*\n?)?"
+    r"(?:\s*I\s*S[ÉE]RIE,?\s*N\.?\s*º\s*\d+\s*\|?\s*\d{0,6}\s*\n?)"
+    r"|"
+    r"DIÁRIO DA REPÚBLICA DE\s+\d{1,2}\s+DE\s+\w+\s+DE\s+\d{4}\s+"
+    r"I\s*S[ÉE]RIE,?\s*N\.?\s*º\s*\d+\s*\|?\s*\d{0,6})",
+)
+
+
+def limpar_rodape(texto: str) -> str:
+    """Remove o rodapé/cabeçalho da página do DR do texto."""
+    texto = RE_RODAPE.sub("\n", texto)
+    texto = re.sub(r"\n{3,}", "\n\n", texto)
+    return texto.strip()
+
 
 def normalizar(texto: str) -> str:
-    """Normaliza o texto (já limpo pelo pymupdf)."""
+    """Remove caracteres de controlo, \xa0, e junta linhas quebradas (exceto títulos)."""
+    # 1. Remover caracteres de controlo (exceto \n, \t) — elimina o \x08 do sumário
+    texto = "".join(c for c in texto if c in "\n\t" or ord(c) >= 32)
+    # 2. \xa0 → espaço normal
+    texto = texto.replace("\xa0", " ")
+
     linhas = texto.splitlines()
     resultado = []
     i = 0
     while i < len(linhas):
         linha = linhas[i].rstrip()
+        # Título de diploma → NÃO juntar com a linha seguinte (a data)
+        if linha and RE_DIPLOMA_LINHA.match(linha):
+            resultado.append(linha)
+            i += 1
+            continue
+        # Juntar linhas quebradas (a próxima começa por minúscula e a atual não termina em pontuação)
         if (linha and i + 1 < len(linhas)
                 and not linha.endswith((".", ":", ";", "!", "?"))
                 and re.match(r"^[a-záàâãéêíóôõúç]", linhas[i + 1].lstrip())):
@@ -27,44 +86,66 @@ def normalizar(texto: str) -> str:
     return "\n".join(resultado)
 
 
-def separar_diplomas(texto: str) -> list[dict]:
-    """Separa os diplomas do texto do DR."""
-    padrao = re.compile(
-        r"^(Decreto Presidencial|Decreto Executivo|Decreto Legislativo Presidencial|"
-        r"Decreto-Lei|Decreto|Lei|Resolução|Aviso|Instrutivo|Regulamento|"
-        r"Norma Regulamentar|Rectificação)\s+n\.º\s+(\d+)/(\d{2,4})",
-        re.MULTILINE | re.IGNORECASE
-    )
+def _e_inicio_de_linha(texto: str, pos: int) -> bool:
+    """True se pos está no início de uma linha."""
+    return pos == 0 or texto[pos - 1] == "\n"
 
-    matches = list(padrao.finditer(texto))
-    if not matches:
+
+def _e_citacao(texto: str, fim_match: int) -> bool:
+    """True se depois do match vem uma vírgula (típico de citação: '116/21, de 5 de Maio')."""
+    depois = texto[fim_match:fim_match + 30].lstrip()
+    return depois.startswith(",")
+
+
+def separar_diplomas(texto: str) -> list[dict]:
+    """Separa os diplomas reais do texto (exclui sumário e citações)."""
+    # 1. Todos os matches no início de linha
+    todos_matches = [m for m in RE_DIPLOMA.finditer(texto)
+                     if _e_inicio_de_linha(texto, m.start())]
+
+    # 2. Filtrar citações (vírgula depois do número)
+    reais = [m for m in todos_matches if not _e_citacao(texto, m.end())]
+
+    if not reais:
         return []
 
-    grupos = {}
-    for idx, m in enumerate(matches):
-        tipo = m.group(1).strip()
-        numero = m.group(2)
-        ano_curto = m.group(3)
+    # 3. Agrupar por (tipo, numero, ano) — último match de cada grupo = corpo (não sumário)
+    grupos: dict[tuple, list] = {}
+    for idx, m in enumerate(reais):
+        tipo = m.group(0).split(" n.º")[0].strip()
+        numero = m.group(1)
+        ano_curto = m.group(2)
         ano = int(ano_curto) if len(ano_curto) == 4 else 2000 + int(ano_curto)
         chave = (tipo, numero, ano)
         grupos.setdefault(chave, []).append((idx, m))
 
+    # 4. Ordenar todos os matches reais por posição (para calcular o fim de cada bloco)
+    reais_sorted = sorted(enumerate(reais), key=lambda x: x[1].start())
+    pos_to_rank = {m.start(): rank for rank, (_, m) in enumerate(reais_sorted)}
+
     diplomas = []
     for chave, lista in grupos.items():
         tipo, numero, ano = chave
-        idx, m = lista[-1]
+        idx_ultimo, m = lista[-1]  # último = corpo (não sumário)
         inicio = m.start()
-        proximos = [g[0][1].start() for g in grupos.values() if g[0][0] > idx]
-        fim = min(proximos) if proximos else len(texto)
+        rank = pos_to_rank[inicio]
+        # Fim = próximo match REAL (não citação) após este
+        if rank + 1 < len(reais_sorted):
+            fim = reais_sorted[rank + 1][1].start()
+        else:
+            fim = len(texto)
         bloco = texto[inicio:fim].strip()
 
-        if "ARTIGO" not in bloco and "Artigo" not in bloco:
+        # Bloco tem ARTIGO? (diplomas reais têm; citações e sumário não)
+        if not RE_ARTIGO.search(bloco):
             continue
 
         primeira_linha = bloco.splitlines()[0].strip()
+        # Limpar pontos e número de página do título (defensivo)
         primeira_linha = re.sub(r"\.{3,}.*$", "", primeira_linha).strip()
         primeira_linha = re.sub(r"\s+\d{4,5}\s*$", "", primeira_linha).strip()
 
+        # Data (linha seguinte "de 24 de Dezembro")
         linhas = bloco.splitlines()
         data = None
         if len(linhas) > 1:
@@ -81,17 +162,15 @@ def separar_diplomas(texto: str) -> list[dict]:
             "texto": bloco,
         })
 
+    # Ordenar por posição no texto
+    diplomas.sort(key=lambda d: texto.find(d["titulo"]))
     return diplomas
 
 
 def extrair_artigos(texto_diploma: str) -> list[dict]:
-    """Extrai os artigos (ARTIGO N.º) de um diploma."""
-    padrao = re.compile(r"\bARTIGO\s+(\d+)\.º", re.MULTILINE)
-    matches = list(padrao.finditer(texto_diploma))
-    if not matches:
-        return []
-
+    """Extrai os artigos (ARTIGO N.º) de um diploma (limpa o rodapé da página)."""
     artigos = []
+    matches = list(RE_ARTIGO.finditer(texto_diploma))
     for idx, m in enumerate(matches):
         numero = int(m.group(1))
         inicio = m.start()
@@ -108,32 +187,27 @@ def extrair_artigos(texto_diploma: str) -> list[dict]:
                 corpo_inicio = 2
 
         corpo = "\n".join(linhas[corpo_inicio:]).strip()
-        artigos.append({
-            "numero": numero,
-            "titulo": titulo,
-            "texto": corpo,
-        })
-
+        corpo = limpar_rodape(corpo)  # ← remove rodapé/cabeçalho da página
+        artigos.append({"numero": numero, "titulo": titulo, "texto": corpo})
     return artigos
 
 
-def organizar(diploma: dict, artigos: list[dict], output_dir: Path):
-    """Organiza um diploma no padrão da lexifina."""
-    tipo = re.sub(r"[^a-z0-9-]", "-", diploma["tipo"].lower().replace(" ", "-").replace("º", "")).strip("-")
-    slug = f"{diploma['numero']}-{tipo}"
-
-    pasta = output_dir / tipo / str(diploma["ano"]) / slug
+def organizar(diploma: dict, artigos: list[dict], output_dir: Path) -> Path:
+    """Organiza um diploma no padrão lexifina."""
+    tipo_slug = re.sub(r"[^a-z0-9-]", "-",
+                       diploma["tipo"].lower().replace(" ", "-").replace("º", "")).strip("-")
+    slug = f"{diploma['numero']}-{tipo_slug}"
+    pasta = output_dir / tipo_slug / str(diploma["ano"]) / slug
     pasta.mkdir(parents=True, exist_ok=True)
 
-    readme = f"""# {diploma['titulo']}
-
-{diploma['data'] or ''}
-
-- **Tipo:** {diploma['tipo']}
-- **Número:** {diploma['numero']}/{diploma['ano']}
-- **Ano:** {diploma['ano']}
-- **Fonte:** Diário da República (I Série) — DRO
-"""
+    readme = (
+        f"# {diploma['titulo']}\n\n"
+        f"{diploma['data'] or ''}\n\n"
+        f"- **Tipo:** {diploma['tipo']}\n"
+        f"- **Número:** {diploma['numero']}/{diploma['ano']}\n"
+        f"- **Ano:** {diploma['ano']}\n"
+        f"- **Fonte:** Diário da República (I Série) — DRO\n"
+    )
     (pasta / "README.md").write_text(readme, encoding="utf-8")
     (pasta / "preambulo.md").write_text("", encoding="utf-8")
 
@@ -159,8 +233,7 @@ def main():
         print(f"ERRO: {input_file} não existe.", file=sys.stderr)
         sys.exit(1)
 
-    texto = input_file.read_text(encoding="utf-8", errors="ignore")
-    texto = normalizar(texto)
+    texto = normalizar(input_file.read_text(encoding="utf-8", errors="ignore"))
 
     print(f"A separar os diplomas de {input_file.name}...")
     diplomas = separar_diplomas(texto)
